@@ -262,7 +262,7 @@ STORIES = [
  "desc": "특허를 내지 않은 두 번째 사례, 리퀴드 페이퍼. 400달러의 출원료와 영업비밀, 그리고 4,750만 달러.",
  "ogdesc": "수정액의 배합은 특허가 아니라 비밀이었다. 베티 그레이엄과 리퀴드 페이퍼의 선택.",
  "byline_src": "USPTO Journeys of Innovation · Lemelson Center · National Women’s History Museum",
- "fig": {"img": "liquid-paper-nopatent.png", "tag": "NO PATENT", "left": "TRADE SECRET",
+ "fig": {"img": "liquid-paper-nopatent.jpg", "tag": "NO PATENT", "left": "TRADE SECRET",
          "alt": "리퀴드 페이퍼 편에는 원문 도면이 없다. 조성 특허를 내지 않았기 때문이다. 도면 자리에는 사료에서 확인한 기록만 적은 기밀 보관 문서 카드를 실었다.",
          "cap": "이 편의 자리는 원래 도면이 놓이는 곳이다. 수정액의 조성은 특허로 공개되지 않았으므로 그릴 도면도 없다. 도면 대신 사료에서 확인한 기록 — 발명자, 1956년 400달러의 출원료, 1958년 상표, 1979년 매각 — 만 기밀 문서 카드로 옮겨 적었다. 기록에 남은 것은 상표와 회사, 그리고 매각 금액이다.",
          "src": "꼬꼬무 기록 카드 · 원문 도면 없음",

@@ -15,7 +15,7 @@ STORIES = [
  "desc": "특허를 내지 않은 대표 사례, WD-40. 1953년 40번째 시도, 아틀라스 미사일, 그리고 2018년 은행 금고로 옮겨진 배합표.",
  "ogdesc": "20년 독점 대신 영원한 비밀을 고른 회사. WD-40이 특허를 내지 않은 이유와 그 대가.",
  "byline_src": "WD-40 Company 공식 연혁 · Journal of San Diego History · American University Law Review",
- "fig": {"img": "wd40-nopatent.png", "tag": "NO PATENT", "left": "TRADE SECRET",
+ "fig": {"img": "wd40-nopatent.jpg", "tag": "NO PATENT", "left": "TRADE SECRET",
          "alt": "WD-40 편에는 원문 도면이 없다. 특허를 출원하지 않은 제품이라, 도면 자리에 회사가 실제로 남긴 기록을 옮겨 적은 기밀 보관 문서 카드를 실었다.",
          "cap": "이 편의 자리는 원래 도면이 놓이는 곳이다. WD-40은 특허로 등록된 적이 없으므로 그릴 원문 도면도 없다. 도면 대신 회사 연혁과 논문에서 확인한 기록만 기밀 문서 카드로 옮겨 적었다. 조성표는 공개되지 않았고, 원본 배합표는 2018년 샌디에이고의 은행 금고로 옮겨졌다.",
          "src": "꼬꼬무 기록 카드 · 원문 도면 없음",

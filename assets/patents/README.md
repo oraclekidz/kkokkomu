@@ -109,8 +109,8 @@ python3 tools/patent_crop.py s23               # patent_figures.json 의 좌표�
 | 파일 | 편 | 경우 | 실은 것 |
 | --- | --- | --- | --- |
 | `us558393-spec1.png` | S37 켈로그 | 특허는 있으나 도면면이 없음 | **US 558,393 명세서 제1면 원문 스캔**. USPTO 공개 PDF(2,320×3,408px)를 300dpi로 렌더링해 머리말(발명자·명칭·특허번호·출원일)과 명세서 도입부까지 잘랐습니다(1,804×1,272). |
-| `wd40-nopatent.png` | S30 WD-40 | 미출원 · 영업비밀 | **꼬꼬무 기록 카드**(1,200×1,400). WD-40 Company 연혁·American University Law Review(2011)에서 확인한 기록만 표에 옮겼습니다. `tools/nofig_dossier.py`로 생성합니다. |
-| `liquid-paper-nopatent.png` | C39 리퀴드 페이퍼 | 미출원 · 영업비밀 | **꼬꼬무 기록 카드**(1,200×1,400). USPTO Journeys of Innovation·Lemelson Center에서 확인한 기록만 옮겼습니다. |
+| `wd40-nopatent.jpg` | S30 WD-40 | 미출원 · 영업비밀 | **꼬꼬무 기록 카드**(1,200×1,400 JPEG q90). WD-40 Company 연혁·American University Law Review(2011)에서 확인한 기록만 표에 옮겼습니다. `tools/nofig_dossier.py`로 생성합니다. |
+| `liquid-paper-nopatent.jpg` | C39 리퀴드 페이퍼 | 미출원 · 영업비밀 | **꼬꼬무 기록 카드**(1,200×1,400 JPEG q90). USPTO Journeys of Innovation·Lemelson Center에서 확인한 기록만 옮겼습니다. |
 
 - 두 기록 카드는 **편집부가 만든 그래픽**이며 특허 도면이 아닙니다. 카드 하단에 `꼬꼬무 기록 카드 · 원문 도면 없음 · 편집부 작성`이라고 적었고, `fig.src`에도 같은 사실을 적어 화면 캡션에 표시합니다.
 - 카드의 문서번호 `REF. S30`·`REF. C39`는 이 사이트의 편 번호입니다. 실제 기록보관소 번호가 아닙니다.

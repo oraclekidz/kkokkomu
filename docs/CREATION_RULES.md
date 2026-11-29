@@ -62,10 +62,10 @@
 ## 3. 파일 규격
 
 - 경로: `assets/patents/`
-- 파일명: `{특허번호}-fig{n}.png`(도면) · `{특허번호}-spec1.png`(명세서 첫 페이지 스캔) · `{제품}-nopatent.png`(미출원)
+- 파일명: `{특허번호}-fig{n}.png`(도면) · `{특허번호}-spec1.png`(명세서 첫 페이지 스캔) · `{제품}-nopatent.jpg`(미출원 기록 카드)
   - 2026-11 이전에 만든 `us558393-nodraw.png`·`us2230654-nodraw.png` 같은 `-nodraw` 이름은 `-spec1`로 옮겨 갑니다.
 - 해상도: 원문 스캔 300dpi 기준, 긴 변 1,300~1,900px. 늘려서 흐려지게 만들지 않습니다.
-- 문서 카드: **1200×1400**(화면 프레임과 카드 썸네일에 맞춘 규격)
+- 문서 카드: **1200×1400**, JPEG q90(4:4:4) 약 300KB. 종이 질감을 PNG로 저장하면 2MB를 넘어 모바일에서 무겁습니다.
 - `data/*.py`의 `fig` 딕셔너리에는 `img`·`tag`·`left`·`alt`·`cap`·`src`·`w`·`h`·`cardcap`을 모두 채웁니다.
   - `w`·`h`는 **파일의 실제 픽셀 크기**와 같아야 합니다(레이아웃 밀림 방지).
   - `src`를 비우면 기본값 `Google Patents 원문 도면`이 붙으므로, 원문 도면이 아니면 반드시 직접 적습니다.
@@ -81,7 +81,7 @@ python3 tools/patent_crop_next.py                # patent_figures_next.json 좌�
 python3 tools/nofig_dossier.py                   # 미출원 편 기록 카드(S30·C39) 재생성
 ```
 
-- `tools/nofig_dossier.py` — 예외 2의 기밀 문서 카드 생성기. `CARDS` 목록에 항목을 추가하면 같은 디자인으로 새 카드가 나옵니다.
+- `tools/nofig_dossier.py` — 예외 2의 기밀 문서 카드 생성기. `CARDS` 목록에 항목을 추가하면 같은 디자인으로 새 카드가 나옵니다(PNG로 저장한 뒤 JPEG q90으로 변환).
 - `tools/nofig_plate.py` — 2026-11 이전에 쓰던 밋밋한 표시판 생성기. 기존 파일 호환용으로만 남겨 두고, **새 편에는 쓰지 않습니다.**
   - 이 스크립트는 아직 `wd40-nopatent.png`·`liquid-paper-nopatent.png`·`us558393-nodraw.png`를 목록에 들고 있어, **그대로 실행하면 이번에 교체한 카드와 스캔을 옛 표시판으로 덮어씁니다.** 실행하지 마세요. 해당 세 줄은 다음 정리 때 목록에서 빼야 합니다.
 
@@ -102,8 +102,8 @@ python3 tools/nofig_dossier.py                   # 미출원 편 기록 카드(S
 
 | 편 | 경우 | 그림 | 적용일 |
 | --- | --- | --- | --- |
-| S30 WD-40 | C (미출원·영업비밀) | `wd40-nopatent.png` — 기밀 문서 카드 + `TRADE SECRET` 스탬프 | 2026-11-29 |
+| S30 WD-40 | C (미출원·영업비밀) | `wd40-nopatent.jpg` — 기밀 문서 카드 + `TRADE SECRET` 스탬프 | 2026-11-29 |
 | S37 켈로그 (US 558,393) | B (도면면 없음) | `us558393-spec1.png` — USPTO 명세서 첫 페이지 스캔 | 2026-11-29 |
-| C39 리퀴드 페이퍼 | C (미출원·영업비밀) | `liquid-paper-nopatent.png` — 기밀 문서 카드 + `TRADE SECRET` 스탬프 | 2026-11-29 |
+| C39 리퀴드 페이퍼 | C (미출원·영업비밀) | `liquid-paper-nopatent.jpg` — 기밀 문서 카드 + `TRADE SECRET` 스탬프 | 2026-11-29 |
 
 이 표는 새 사례가 생길 때마다 한 줄씩 추가합니다.
