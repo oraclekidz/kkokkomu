@@ -63,7 +63,7 @@
 
 - 경로: `assets/patents/`
 - 파일명: `{특허번호}-fig{n}.png`(도면) · `{특허번호}-spec1.png`(명세서 첫 페이지 스캔) · `{제품}-nopatent.jpg`(미출원 기록 카드)
-  - 2026-11 이전에 만든 `us558393-nodraw.png`·`us2230654-nodraw.png` 같은 `-nodraw` 이름은 `-spec1`로 옮겨 갑니다.
+  - 2026-11 이전에 만든 `-nodraw` 이름(예: `us558393-nodraw.png`)은 `-spec1`로 옮겨 갑니다.
 - 해상도: 원문 스캔 300dpi 기준, 긴 변 1,300~1,900px. 늘려서 흐려지게 만들지 않습니다.
 - 문서 카드: **1200×1400**, JPEG q90(4:4:4) 약 300KB. 종이 질감을 PNG로 저장하면 2MB를 넘어 모바일에서 무겁습니다.
 - `data/*.py`의 `fig` 딕셔너리에는 `img`·`tag`·`left`·`alt`·`cap`·`src`·`w`·`h`·`cardcap`을 모두 채웁니다.
