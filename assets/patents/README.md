@@ -66,6 +66,15 @@
 | kr1-gazette.png | KR 10-0000001 | 유화염료제조법 (중앙공업연구소, 이범순·김찬구, 1948) | 특허공보 게재면 | https://www.kipo.go.kr/ |
 | gb1-index.png | GB 1 (1617) | Engraving and printing maps, plans, &c. (Aaron Rathborne·Roger Burges) | Chronological Index 1면 | https://archive.org/stream/chronologicalin1617grea_0/chronologicalin1617grea_0_djvu.txt |
 | henry-vi-1449.jpg | Letters Patent, 1449 | Stained glass making (John of Utynam) | 헨리 6세 초상 | https://commons.wikimedia.org/wiki/File:Henri_VI_angleterre.jpg |
+| us2032695-fig1.png | US 2,032,695 | Pocket lighter (George Gimera·George G. Blaisdell, Zippo Manufacturing, 1936) | FIG. 1~5 | https://patents.google.com/patent/US2032695A/en |
+| us4591071-fig1.png | US 4,591,071 | Squirt gun (Lonnie G. Johnson, 1986) | FIG. 1 | https://patents.google.com/patent/US4591071A/en |
+| us3819587-fig1.png | US 3,819,587 | Wholly aromatic carbocyclic polycarbonamide fiber… (Stephanie L. Kwolek, DuPont, 1974) | FIG. 1 | https://patents.google.com/patent/US3819587A/en |
+| us2230654-spec1.png | US 2,230,654 | Tetrafluoroethylene polymers (Roy J. Plunkett, Kinetic Chemicals, 1941) | 도면 없음 — 명세서 첫 쪽 | https://patents.google.com/patent/US2230654A/en |
+| us3653066-fig1.png | US 3,653,066 | Magnetic transfer imprinter (David Royse·Guenther K. Machol, IBM, 1972) | FIG. 1 | https://patents.google.com/patent/US3653066A/en |
+| us387571-fig1.png | US 387,571 | Storm-door structure (Theophilus Van Kannel, 1888) | FIG. 1·2 | https://patents.google.com/patent/US387571A/en |
+| us470918-fig1.png | US 470,918 | Endless conveyer or elevator (Jesse W. Reno, 1892) | FIG. 1·3 | https://patents.google.com/patent/US470918A/en |
+| us2196914-fig1.png | US 2,196,914 | Folding basket carriage for self-service stores (Sylvan N. Goldman, 1940) | FIG. 1·4 | https://patents.google.com/patent/US2196914A/en |
+| paris-1878-snowglobe.png | — (특허 아님) | Reports of the U.S. Commissioners to the Paris Universal Exposition, 1878, Vol. III (1880) | p. 266 ‘Paper weights’ | https://archive.org/details/reportsofuniteds03unit_0 |
 
 이미지 파일 모두 60점(도면 59장 + 초상 1장). 30편 가운데 27편에 원문 도면을 실었고(S1은 FIG. 1과 FIG. 4 두 장), 원문 도면이 없는 S4·C1·C2·C4는 특허공보·연대기 색인·화학 구조식·초상화로 대체했습니다(아래). 자체 SVG 도해(`#ill-charter`·`#ill-map`·`#ill-flask`)는 더 이상 쓰지 않습니다.
 
@@ -85,6 +94,17 @@
 - **아마존**(S17)도 원래 주제였던 1-Click 주문 특허가 이미 S9에 있어, 같은 회사의 예측 배송 특허(US 8,615,473)로 바꿨습니다.
 - **US 2,741,079**(테트라팩)은 1956년 등록본 PDF의 스캔 품질이 낮아 300dpi 렌더링 후에도 선이 거칠 수 있습니다. 원문 그대로의 상태입니다.
 - 이번 14편 도면은 모두 Google Patents 원문 PDF(patentimages)에서 받았습니다. 다만 이 작업 환경에서는 patents.google.com 페이지가 HTTP 503으로 막혀 있어, 서지 확인은 Google Patents 페이지를 다른 경로로 읽어 수행했습니다(등록번호·발명자·출원일·등록일·청구항 확인 완료).
+
+## 2027-01-09 ~ 01-18 연재분 (S40~S44 · C40~C44 10편)
+
+이번 10편의 사료는 원칙을 한 번 더 조였다. **실제 특허가 있으면 원문 도면을, 도면면이 없는 특허는 명세서 첫 쪽을, 특허가 없는 발명은 그 발명을 둘러싼 실제 문서를** 싣고, 어떤 경우에도 그럴듯한 가짜 도해를 그려 넣지 않았다.
+
+- **US 2,230,654**(테플론, S44)는 공개 원문 두 쪽에 도면면이 없다. 첫 쪽 머리말에 `No Drawing` 이라고 인쇄돼 있고, 청구항은 3개다. 표시판 대신 그 **명세서 첫 쪽 300dpi 스캔**을 `us2230654-spec1.png` 로 실었다.
+- **마그네틱 띠**(C40)는 IBM이 **특허를 내지 않은** 발명이다. Forrest Parry가 1960년 11월 6일자 IBM Technical Disclosure Bulletin(Vol. 3, No. 6, p. 8)에 「Identification Card」로 공개했고, 카드 자체에는 특허번호가 없다. 그래서 그림은 IBM이 실제로 낸 **카드 판독·인쇄 단말기 특허 US 3,653,066**(1972)의 FIG. 1을 쓰고, 캡션에 ‘카드가 아니라 카드를 읽는 기계의 특허’라고 명시했다.
+- **스노우글러브**(C44)는 오스트리아 특허 「Glaskugel mit Schnee-Effekt」의 번호·원문·도면을 확인하지 못했다. 대신 페르지보다 20여 년 앞서 같은 물건을 설명한 **1878년 파리 만국박람회 미국 위원회 보고서 266쪽**(archive.org 공개 스캔)을 실었다. ‘최초 발명’ 서사를 본문에서 바로잡는 근거가 되는 사료다.
+- **US 1,760,820**(스카치테이프, S43)은 이전 커밋(`f2927f1`)에서 이미 받아 둔 `us1760820-fig1.png`(FIG. 1)를 그대로 썼다. 새로 크롭하지 않았다.
+- 이번 10편의 크롭 좌표는 `tools/patent_figures_next.json` 에 `s40`~`s44`, `c40`~`c43` 항목으로 들어 있고, `python3 tools/patent_crop_next.py` 로 다시 만들 수 있다. C44의 보고서 페이지는 크롭 도구 대상이 아니라 archive.org 이미지에서 여백만 정리한 파일이다.
+- 작업 중 patents.google.com 이 간헐적으로 HTTP 503을 돌려주어, 카드 판독기 특허는 **USPTO 공식 PDF 주소**(`image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3653066`)에서 직접 받아 300dpi로 렌더링했다.
 
 ## 2026-12-06 ~ 12-19 연재분 (원문 도면 14편)
 

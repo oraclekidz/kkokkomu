@@ -309,7 +309,7 @@ STORIES = [
    ("USPTO, 「Perseverance, thy name is Bette」 (Journeys of Innovation, 2023)", "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/perseverance-thy-name-bette", "1951년 주방 믹서, 1956년 400달러 출원료, 배합의 영업비밀 전환"),
    ("Lemelson Center, 「Bette Graham」", "https://lemelson.mit.edu/resources/bette-graham", "미스테이크 아웃, 1956년 회사, 1958년 해고와 개명"),
    ("National Women’s History Museum, 「Three Every-day Items Invented by Women」", "https://www.womenshistory.org/articles/three-every-day-items-invented-women", "월급 300달러, 1968년 공장, 1979년 4,750만 달러 매각")],
- "tail": ("그렇다면 이 연재의 첫 편으로 돌아가 보자.",
-          "1995년 6월 20일 등록된 컵 홀더 특허는 왜 스타벅스의 컵을 피해 만들어졌을까. 스무 편의 특허가 서로 이어져 다시 첫 장으로 돌아간다. S1에서 다시 만난다."),
+ "tail": ("그렇다면 신용카드 뒷면의 검은 띠는 누가 처음 붙였을까?",
+          "1960년, IBM의 한 엔지니어가 카드에 자성 테이프를 붙이지 못해 퇴근했다. 부엌에서 다리미를 들고 있던 아내가 한마디 했다. 다음 이야기에서 이어진다."),
 },
 ]
