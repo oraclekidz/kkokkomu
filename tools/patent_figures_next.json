@@ -337,18 +337,5 @@
   ],
   "file": "us2230654-spec1.png",
   "story_fig": "SPEC. p.1"
- },
- {
-  "story": "c40",
-  "patent": "US3653066A",
-  "page": 2,
-  "box": [
-   0.03,
-   0.02,
-   0.97,
-   0.62
-  ],
-  "file": "us3653066-fig1.png",
-  "story_fig": "FIG. 1"
  }
 ]

@@ -105,5 +105,8 @@ python3 tools/nofig_dossier.py                   # 미출원 편 기록 카드(S
 | S30 WD-40 | C (미출원·영업비밀) | `wd40-nopatent.jpg` — 기밀 문서 카드 + `TRADE SECRET` 스탬프 | 2026-11-29 |
 | S37 켈로그 (US 558,393) | B (도면면 없음) | `us558393-spec1.png` — USPTO 명세서 첫 페이지 스캔 | 2026-11-29 |
 | C39 리퀴드 페이퍼 | C (미출원·영업비밀) | `liquid-paper-nopatent.jpg` — 기밀 문서 카드 + `TRADE SECRET` 스탬프 | 2026-11-29 |
+| S44 테플론 (US 2,230,654) | B (도면면 없음) | `us2230654-spec1.png` — USPTO 명세서 첫 페이지 스캔(`No Drawing` 인쇄) | 2026-11-30 |
+| C40 마그네틱 띠 | C (미출원 · 기술공보 공개) | `magstripe-nopatent.jpg` — 기록 카드 + `NO PATENT` 스탬프 | 2026-11-30 |
+| C44 스노우글로브 | A´ (특허 원문 미확보) | `paris-1878-snowglobe.jpg` — 1878년 파리 만국박람회 미국 위원회 보고서 266쪽 (선행 기록) | 2026-11-30 |
 
 이 표는 새 사례가 생길 때마다 한 줄씩 추가합니다.

@@ -70,11 +70,11 @@
 | us4591071-fig1.png | US 4,591,071 | Squirt gun (Lonnie G. Johnson, 1986) | FIG. 1 | https://patents.google.com/patent/US4591071A/en |
 | us3819587-fig1.png | US 3,819,587 | Wholly aromatic carbocyclic polycarbonamide fiber… (Stephanie L. Kwolek, DuPont, 1974) | FIG. 1 | https://patents.google.com/patent/US3819587A/en |
 | us2230654-spec1.png | US 2,230,654 | Tetrafluoroethylene polymers (Roy J. Plunkett, Kinetic Chemicals, 1941) | 도면 없음 — 명세서 첫 쪽 | https://patents.google.com/patent/US2230654A/en |
-| us3653066-fig1.png | US 3,653,066 | Magnetic transfer imprinter (David Royse·Guenther K. Machol, IBM, 1972) | FIG. 1 | https://patents.google.com/patent/US3653066A/en |
 | us387571-fig1.png | US 387,571 | Storm-door structure (Theophilus Van Kannel, 1888) | FIG. 1·2 | https://patents.google.com/patent/US387571A/en |
 | us470918-fig1.png | US 470,918 | Endless conveyer or elevator (Jesse W. Reno, 1892) | FIG. 1·3 | https://patents.google.com/patent/US470918A/en |
+| magstripe-nopatent.jpg | — (특허 미출원) | 마그네틱 띠 기록 카드 (Forrest C. Parry, IBM, 1960) | 편집부 기록 카드 + NO PATENT 스탬프 | https://www.ibm.com/history/magnetic-stripe |
 | us2196914-fig1.png | US 2,196,914 | Folding basket carriage for self-service stores (Sylvan N. Goldman, 1940) | FIG. 1·4 | https://patents.google.com/patent/US2196914A/en |
-| paris-1878-snowglobe.png | — (특허 아님) | Reports of the U.S. Commissioners to the Paris Universal Exposition, 1878, Vol. III (1880) | p. 266 ‘Paper weights’ | https://archive.org/details/reportsofuniteds03unit_0 |
+| paris-1878-snowglobe.jpg | — (특허 아님) | Reports of the U.S. Commissioners to the Paris Universal Exposition, 1878, Vol. III (1880) | p. 266 ‘Paper weights’ | https://archive.org/details/reportsofuniteds03unit_0 |
 
 이미지 파일 모두 60점(도면 59장 + 초상 1장). 30편 가운데 27편에 원문 도면을 실었고(S1은 FIG. 1과 FIG. 4 두 장), 원문 도면이 없는 S4·C1·C2·C4는 특허공보·연대기 색인·화학 구조식·초상화로 대체했습니다(아래). 자체 SVG 도해(`#ill-charter`·`#ill-map`·`#ill-flask`)는 더 이상 쓰지 않습니다.
 
@@ -100,11 +100,11 @@
 이번 10편의 사료는 원칙을 한 번 더 조였다. **실제 특허가 있으면 원문 도면을, 도면면이 없는 특허는 명세서 첫 쪽을, 특허가 없는 발명은 그 발명을 둘러싼 실제 문서를** 싣고, 어떤 경우에도 그럴듯한 가짜 도해를 그려 넣지 않았다.
 
 - **US 2,230,654**(테플론, S44)는 공개 원문 두 쪽에 도면면이 없다. 첫 쪽 머리말에 `No Drawing` 이라고 인쇄돼 있고, 청구항은 3개다. 표시판 대신 그 **명세서 첫 쪽 300dpi 스캔**을 `us2230654-spec1.png` 로 실었다.
-- **마그네틱 띠**(C40)는 IBM이 **특허를 내지 않은** 발명이다. Forrest Parry가 1960년 11월 6일자 IBM Technical Disclosure Bulletin(Vol. 3, No. 6, p. 8)에 「Identification Card」로 공개했고, 카드 자체에는 특허번호가 없다. 그래서 그림은 IBM이 실제로 낸 **카드 판독·인쇄 단말기 특허 US 3,653,066**(1972)의 FIG. 1을 쓰고, 캡션에 ‘카드가 아니라 카드를 읽는 기계의 특허’라고 명시했다.
+- **마그네틱 띠**(C40)는 IBM이 **특허를 내지 않은** 발명이다. Forrest Parry가 1960년 11월 6일자 IBM Technical Disclosure Bulletin(Vol. 3, No. 6, p. 8)에 「Identification Card」로 공개했고, 카드 자체에는 특허번호가 없다. 그래서 C 경우로 처리해 `tools/nofig_dossier.py` 로 **기록 카드**(`magstripe-nopatent.jpg`, 1200×1400)를 만들었다. 카드에는 발명·특허 없음·기술공보 게재 정보·표준화 연도·근거만 적고, 붉은 `NO PATENT` 스탬프와 ‘편집부 작성’ 꼬리말을 넣었다. IBM이 1972년에 받은 카드 판독기 특허(US 3,653,066)는 본문에서만 설명한다.
 - **스노우글러브**(C44)는 오스트리아 특허 「Glaskugel mit Schnee-Effekt」의 번호·원문·도면을 확인하지 못했다. 대신 페르지보다 20여 년 앞서 같은 물건을 설명한 **1878년 파리 만국박람회 미국 위원회 보고서 266쪽**(archive.org 공개 스캔)을 실었다. ‘최초 발명’ 서사를 본문에서 바로잡는 근거가 되는 사료다.
 - **US 1,760,820**(스카치테이프, S43)은 이전 커밋(`f2927f1`)에서 이미 받아 둔 `us1760820-fig1.png`(FIG. 1)를 그대로 썼다. 새로 크롭하지 않았다.
 - 이번 10편의 크롭 좌표는 `tools/patent_figures_next.json` 에 `s40`~`s44`, `c40`~`c43` 항목으로 들어 있고, `python3 tools/patent_crop_next.py` 로 다시 만들 수 있다. C44의 보고서 페이지는 크롭 도구 대상이 아니라 archive.org 이미지에서 여백만 정리한 파일이다.
-- 작업 중 patents.google.com 이 간헐적으로 HTTP 503을 돌려주어, 카드 판독기 특허는 **USPTO 공식 PDF 주소**(`image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3653066`)에서 직접 받아 300dpi로 렌더링했다.
+- 작업 중 patents.google.com 이 간헐적으로 HTTP 503을 돌려주어, 필요한 원문은 300dpi PDF를 이미 받아 둔 `/workspace/patent_src` 사본과 USPTO 공식 PDF 주소로 보완했다.
 
 ## 2026-12-06 ~ 12-19 연재분 (원문 도면 14편)
 
