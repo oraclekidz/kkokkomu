@@ -280,6 +280,6 @@ STORIES = [
   ("The Boston Globe, 「How Clarence Birdseye conquered the freezer」 (2012. 4. 29)", "https://www.bostonglobe.com/magazine/2012/04/28/how-clarence-birdseye-concuered-freezer/lfSgzELwFVRv3EXPKJ7W0M/story.html", "래브라도의 얼음낚시, 얼음 결정의 크기, 1927. 6. 18 출원, 2인치 블록과 압착판"),
   ("Wikipedia, 「Clarence Birdseye」", "https://en.wikipedia.org/wiki/Clarence_Birdseye", "1886년 출생, 1912~1915 래브라도, 1922년 실험, 1924년 파산과 제너럴 시푸드, 1929년 매각")
  ],
- "tail": ("그렇다면 이 연재의 첫 장으로 돌아가 보자.", "브랜드 비화 쉰아홉 편과 기발한 특허 쉰아홉 편, 모두 백열여덟 편이 여기서 끝난다. 첫 이야기는 1995년 6월 20일 등록된 컵 홀더 특허였다. 스타벅스의 종이컵을 피해 만들어진 슬리브 하나에서 다시 시작한다. S1에서 다시 만난다.")
+ "tail": ("그렇다면 술집의 달걀 타이머가 어떻게 1960년대의 램프가 되었나?", "1940년대 영국 술집의 난로 위에는 왁스가 오르내리는 달걀 타이머가 있었다. 한 사업가가 그 아래에 전구를 넣었다. 다음 이야기에서 이어진다.")
 },
 ]

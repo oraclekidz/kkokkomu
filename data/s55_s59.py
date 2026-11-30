@@ -280,6 +280,6 @@ STORIES = [
   ("BBC News, 「Merthyr Tydfil: The industrial town that paved the way for Viagra」 (2023. 12. 7)", "https://www.bbc.co.uk/news/uk-wales-67417111", "1992년 머서티드빌 시험, 열흘간 하루 세 번, 지원자 증언, 1998년 출시와 매출"),
   ("FDA, 「Viagra (sildenafil) NDA 20-895」", "https://www.accessdata.fda.gov/drugsatfda_docs/NDA/98/viagra/ADMIN_DOC.PDF", "상표·일반명, 1998년 허가 서류")
  ],
- "tail": ("그렇다면 이 연재의 첫 장으로 돌아가 보자.", "브랜드 비화 쉰아홉 편은 여기서 끝난다. 다음은 기발한 특허의 첫 장, 1449년 영국 왕의 편지다. 유리창 하나에 20년의 독점이 붙었다. C1에서 다시 만난다.")
+ "tail": ("그렇다면 고무가 계절을 견디지 못하던 시절, 그것을 고치는 데 25년을 쓴 사람은 누구였나?", "1839년 매사추세츠의 잡화점에서 손에 쥔 고무 한 조각이 난로 위에 떨어졌다. 그것은 녹지 않았다. 다음 이야기에서 이어진다.")
 },
 ]
