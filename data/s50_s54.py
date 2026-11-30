@@ -287,7 +287,7 @@ STORIES = [
    ("Corning Museum of Glass, 「The Beginning of Pyrex」", "https://pyrex.cmog.org/content/beginning-pyrex", "노넥스와 신호등, 베시 리틀턴의 배터리 항아리, 설리번·테일러의 특허, 이름의 유래, 가정학 교사의 시험"),
    ("Smithsonian Magazine, 「How Pyrex Reinvented Glass For a New Age」 (2015. 6. 5)", "https://www.smithsonianmag.com/innovation/how-pyrex-reinvented-glass-new-age-180955513/", "1913년 코닝 합류, 1914년의 캐서롤, 1915년 출시, 1936년 특허 만료와 배합 전환"),
    ("Smithsonian Magazine·USPTO, 「The Patents Behind Pumpkin Pie」 (2018. 11. 21)", "https://www.smithsonianmag.com/sponsored/patents-behind-pumpkin-pie-180970857/", "1915. 6. 24 출원, 1919. 5. 27 두 특허(1,304,622·1,304,623), 상표 115,846, 첫 4년 400만 개")]
- , "tail": ("그렇다면 모든 특허의 첫 장으로 돌아가 보자.",
-          "브랜드 비화 쉰네 편은 여기서 끝난다. 다음은 기발한 특허의 첫 장, 1449년 영국 왕의 편지다. 유리창 하나에 20년의 독점이 붙었다. C1에서 다시 만난다.")
+ , "tail": ("그렇다면 유전의 기름때가 어떻게 미국의 약장에 들어갔을까?",
+          "1859년 펜실베이니아 유정의 펌프 막대에 붙던 검은 왁스가 1872년 특허를 받고, 1874년에는 1분에 한 병씩 팔렸다. 다음 이야기에서 이어진다.")
 },
 ]
