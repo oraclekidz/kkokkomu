@@ -75,6 +75,16 @@
 | magstripe-nopatent.jpg | — (특허 미출원) | 마그네틱 띠 기록 카드 (Forrest C. Parry, IBM, 1960) | 편집부 기록 카드 + NO PATENT 스탬프 | https://www.ibm.com/history/magnetic-stripe |
 | us2196914-fig1.png | US 2,196,914 | Folding basket carriage for self-service stores (Sylvan N. Goldman, 1940) | FIG. 1·4 | https://patents.google.com/patent/US2196914A/en |
 | paris-1878-snowglobe.jpg | — (특허 아님) | Reports of the U.S. Commissioners to the Paris Universal Exposition, 1878, Vol. III (1880) | p. 266 ‘Paper weights’ | https://archive.org/details/reportsofuniteds03unit_0 |
+| us2435720-fig1.png | US 2,435,720 | Apparatus for exposing and processing photographic film (Edwin H. Land, Polaroid, 1948) | FIG. I (단면) | https://patents.google.com/patent/US2435720A/en |
+| us4131919-fig1.png | US 4,131,919 | Electronic still camera (Gareth A. Lloyd·Steven J. Sasson, Eastman Kodak, 1978) | FIG. 1·3·4 | https://patents.google.com/patent/US4131919A/en |
+| us2297691-fig1.png | US 2,297,691 | Electrophotography (Chester F. Carlson, 1942) | FIG. 1~10 | https://patents.google.com/patent/US2297691A/en |
+| us3906166-fig1.png | US 3,906,166 | Radio telephone system (Martin Cooper 외 5인, Motorola, 1975) | FIG. 1 (셀 배치) | https://patents.google.com/patent/US3906166A/en |
+| usd183626-fig1.png | US D 183,626 | Flying toy (Walter Frederick Morrison, 1958) | FIG. 1·2 | https://patents.google.com/patent/USD183626S/en |
+| us1867377-fig4.png | US 1,867,377 | Machine for slicing an entire loaf of bread at a single operation (Otto F. Rohwedder, 1932) | FIG. 4 | https://patents.google.com/patent/US1867377A/en |
+| us355139-fig1.png | US 355,139 | Dish-washing machine (Josephine G. Cochran, 1886) | FIG. I | https://patents.google.com/patent/US355139A/en |
+| us743801-fig1.png | US 743,801 | Window cleaning device (Mary Anderson, 1903) | Fig. 1·2 | https://patents.google.com/patent/US743801A/en |
+| us2390636-fig6.png | US 2,390,636 | Writing instrument (Laszlo Jozsef Biro, 1945) | FIG. 6 (잉크 통로) | https://patents.google.com/patent/US2390636A/en |
+| us1505592-fig1.png | US 1,505,592 | Frozen confectionery (Frank W. Epperson, 1924) | Fig. 1~4 | https://patents.google.com/patent/US1505592A/en |
 
 이미지 파일 모두 60점(도면 59장 + 초상 1장). 30편 가운데 27편에 원문 도면을 실었고(S1은 FIG. 1과 FIG. 4 두 장), 원문 도면이 없는 S4·C1·C2·C4는 특허공보·연대기 색인·화학 구조식·초상화로 대체했습니다(아래). 자체 SVG 도해(`#ill-charter`·`#ill-map`·`#ill-flask`)는 더 이상 쓰지 않습니다.
 
@@ -94,6 +104,17 @@
 - **아마존**(S17)도 원래 주제였던 1-Click 주문 특허가 이미 S9에 있어, 같은 회사의 예측 배송 특허(US 8,615,473)로 바꿨습니다.
 - **US 2,741,079**(테트라팩)은 1956년 등록본 PDF의 스캔 품질이 낮아 300dpi 렌더링 후에도 선이 거칠 수 있습니다. 원문 그대로의 상태입니다.
 - 이번 14편 도면은 모두 Google Patents 원문 PDF(patentimages)에서 받았습니다. 다만 이 작업 환경에서는 patents.google.com 페이지가 HTTP 503으로 막혀 있어, 서지 확인은 Google Patents 페이지를 다른 경로로 읽어 수행했습니다(등록번호·발명자·출원일·등록일·청구항 확인 완료).
+
+## 2027-01-19 ~ 01-28 연재분 (S45~S49 · C45~C49 10편)
+
+이번 10편은 모두 **A(원문 도면 있음)** 이다. 특허 10건 모두 Google Patents 원문 PDF를 300dpi로 렌더링해 도면면만 잘라냈고, 도면이 없는 편이나 기록 카드는 없다. `docs/CREATION_RULES.md` 6절에 새로 올릴 B·C 사례도 없다.
+
+- **US 2,435,720**(랜드 카메라, S45)과 **US 355,139**(코크란 식기세척기, C46)는 원문 PDF의 도면면이 **가로로 눕혀 인쇄**돼 있다. 크롭 뒤 `rotate: -90`으로 세우고, 회전한 상태에서 남는 머리글·서명란은 `inset`으로 덜어 냈다.
+- **US D 183,626**(프리스비, S49)은 디자인 특허라 도면이 두 장뿐이다. 위에서 본 동심원과 옆단면을 함께 실었다. 원문 페이지 위아래에 인쇄된 신청일·참고문헌 줄은 잘라 냈다.
+- **US 2,390,636**(볼펜, C48)은 도면 3매 가운데 펜 전체를 세로로 자른 FIG. 6(제3면)을 실었다. 발명의 핵심인 잉크 통로가 이 한 장에 다 보인다.
+- **US 1,867,377**(식빵 절단기, C45)의 FIG. 4는 칼날 띠가 V자로 늘어선 위에서 본 배열도다. 머리말의 특허번호·발명자·출원일과 발명자 서명을 함께 살렸다.
+- 크롭 좌표는 `tools/patent_figures_next.json` 에 `s45`~`s49`, `c45`~`c49` 항목으로 들어 있고 `python3 tools/patent_crop_next.py s45 s46 s47 s48 s49 c45 c46 c47 c48 c49` 로 다시 만들 수 있다.
+- 작업 중 patents.google.com 이 여러 번 HTTP 503을 돌려주어, 막힌 6건은 `tools/patent_fetch_proxy.py`(웨이백 스냅숏 → patentimages PDF)로 받았다. 서지 정보(발명자·출원일·등록일·도면 장수)는 503 이전에 받아 둔 원문 페이지와 USPTO PDF 머리글로 대조했다.
 
 ## 2027-01-09 ~ 01-18 연재분 (S40~S44 · C40~C44 10편)
 

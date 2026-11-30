@@ -337,5 +337,149 @@
   ],
   "file": "us2230654-spec1.png",
   "story_fig": "SPEC. p.1"
+ },
+ {
+  "story": "s45",
+  "patent": "US2435720A",
+  "page": 1,
+  "box": [
+   0.12,
+   0.04,
+   0.88,
+   0.99
+  ],
+  "rotate": -90,
+  "file": "us2435720-fig1.png",
+  "story_fig": "FIG. I",
+  "inset": [
+   0.255,
+   0.02,
+   0.13,
+   0.05
+  ]
+ },
+ {
+  "story": "s46",
+  "patent": "US4131919A",
+  "page": 2,
+  "box": [
+   0.15,
+   0.03,
+   0.9,
+   0.93
+  ],
+  "file": "us4131919-fig1.png",
+  "story_fig": "FIG. 1"
+ },
+ {
+  "story": "s47",
+  "patent": "US2297691A",
+  "page": 1,
+  "box": [
+   0.17,
+   0.08,
+   0.9,
+   0.88
+  ],
+  "file": "us2297691-fig1.png",
+  "story_fig": "FIG. 1~10"
+ },
+ {
+  "story": "s48",
+  "patent": "US3906166A",
+  "page": 2,
+  "box": [
+   0.14,
+   0.24,
+   0.86,
+   0.9
+  ],
+  "file": "us3906166-fig1.png",
+  "story_fig": "FIG. 1"
+ },
+ {
+  "story": "s49",
+  "patent": "USD183626S",
+  "page": 1,
+  "box": [
+   0.03,
+   0.22,
+   0.87,
+   0.78
+  ],
+  "file": "usd183626-fig1.png",
+  "story_fig": "FIG. 1·2"
+ },
+ {
+  "story": "c45",
+  "patent": "US1867377A",
+  "page": 2,
+  "box": [
+   0.1,
+   0.05,
+   0.9,
+   0.9
+  ],
+  "file": "us1867377-fig4.png",
+  "story_fig": "FIG. 4"
+ },
+ {
+  "story": "c46",
+  "patent": "US355139A",
+  "page": 1,
+  "box": [
+   0.02,
+   0.05,
+   0.95,
+   0.99
+  ],
+  "rotate": -90,
+  "inset": [
+   0.24,
+   0.02,
+   0.17,
+   0.06
+  ],
+  "file": "us355139-fig1.png",
+  "story_fig": "FIG. I"
+ },
+ {
+  "story": "c47",
+  "patent": "US743801A",
+  "page": 1,
+  "box": [
+   0.02,
+   0.05,
+   0.85,
+   0.9
+  ],
+  "file": "us743801-fig1.png",
+  "story_fig": "Fig. 1·2"
+ },
+ {
+  "story": "c48",
+  "patent": "US2390636A",
+  "page": 3,
+  "box": [
+   0.13,
+   0.08,
+   0.85,
+   0.92
+  ],
+  "file": "us2390636-fig6.png",
+  "story_fig": "FIG. 6"
+ },
+ {
+  "story": "c49",
+  "patent": "US1505592A",
+  "page": 1,
+  "box": [
+   0.08,
+   0.12,
+   0.78,
+   0.82
+  ],
+  "file": "us1505592-fig1.png",
+  "story_fig": "Fig. 2·3"
  }
 ]

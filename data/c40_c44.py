@@ -313,7 +313,7 @@ STORIES = [
    ("Smithsonian Magazine, 「How an Experiment to Amplify Light in Hospital Operating Rooms Led to the Accidental Invention of the Snow Globe」 (2024. 12. 27)", "https://www.smithsonianmag.com/innovation/how-an-experiment-to-amplify-light-in-hospital-operating-rooms-led-to-the-accidental-invention-of-the-snow-globe-180985742/", "슈스터쿠겔 실험, 마리아첼 성당 모형, 1900년의 첫 유리구, 1889년 에펠탑 스노우 웨이트"),
    ("Österreichisches Biographisches Lexikon(ÖAW), 「Schneekugel und Silvesterguss: der Erfinder Erwin Perzy I.」 (2014. 12)", "https://www.oeaw.ac.at/acdh/oebl/biographien-des-monats/2014/dezember", "1876년 출생, 그리츠, 1905년 회사 설립, 1908년 수상, 1920년 세 가지 크기와 인도 수출, 1960년 사망, 왁스·플라스틱 눈"),
    ("Reports of the United States Commissioners to the Paris Universal Exposition, 1878, Vol. III, p. 266 (1880)", "https://archive.org/details/reportsofuniteds03unit_0", "“Paper weights of hollow balls filled with water, containing a man with an umbrella… a white powder which, when the paper weight is turned upside down, falls in imitation of a snow storm.”")],
- "tail": ("그렇다면 이 연재의 첫 편으로 돌아가 보자.",
-          "1995년 6월 20일 등록된 컵 홀더 특허는 왜 스타벅스의 컵을 피해 만들어졌을까. 마흔네 편의 브랜드 비화와 마흔네 편의 기발한 특허가 서로 이어져 다시 첫 장으로 돌아간다. S1에서 다시 만난다."),
+ "tail": ("그렇다면 식탁에서 가장 흔한 것이 되기까지 가장 오래 걸린 발명은 무엇일까?",
+          "1912년, 아이오와의 보석상이 빵을 자르는 기계를 만들기 시작했다. 1917년의 불이 설계도를 태웠고, 첫 식빵은 그로부터 11년 뒤에 팔렸다. 다음 이야기에서 이어진다."),
 },
 ]
