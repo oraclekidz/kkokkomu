@@ -294,7 +294,7 @@ STORIES = [
    ("US 1,505,592 A 「Frozen confectionery」 전문", "https://patents.google.com/patent/US1505592A/en", "원출원 1923. 3. 5 · 1924. 6. 11, 분할출원 1924. 7. 19, 등록 1924. 8. 19, Frank W. Epperson"),
    ("National Archives, 「The Frozen Sucker War: Good Humor v. Popsicle」 (Prologue, 2005 봄)", "https://www.archives.gov/publications/prologue/2005/spring/popsicle", "1905년의 컵, 1923년 코니아일랜드 8,000개, 1924년 650만 개, 9월 8일 권리 양도, 1924~26년 특허 소송"),
    ("Lemelson-MIT, 「Frank Epperson」", "https://lemelson.mit.edu/resources/frank-epperson", "1894년 출생, 11세의 사고, 1923년의 재발견, ‘엡시클’과 자녀들의 이름")],
- "tail": ("그렇다면 이 연재의 첫 편으로 돌아가 보자.",
-          "1995년 6월 20일 등록된 컵 홀더 특허는 왜 스타벅스의 컵을 피해 만들어졌을까. 마흔아홉 편의 브랜드 비화와 마흔아홉 편의 기발한 특허가 서로 이어져 다시 첫 장으로 돌아간다. S1에서 다시 만난다."),
+ "tail": ("그렇다면 48년 동안 열리지 않던 것을 연 도구는 무엇일까?",
+          "1810년에 만들어진 주석 통에는 이렇게 적혀 있었다. “끝에서 가까운 곳을 끌과 망치로 잘라 열 것.” 그 통을 위한 도구가 미국에서 특허를 받은 것은 1858년 1월 5일이다. 다음 이야기에서 이어진다."),
 },
 ]
