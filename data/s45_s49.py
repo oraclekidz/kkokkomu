@@ -294,7 +294,7 @@ STORIES = [
    ("World Flying Disc Federation, 「Timeline of early history of Flying Disc Play」", "https://wfdf.sport/2011/04/timeline-of-early-history-of-flying-disc-play-1871-1995/", "1871년 프리스비 파이 컴퍼니, 1955년 화이트험오의 첫 목격, 1957년 판권 인수, 1958년 디자인 특허, 1959년 상표 등록"),
    ("Phil Kennedy, 「The History of the Frisbee」 (2014)", "https://www.flatflip.com/downloads/A%20Short%20History%20of%20the%20Frisbee.pdf", "1948년 플라잉 소서, 1955년 플루토 플래터, 1957. 1. 23 계약과 6월의 개명, 1964년 헤드릭"),
    ("Connecticut History(CT Humanities), 「A Pie Tin’s Soaring Sales」", "https://connecticuthistory.org/a-pie-tins-soaring-sales/", "브리지포트 파이집과 예일 학생들의 접시 던지기, 1957년 빵집 폐업, 1994년 마텔 이관, 2억 장")],
- "tail": ("그렇다면 모든 특허의 첫 장으로 돌아가 보자.",
-          "브랜드 비화 마흔아홉 편은 여기서 끝난다. 다음은 기발한 특허의 첫 장, 1449년 영국 왕의 편지다. 유리창 하나에 20년의 독점이 붙었다. C1에서 다시 만난다."),
+ "tail": ("그렇다면 선반에서 떨어진 용수철 하나는 어떻게 장난감이 됐을까?",
+          "1943년 필라델피아의 조선소에서 계기 받침용 용수철 하나가 선반에서 떨어져 계단을 걸어 내려갔다. 전쟁용 부품이던 그것은 2년 뒤 백화점에서 90분 만에 400개가 팔렸다. 다음 이야기에서 이어진다."),
 },
 ]
