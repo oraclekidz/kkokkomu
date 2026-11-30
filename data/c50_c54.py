@@ -287,7 +287,7 @@ STORIES = [
    ("The Encyclopedia of Oklahoma History and Culture, 「Parking Meter」", "https://www.okhistory.org/publications/enc/entry?entry=PA015", "1932. 12. 21 첫 출원, OSU 공모전, ‘검은 마리아’, 매크닉, 1935. 7. 16 175대, 5센트와 20달러"),
    ("Encyclopedia of the Great Plains, 「Parking Meter」", "https://plainshumanities.unl.edu/encyclopedia/doc/egp.tra.023.html", "분필 단속의 5~10퍼센트 효과, 투에센·헤일, 1933. 11 두 번째 출원, 1935년 회사 설립"),
    ("Hagley Museum, 「On this date, May 24, in 1938」", "https://www.hagley.org/research/news/hagley-vault/date-may-24-1938", "1928년 첫 특허(배브슨), 1935. 5. 13 출원, 1938. 5. 24 등록, 1935. 7. 16 첫 설치")]
- , "tail": ("그렇다면 이 연재의 첫 장으로 돌아가 보자.",
-          "브랜드 비화 쉰네 편과 기발한 특허 쉰네 편, 모두 백여덟 편이 여기서 끝난다. 첫 이야기는 1995년 6월 20일 등록된 컵 홀더 특허였다. 스타벅스의 종이컵을 피해 만들어진 슬리브 하나에서 다시 시작한다. S1에서 다시 만난다.")
+ , "tail": ("그렇다면 여름에 딴 열매를 겨울에도 그대로 먹는 방법은 어떻게 특허가 되었을까?",
+          "1858년, 양철공은 병의 나사산을 목 꼭대기와 어깨 양쪽에서 일부러 멈추게 했다. 그 작은 생략이 뚜껑을 밀폐시켰다. 다음 이야기에서 이어진다.")
 },
 ]

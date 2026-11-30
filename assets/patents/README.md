@@ -85,6 +85,16 @@
 | us743801-fig1.png | US 743,801 | Window cleaning device (Mary Anderson, 1903) | Fig. 1·2 | https://patents.google.com/patent/US743801A/en |
 | us2390636-fig6.png | US 2,390,636 | Writing instrument (Laszlo Jozsef Biro, 1945) | FIG. 6 (잉크 통로) | https://patents.google.com/patent/US2390636A/en |
 | us1505592-fig1.png | US 1,505,592 | Frozen confectionery (Frank W. Epperson, 1924) | Fig. 1~4 | https://patents.google.com/patent/US1505592A/en |
+| us127568-spec1.png | US 127,568 | Improvement in products from petroleum / Vaseline (Robert A. Chesebrough, 1872) | 도면 없음 — 명세서 첫 면 | https://patents.google.com/patent/US127568A/en |
+| us107701-spec1.png | US 107,701 | Improvement in pepper-sauce (Edmund McIlhenny, 1870) | 도면 없음 — 명세서 첫 면 | https://patents.google.com/patent/US107701A/en |
+| us8294-fig1.png | US 8,294 | Improvement in sewing-machines (Isaac M. Singer, 1851) | Fig. 1 | https://patents.google.com/patent/US8294A/en |
+| us3454279-fig3.png | US 3,454,279 | Apparatus for playing a game wherein the players constitute the game pieces / Twister (Charles F. Foley·Neil W. Rabens, Milton Bradley, 1969) | FIG. 3 | https://patents.google.com/patent/US3454279A/en |
+| us5250534-spec1.png | US 5,250,534 | Pyrazolopyrimidinone antianginal agents / sildenafil (Andrew S. Bell·David Brown·Nicholas K. Terrett, Pfizer, 1993) | 도면 없음 — 공보 첫 면 | https://patents.google.com/patent/US5250534A/en |
+| us22186-fig1.png | US 22,186 | Improvement in screw-neck bottles / Mason jar (John L. Mason, 1858) | 도면 A | https://patents.google.com/patent/US22186A/en |
+| us2442141-spec1.png | US 2,442,141 | Method for production of penicillin (Andrew J. Moyer, USDA, 1948) | 도면 없음 — 명세서 첫 면 | https://patents.google.com/patent/US2442141A/en |
+| us2524035-fig1.png | US 2,524,035 | Three-electrode circuit element utilizing semiconductive materials (John Bardeen·Walter H. Brattain, Bell Labs, 1950) | FIG. 1·1A | https://patents.google.com/patent/US2524035A/en |
+| us3408429-fig1.png | US 3,408,429 | Method for centrifugal casting a contact lens (Otto Wichterle, Czechoslovak Academy of Sciences, 1968) | Fig. 1·2 | https://patents.google.com/patent/US3408429A/en |
+| us1773079-fig1.png | US 1,773,079 | Method of preparing food products / quick freezing (Clarence Birdseye, Frosted Foods, 1930) | Fig. 1 | https://patents.google.com/patent/US1773079A/en |
 
 이미지 파일 모두 60점(도면 59장 + 초상 1장). 30편 가운데 27편에 원문 도면을 실었고(S1은 FIG. 1과 FIG. 4 두 장), 원문 도면이 없는 S4·C1·C2·C4는 특허공보·연대기 색인·화학 구조식·초상화로 대체했습니다(아래). 자체 SVG 도해(`#ill-charter`·`#ill-map`·`#ill-flask`)는 더 이상 쓰지 않습니다.
 
@@ -104,6 +114,16 @@
 - **아마존**(S17)도 원래 주제였던 1-Click 주문 특허가 이미 S9에 있어, 같은 회사의 예측 배송 특허(US 8,615,473)로 바꿨습니다.
 - **US 2,741,079**(테트라팩)은 1956년 등록본 PDF의 스캔 품질이 낮아 300dpi 렌더링 후에도 선이 거칠 수 있습니다. 원문 그대로의 상태입니다.
 - 이번 14편 도면은 모두 Google Patents 원문 PDF(patentimages)에서 받았습니다. 다만 이 작업 환경에서는 patents.google.com 페이지가 HTTP 503으로 막혀 있어, 서지 확인은 Google Patents 페이지를 다른 경로로 읽어 수행했습니다(등록번호·발명자·출원일·등록일·청구항 확인 완료).
+
+## 2027-02-08 ~ 02-17 연재분 (S55~S59 · C55~C59 10편)
+
+이번 10편은 **A 6편 · B 4편**이다. 원문 도면이 있는 6편은 Google Patents 원문 PDF를 300dpi로 렌더링해 도면면만 잘랐고, 도면면이 없는 4편은 명세서·공보 첫 면을 그대로 실었다. 기록 카드(C)는 없다.
+
+- **US 127,568**(바셀린, S55)·**US 107,701**(타바스코, S56)은 19세기 문서라 도면이 아예 없다. 명세서 첫 면에 발명자·특허번호·특허일이 인쇄되어 있어 그대로 B 사료로 썼다. 타바스코 쪽은 원본 스캔 아래쪽에 검은 스캔 띠가 있어 띠 위에서 잘랐다.
+- **US 5,250,534**(비아그라, S59)와 **US 2,442,141**(페니실린, C56)은 공보·명세서 첫 면에 `No Drawings`·`No Drawing`이 인쇄되어 있다. 비아그라 쪽은 구조식이 본문에 인쇄되어 있을 뿐 도면면이 없다.
+- **US 8,294**(싱어, S57)는 원본 페이지 오른쪽에 세로 검은 스캔 띠가 있어 띠 왼쪽에서 잘랐다. **US 22,186**(메이슨 병, C55)은 손으로 쓴 제목과 발명자 서명까지 함께 살려 한 장의 도면 사료로 만들었다.
+- **US 3,408,429**(소프트 렌즈, C58)는 Fig. 1만 자르면 긴 변이 1,300px에 못 미쳐, 같은 방식의 실시예인 Fig. 2까지 함께 실었다. **US 2,524,035**(트랜지스터, C57)는 FIG. 1 회로와 FIG. 1A 단면을 함께 실었다.
+- 크롭 좌표는 `tools/patent_figures_next.json` 에 `s57`·`s58`·`c55`·`c57`·`c58`·`c59` 항목으로 들어 있고 `python3 tools/patent_crop_next.py s57 s58 c55 c57 c58 c59` 로 다시 만들 수 있다. B 4편은 페이지 첫 면에서 여백만 정리한 파일이라 크롭 좌표 대상이 아니다.
 
 ## 2027-01-19 ~ 01-28 연재분 (S45~S49 · C45~C49 10편)
 
