@@ -805,5 +805,135 @@
   ],
   "file": "us2431878-spec1.png",
   "story_fig": "NO DRAWING"
+ },
+ {
+  "story": "s65",
+  "patent": "US3821715A",
+  "page": 1,
+  "box": [
+   0.08,
+   0.54,
+   0.92,
+   0.97
+  ],
+  "file": "us3821715-fig1.png",
+  "story_fig": "FIG. 1"
+ },
+ {
+  "story": "s66",
+  "patent": "US872795A",
+  "page": 1,
+  "box": [
+   0.08,
+   0.05,
+   0.92,
+   0.94
+  ],
+  "file": "us872795-fig1.png",
+  "story_fig": "FIG. 1~8"
+ },
+ {
+  "story": "s67",
+  "patent": "US1150523A",
+  "page": 1,
+  "box": [
+   0.1,
+   0.09,
+   0.92,
+   0.9
+  ],
+  "file": "us1150523-fig1.png",
+  "story_fig": "FIG. 1·1a"
+ },
+ {
+  "story": "s68",
+  "patent": "US88929A",
+  "page": 1,
+  "box": [
+   0.1,
+   0.07,
+   0.92,
+   0.94
+  ],
+  "file": "us88929-fig1.png",
+  "story_fig": "FIG. 1~6"
+ },
+ {
+  "story": "s69",
+  "patent": "US223898A",
+  "page": 1,
+  "box": [
+   0.12,
+   0.07,
+   0.95,
+   0.9
+  ],
+  "file": "us223898-fig1.png",
+  "story_fig": "FIG. 1~3"
+ },
+ {
+  "story": "c65",
+  "patent": "US1773980A",
+  "page": 2,
+  "box": [
+   0.08,
+   0.08,
+   0.92,
+   0.9
+  ],
+  "file": "us1773980-fig2.png",
+  "story_fig": "FIG. 2·3"
+ },
+ {
+  "story": "c66",
+  "patent": "US64088A",
+  "page": 1,
+  "box": [
+   0.03,
+   0.03,
+   0.97,
+   0.95
+  ],
+  "file": "us64088-fig1.png",
+  "story_fig": "FIG. 1"
+ },
+ {
+  "story": "c67",
+  "patent": "US638920A",
+  "page": 1,
+  "box": [
+   0.09,
+   0.07,
+   0.88,
+   0.93
+  ],
+  "file": "us638920-fig1.png",
+  "story_fig": "FIG. 1~3"
+ },
+ {
+  "story": "c68",
+  "patent": "US3653474A",
+  "page": 1,
+  "box": [
+   0.17,
+   0.375,
+   0.83,
+   0.83
+  ],
+  "file": "us3653474-fig1.png",
+  "story_fig": "FIG. 1"
+ },
+ {
+  "story": "c69",
+  "patent": "US79265A",
+  "page": 2,
+  "box": [
+   0.08,
+   0.03,
+   0.95,
+   0.9
+  ],
+  "file": "us79265-fig1.png",
+  "story_fig": "FIG. 1·2·4~8"
  }
 ]
