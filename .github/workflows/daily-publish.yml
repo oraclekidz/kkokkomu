@@ -35,6 +35,16 @@ jobs:
           echo "wait ${delay}s — publish at $(TZ=Asia/Seoul date -d "+${delay} seconds" '+%Y-%m-%d %H:%M KST')"
           sleep "$delay"
 
+      # Commits pushed by hand while the job was waiting belong on the base we build from.
+      # Nothing is committed locally at this point, so a reset is safe when main was rewritten.
+      - name: Pick up commits that landed during the wait
+        run: |
+          if ! git pull --ff-only origin main; then
+            echo "::warning::main cannot be fast-forwarded; resetting to origin/main"
+            git fetch origin main
+            git reset --hard origin/main
+          fi
+
       - name: Build the site (stories dated on or before today, KST)
         run: python3 tools/build_site.py
 
@@ -42,10 +52,58 @@ jobs:
         run: |
           git config user.name  "kkkokkomu-bot"
           git config user.email "contact@rarasister.com"
+
+          # The build output is generated from data/*.py, so after syncing with a newer
+          # main we rebuild and re-record whatever it now produces: amend our publish
+          # commit when it is on top after the rebase, otherwise make a new one.
+          publish_commit() {
+            git add -A
+            if git diff --cached --quiet; then
+              return 0
+            fi
+            if git log -1 --format=%s | grep -q '^chore: publish '; then
+              git commit --amend --no-edit
+            else
+              git commit -m "chore: publish $(TZ=Asia/Seoul date +%Y-%m-%d) story"
+            fi
+          }
+
           git add -A
           if git diff --cached --quiet; then
             echo "nothing to publish today"
             exit 0
           fi
           git commit -m "chore: publish $(TZ=Asia/Seoul date +%Y-%m-%d) story"
-          git push
+
+          # A commit can still land between our build and our push (a manual commit, a
+          # re-dispatch). Retry on the newer main instead of failing the run.
+          for attempt in 1 2 3; do
+            if git push; then
+              echo "pushed on attempt ${attempt}"
+              exit 0
+            fi
+            if [ "${attempt}" -eq 3 ]; then
+              break
+            fi
+            echo "::warning::push rejected (attempt ${attempt}) — main moved; rebasing and rebuilding"
+            git fetch origin main
+            if git pull --rebase --autostash origin main; then
+              :
+            else
+              echo "::warning::rebase conflicted on generated files; resetting to origin/main and rebuilding from source"
+              git rebase --abort || true
+              git reset --hard origin/main
+            fi
+            python3 tools/build_site.py
+            publish_commit
+          done
+
+          echo "::error::could not push the publish commit after 3 attempts"
+          exit 1
+
+
+
+
+
+
+
