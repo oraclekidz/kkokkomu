@@ -93,7 +93,8 @@
       '<a href="/">홈</a>' +
       '<a href="/#stories">이야기 전체</a>' +
       '<a href="/about">소개</a>' +
-      '<a href="/contact">문의</a>';
+      '<a href="/contact">문의</a>' +
+      '<a href="/en/" hreflang="en" lang="en">English edition</a>';
     headerMain.parentNode.insertBefore(panel, headerMain.nextSibling);
 
     var setMenu = function (open) {

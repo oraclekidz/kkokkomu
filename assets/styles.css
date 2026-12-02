@@ -348,6 +348,28 @@ hr {
   background: var(--ink);
 }
 
+/* language switch ------------------------------------------------------- */
+.nav__lang {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  border: 1px solid var(--hair-strong);
+  border-radius: 999px;
+  padding: 4px 10px;
+  line-height: 1.2;
+  align-self: center;
+  white-space: nowrap;
+}
+
+.nav__lang:hover {
+  border-color: var(--accent);
+  color: var(--accent-deep);
+}
+
+.nav__lang::after { display: none !important; }
+
+
 .header-tools {
   display: flex;
   align-items: center;

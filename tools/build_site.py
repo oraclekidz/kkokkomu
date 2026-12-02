@@ -20,6 +20,16 @@ ROOT = os.path.dirname(TOOLS)                    # repository root
 DATA = os.path.join(ROOT, "data")
 TPL = open(os.path.join(TOOLS, "story_template.html"), encoding="utf-8").read()
 
+# ---------------------------------------------------------------- English edition
+EN_DIR = os.path.join(TOOLS, "en")
+EN_TPL_PATH = os.path.join(EN_DIR, "en_page_template.html")
+EN_HOME_PATH = os.path.join(EN_DIR, "en_home_template.html")
+EN_ABOUT_PATH = os.path.join(EN_DIR, "en_about_template.html")
+EN_AUTHOR = "Rarasister"
+EN_AUTHOR_ROLE = "10 years in patent practice"
+EN_AUTHOR_BIO = ("Reads the specifications and drawings published on USPTO, KIPRIS, EPO and "
+                 "Google Patents, and records the moment a company or an invention turned.")
+
 
 def today_kst():
     if ZoneInfo is not None:
@@ -42,6 +52,24 @@ def load(path):
     spec = importlib.util.spec_from_file_location(os.path.basename(path)[:-3], path)
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     return m.STORIES
+
+
+def load_en():
+    """English edition source (tools/en/en_stories.py) — empty when absent."""
+    path = os.path.join(EN_DIR, "en_stories.py")
+    if not os.path.exists(path):
+        return []
+    spec = importlib.util.spec_from_file_location("en_stories", path)
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    return m.EN_STORIES
+
+
+EN_STORIES = load_en()
+EN_BY_ID = {s["id"]: s for s in EN_STORIES}
+
+
+def en_url(sid):
+    return f"/en/stories/{sid}"
 
 
 def e(s):
@@ -161,6 +189,16 @@ def og_image(st):
     return (FALLBACK_OG, 1200, 630)
 
 
+def hreflang_block(ko_href, en_href=None, xdefault=None):
+    """Alternate-language links. Only pages that have an English twin carry them,
+    so a Korean page never points at an English page that does not exist."""
+    out = [f'<link rel="alternate" hreflang="ko" href="{ko_href}">']
+    if en_href:
+        out.append(f'<link rel="alternate" hreflang="en" href="{en_href}">')
+        out.append(f'<link rel="alternate" hreflang="x-default" href="{xdefault or ko_href}">')
+    return "\n".join(out)
+
+
 def head(st, url, img):
     d = st.get("date", TODAY)
     canon = f"{SITE}{url}" if url.startswith("/") else f"{SITE}/{clean_url(url)}"
@@ -176,11 +214,13 @@ def head(st, url, img):
         "about": {"@type": "Patent", "name": st["ptitle"], "identifier": st["patent"]},
     }
     ogimg, ow, oh = og_image(st)
+    en_alt = SITE + en_url(st["id"]) if st["id"] in EN_BY_ID else None
     return f"""<title>{e(st['label'])}. {e(st['title'])} — 꼬꼬무</title>""" + f"""
 <meta name="description" content="{e(st['desc'])}">
 <meta name="theme-color" content="#faf9f6">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{canon}">
+{hreflang_block(canon, en_alt)}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="꼬꼬무 · 특허 이야기">
 <meta property="og:title" content="{e(st['title'])}">
@@ -512,6 +552,421 @@ def ensure_naver_verification(idx):
     return idx
 
 
+def en_date(iso):
+    """2026-11-01 -> 1 Nov 2026"""
+    y, m, d = iso.split("-")
+    return f"{int(d)} {['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][int(m)-1]} {y}"
+
+
+def en_og_image(st):
+    f = st.get("fig") or {}
+    if f.get("img"):
+        return (f"{SITE}/assets/patents/{f['img']}", f.get("w"), f.get("h"))
+    return (FALLBACK_OG, 1200, 630)
+
+
+def en_head(st, ko_url):
+    """Head for one English story: canonical, alternates back to Korean, OG, JSON-LD."""
+    url = en_url(st["id"])
+    canon = SITE + url
+    ko_canon = SITE + ko_url
+    d = st.get("date", TODAY)
+    ld = {
+        "@context": "https://schema.org", "@type": "Article",
+        "headline": st["title"], "description": st["desc"], "inLanguage": "en",
+        "datePublished": d,
+        "author": {"@type": "Person", "name": EN_AUTHOR, "description": EN_AUTHOR_ROLE,
+                   "url": f"{SITE}/en/about#author"},
+        "publisher": {"@type": "Organization", "name": "꼬꼬무 · Patent stories, retold",
+                      "url": SITE + "/en/"},
+        "mainEntityOfPage": canon,
+        "about": {"@type": "Patent", "name": st["ptitle"], "identifier": st.get("patent", "")},
+        "translationOfWork": {"@type": "Article", "url": ko_canon, "inLanguage": "ko"},
+    }
+    ogimg, ow, oh = en_og_image(st)
+    return f"""<title>{e(st['label'])}. {e(st['title'])} — 꼬꼬무 · Patent stories</title>
+<meta name="description" content="{e(st['desc'])}">
+<meta name="theme-color" content="#faf9f6">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="{canon}">
+{hreflang_block(ko_canon, canon, ko_canon)}
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="꼬꼬무 · Patent stories, retold">
+<meta property="og:title" content="{e(st['title'])}">
+<meta property="og:description" content="{e(st['ogdesc'])}">
+<meta property="og:url" content="{canon}">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="article:published_time" content="{d}T19:00:00+09:00">
+<meta property="article:section" content="{e(st['cat'])}">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="{ogimg}">
+<meta property="og:image:width" content="{ow}">
+<meta property="og:image:height" content="{oh}">
+<meta property="og:image:alt" content="{e(st['title'])} — 꼬꼬무">
+<meta name="twitter:image" content="{ogimg}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141413'/%3E%3Ccircle cx='30' cy='29' r='13' fill='none' stroke='%23FAF9F6' stroke-width='3'/%3E%3Ccircle cx='45' cy='44' r='4.5' fill='%23B0492D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/en.css">
+<script type="application/ld+json">
+{json.dumps(ld, ensure_ascii=False, indent=2)}
+</script>"""
+
+
+def en_home_head(live, total_ko):
+    canon = SITE + "/en/"
+    ld = {
+        "@context": "https://schema.org", "@type": "CollectionPage", "name": "꼬꼬무 · English edition",
+        "url": canon, "inLanguage": "en",
+        "description": "Selected patent stories in English from the Korean archive of 꼬꼬무.",
+    }
+    return f"""<title>꼬꼬무 · Patent stories, retold — English edition</title>
+<meta name="description" content="Selected stories from a Korean editorial magazine about patents: the cup sleeve Starbucks designed around, the LEGO brick, slide to unlock, Amazon's one-click, Netflix's adaptive streaming.">
+<meta name="theme-color" content="#faf9f6">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="{canon}">
+{hreflang_block(SITE + '/', canon, SITE + '/')}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="꼬꼬무 · Patent stories, retold">
+<meta property="og:title" content="꼬꼬무 · Patent stories, retold — English edition">
+<meta property="og:description" content="The small patent under the thing you use every day. {len(live)} selected stories from a Korean patent-story magazine.">
+<meta property="og:url" content="{canon}">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="{FALLBACK_OG}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="{FALLBACK_OG}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141413'/%3E%3Ccircle cx='30' cy='29' r='13' fill='none' stroke='%23FAF9F6' stroke-width='3'/%3E%3Ccircle cx='45' cy='44' r='4.5' fill='%23B0492D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/en.css">
+<script type="application/ld+json">
+{json.dumps(ld, ensure_ascii=False, indent=2)}
+</script>"""
+
+
+def en_about_head():
+    canon = SITE + "/en/about"
+    return f"""<title>About — 꼬꼬무 · Patent stories, retold</title>
+<meta name="description" content="꼬꼬무 is a Korean editorial magazine about patents. Its English edition carries selected stories, each with a note from the patent desk by Rarasister, ten years in patent practice.">
+<meta name="theme-color" content="#faf9f6">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="{canon}">
+{hreflang_block(SITE + '/about', canon, SITE + '/about')}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="꼬꼬무 · Patent stories, retold">
+<meta property="og:title" content="About — 꼬꼬무 · Patent stories, retold">
+<meta property="og:description" content="We write the small invention that made a brand.">
+<meta property="og:url" content="{canon}">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141413'/%3E%3Ccircle cx='30' cy='29' r='13' fill='none' stroke='%23FAF9F6' stroke-width='3'/%3E%3Ccircle cx='45' cy='44' r='4.5' fill='%23B0492D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/en.css">"""
+
+
+def en_article_head(st):
+    d = st.get("date", TODAY)
+    return f"""      <header class="article-head">
+        <div class="article-head__meta">
+          <span class="kicker kicker--plain">{e(st['cat'])}</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span class="badge">{e(st.get('patent', ''))}</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span>{st['minutes']} min read</span>
+          <span class="meta-date"><span class="dot" aria-hidden="true"></span><time datetime="{d}">{en_date(d)}</time></span>
+        </div>
+        <h1 class="article-title">{st['title']}</h1>
+        <p class="article-deck">{st['deck']}</p>
+        <div class="article-byline">
+          <strong>{EN_AUTHOR}</strong>
+          <span aria-hidden="true">·</span>
+          <span>{EN_AUTHOR_ROLE}</span>
+          <span aria-hidden="true">·</span>
+          <span>Sources checked — {e(st['byline_src'])}</span>
+        </div>
+      </header>"""
+
+
+def en_figure(st):
+    f = st["fig"]
+    w, h = f["w"], f["h"]
+    style = f' style="max-width:{f["maxw"]}px"' if f.get("maxw") else ""
+    inner = (f'          <img class="plate__img" src="/assets/patents/{f["img"]}" alt="{e(f["alt"])}" '
+             f'width="{w}" height="{h}"{style} decoding="async">')
+    return f"""      <figure class="article-figure plate plate--real">
+        <div class="plate__frame">
+          <span class="plate__tag">{e(f['tag'])}</span>
+          <span class="plate__tag plate__tag--left">{e(f['left'])}</span>
+{inner}
+          <span class="plate__corner plate__corner--tl" aria-hidden="true"></span>
+          <span class="plate__corner plate__corner--tr" aria-hidden="true"></span>
+          <span class="plate__corner plate__corner--bl" aria-hidden="true"></span>
+          <span class="plate__corner plate__corner--br" aria-hidden="true"></span>
+        </div>
+        <figcaption>
+          <span>{f['cap']}</span>
+          <span>{f.get('src', 'Original drawing · Google Patents')}</span>
+        </figcaption>
+      </figure>"""
+
+
+def en_timeline(tl):
+    items = []
+    for it in tl["items"]:
+        cls = " timeline__item--key" if it.get("key") else ""
+        items.append(f"""              <li class="timeline__item{cls}">
+                <div class="timeline__year">{it['year']}<small>{it['tag']}</small></div>
+                <div class="timeline__dot" aria-hidden="true"><i></i></div>
+                <div class="timeline__body">
+                  <h4>{it['h']}</h4>
+                  <p>{it['p']}</p>
+                </div>
+              </li>""")
+    return f"""
+          <div class="timeline">
+            <div class="timeline__head">
+              <h3 class="timeline__title">{tl['title']}</h3>
+              <span class="timeline__sub">{tl['sub']}</span>
+            </div>
+            <ol class="timeline__items">
+{chr(10).join(items)}
+            </ol>
+          </div>"""
+
+
+def en_quiz(q):
+    opts = []
+    for i, o in enumerate(q["opts"]):
+        key = "ABCD"[i]
+        correct = "true" if i == q["correct"] else "false"
+        opts.append(f"""                <button class="guess__opt" type="button" data-correct="{correct}">
+                  <span class="guess__opt-key" aria-hidden="true">{key}</span>
+                  <span>{o}</span>
+                </button>""")
+    return f"""
+          <aside class="guess" aria-labelledby="guessQ">
+            <div class="guess__inner">
+              <p class="guess__label"><span>Take a guess first</span><span>Spoiler</span></p>
+              <h3 class="guess__q" id="guessQ">{q['q']}</h3>
+              <div class="guess__options" data-guess>
+{chr(10).join(opts)}
+              </div>
+              <div class="guess__result" id="guessResult" aria-live="polite">
+                <div>
+                  <div class="guess__answer">
+                    <p class="guess__status" data-guess-state="right"><svg aria-hidden="true"><use href="#i-check"/></svg><span data-guess-status>Correct</span></p>
+                    <p data-guess-text>{q['answer']}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>"""
+
+
+def en_tipbox(t):
+    paras = "".join(f"\n            <p>{p}</p>" for p in t["paras"])
+    return f"""
+          <aside class="tipbox">
+            <p class="tipbox__label"><svg aria-hidden="true"><use href="#i-book"/></svg>{t.get('label', 'Plain terms')}</p>
+            <h3>{t['h']}</h3>{paras}
+          </aside>"""
+
+
+def en_desknote(note):
+    paras = "".join(f"\n            <p>{p}</p>" for p in note["paras"])
+    return f"""
+          <aside class="tipbox desknote">
+            <p class="tipbox__label"><svg aria-hidden="true"><use href="#i-desk"/></svg>From the patent desk · {EN_AUTHOR}</p>
+            <h3>{note['h']}</h3>{paras}
+          </aside>"""
+
+
+def en_prose(st):
+    out = [f'        <p class="lede">{st["lede"]}</p>']
+    for act in st["acts"]:
+        out.append(f"""
+        <section class="act">
+          <div class="act__label"><span class="act__no">Act {act['no']}</span><span class="act__rule" aria-hidden="true"></span></div>
+          <h2 class="act__title">{act['title']}</h2>""")
+        for p in act["paras"]:
+            out.append(f"          <p>{p}</p>")
+        if act.get("timeline"):
+            out.append(en_timeline(act["timeline"]))
+        if act.get("tip"):
+            out.append(en_tipbox(act["tip"]))
+        if act.get("quiz"):
+            out.append(en_quiz(act["quiz"]))
+        out.append("        </section>")
+        note = st.get("note")
+        if note and note.get("after") == act["no"]:
+            out.append(en_desknote(note))
+    quote = st.get("quote")
+    if quote:
+        out.append(f"""
+        <blockquote class="pullquote">
+          <p>{quote[0]}</p>
+          <cite>{quote[1]}</cite>
+        </blockquote>""")
+    return '      <div class="prose" id="articleBody">\n' + "\n".join(out) + "\n\n"
+
+
+def en_author():
+    return f"""        <section class="author-card" aria-labelledby="authorTitle">
+          <p class="author-card__label" id="authorTitle">Written by</p>
+          <p class="author-card__name">{EN_AUTHOR}<span>{EN_AUTHOR_ROLE}</span></p>
+          <p class="author-card__text">{EN_AUTHOR_BIO} <a href="/en/about#author">About the author</a></p>
+        </section>"""
+
+
+def en_sources(st):
+    lis = []
+    for s in st["sources"]:
+        if s[1]:
+            lis.append(f'            <li><a href="{s[1]}" target="_blank" rel="noopener">{s[0]}</a> — {s[2]}</li>')
+        else:
+            lis.append(f'            <li>{linkify_patents(s[0])} — {linkify_patents(s[2])}</li>')
+    return f"""        <section class="sources" aria-labelledby="sourcesTitle">
+          <h2 id="sourcesTitle">Sources</h2>
+          <ul>
+{chr(10).join(lis)}
+          </ul>
+        </section>"""
+
+
+def en_tail(st, nxt):
+    nf = nxt["fig"]
+    if nf.get("img"):
+        thumb = (f'<img src="/assets/patents/{nf["img"]}" alt="" width="{nf["w"]}" '
+                 f'height="{nf["h"]}" loading="lazy" decoding="async">')
+    else:
+        thumb = ''
+    return f"""        <div class="tail">
+          <p class="tail__label">Tail question</p>
+          <h2 class="tail__q">{st['tail'][0]}</h2>
+          <p class="tail__text">{st['tail'][1]}</p>
+
+          <a class="next-card" href="{en_url(nxt['id'])}">
+            <div>
+              <p class="next-card__eyebrow">Next story · {nxt['label']}</p>
+              <p class="next-card__title">{nxt['short']}</p>
+              <p class="next-card__meta"><span class="badge">{e(nxt.get('patent', ''))}</span><span>{nxt['minutes']} min</span></p>
+            </div>
+            <div class="next-card__thumb" aria-hidden="true">{thumb}</div>
+          </a>
+
+          <div class="share-row">
+            <span class="share-row__label">Share</span>
+            <button class="share-btn" type="button" data-share="share">
+              <svg aria-hidden="true"><use href="#i-share"/></svg>Share this story
+            </button>
+            <button class="share-btn" type="button" data-share="copy">
+              <svg aria-hidden="true"><use href="#i-link"/></svg>Copy link
+            </button>
+          </div>
+        </div>"""
+
+
+def en_related(st, others):
+    items = []
+    for o in others:
+        items.append(f"""          <a class="related__item" href="{en_url(o['id'])}">
+            <p class="related__cat">{o['cat']} · {o['label']}</p>
+            <h3 class="related__title">{o['short']}</h3>
+            <p class="related__meta">{e(o.get('patent', ''))} · {o['minutes']} min</p>
+          </a>""")
+    return f"""      <section class="related" aria-labelledby="relatedTitle">
+        <div class="section-head">
+          <h2 class="section-head__title" id="relatedTitle">Stories that pull another behind them</h2>
+          <p class="section-head__sub">English edition · selected</p>
+        </div>
+        <div class="related__grid">
+{chr(10).join(items)}
+        </div>
+      </section>"""
+
+
+def en_card(st):
+    f = st["fig"]
+    thumb = (f'          <img src="/assets/patents/{f["img"]}" alt="" width="{f["w"]}" '
+             f'height="{f["h"]}" loading="lazy" decoding="async">') if f.get("img") else ""
+    return f"""        <a class="en-card" href="{en_url(st['id'])}">
+          <span class="en-card__thumb">{thumb}</span>
+          <div class="en-card__body">
+            <p class="en-card__eyebrow"><span>{st['label']}</span><span class="badge">{e(st.get('patent', ''))}</span><span>{st['minutes']} min</span></p>
+            <h3 class="en-card__title">{st['title']}</h3>
+            <p class="en-card__deck">{st['deck']}</p>
+            <p class="en-card__meta">{st['ptitle']} · {e(st.get('inventor', ''))}</p>
+          </div>
+        </a>"""
+
+
+def build_english(korean_stories):
+    """Build /en/ from tools/en — only for stories already published in Korean.
+
+    Runs on every build, so the daily publish job regenerates the English
+    edition too and can never leave a stale or prematurely published page.
+    """
+    if not EN_STORIES:
+        return []
+    pub = {s["id"]: s for s in korean_stories}
+    out_dir = os.path.join(ROOT, "en")
+    story_dir = os.path.join(out_dir, "stories")
+    os.makedirs(story_dir, exist_ok=True)
+
+    live = [s for s in EN_STORIES if s["id"] in pub]
+    for s in live:                       # patent number and Korean address come from data/*.py
+        s["patent"] = pub[s["id"]]["patent"]
+        s["ko_url"] = pub[s["id"]]["url"]
+    for s in EN_STORIES:
+        if s["id"] not in pub:
+            p = os.path.join(story_dir, s["id"] + ".html")
+            if os.path.exists(p):
+                os.remove(p)
+                print("held back English page:", s["id"])
+
+    tpl = open(EN_TPL_PATH, encoding="utf-8").read()
+    for i, s in enumerate(live):
+        others = [live[(i + k) % len(live)] for k in (1, 2, 3)]
+        others = [o for o in others if o["id"] != s["id"]][:3]
+        nxt = live[(i + 1) % len(live)] if len(live) > 1 else s
+        page = tpl
+        page = page.replace("{{head}}", en_head(s, s["ko_url"]))
+        page = page.replace("{{kr_url}}", s["ko_url"])
+        page = page.replace("{{crumb}}", f'<span aria-current="page">{s["label"]} · {s["crumb"]}</span>')
+        page = page.replace("{{article_head}}", en_article_head(s))
+        page = page.replace("{{figure}}", en_figure(s))
+        page = page.replace("{{prose}}", en_prose(s))
+        page = page.replace("{{author}}", en_author())
+        page = page.replace("{{sources}}", en_sources(s))
+        page = page.replace("{{tail}}", en_tail(s, nxt))
+        page = page.replace("{{related}}", en_related(s, others))
+        page = page.replace("{{footer_current}}", f'<li><a href="{en_url(s["id"])}">{s["label"]} · {s["crumb"]}</a></li>')
+        open(os.path.join(story_dir, s["id"] + ".html"), "w", encoding="utf-8").write(page)
+
+    home = open(EN_HOME_PATH, encoding="utf-8").read()
+    home = home.replace("{{head}}", en_home_head(live, len(korean_stories)))
+    home = home.replace("{{cards}}", "\n".join(en_card(s) for s in live))
+    home = home.replace("{{count}}", str(len(live)))
+    home = home.replace("{{total}}", str(len(korean_stories)))
+    open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8").write(home)
+
+    about = open(EN_ABOUT_PATH, encoding="utf-8").read().replace("{{head}}", en_about_head())
+    open(os.path.join(out_dir, "about.html"), "w", encoding="utf-8").write(about)
+
+    print("english edition:", len(live), "stories + home + about")
+    return live
+
+
 def main():
     global TODAY
     flags = [a for a in sys.argv[1:] if a.startswith("-")]
@@ -614,14 +1069,38 @@ def main():
     # ---- search index (full text of every published story) ----
     build_search_index(stories)
 
+    # ---- English edition (selected stories; built from tools/en every run) ----
+    en_live = build_english(stories)
+    en_ids = {s["id"] for s in en_live}
+
     # ---- sitemap ----
-    urls = ['<url><loc>https://rarasister.com/</loc><lastmod>%s</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>' % TODAY]
+    def alts(ko_loc, en_loc):
+        return (f'<xhtml:link rel="alternate" hreflang="ko" href="{ko_loc}"/>'
+                f'<xhtml:link rel="alternate" hreflang="en" href="{en_loc}"/>'
+                f'<xhtml:link rel="alternate" hreflang="x-default" href="{ko_loc}"/>')
+
+    urls = [f'<url><loc>{SITE}/</loc><lastmod>{TODAY}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>']
     for s in stories:
         loc = SITE + s["url"]
-        urls.append(f'<url><loc>{loc}</loc><lastmod>{s.get("date", TODAY)}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>')
+        link = alts(loc, SITE + en_url(s["id"])) if s["id"] in en_ids else ""
+        urls.append(f'<url><loc>{loc}</loc><lastmod>{s.get("date", TODAY)}</lastmod>'
+                    f'<changefreq>monthly</changefreq><priority>0.9</priority>{link}</url>')
     for p in ("about", "contact", "privacy", "terms"):
-        urls.append(f'<url><loc>https://rarasister.com/{p}</loc><lastmod>{TODAY}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>')
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  ' + "\n  ".join(urls) + "\n</urlset>\n"
+        link = alts(SITE + "/about", SITE + "/en/about") if p == "about" else ""
+        urls.append(f'<url><loc>{SITE}/{p}</loc><lastmod>{TODAY}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority>{link}</url>')
+    # English edition
+    urls.append(f'<url><loc>{SITE}/en/</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>'
+                f'{alts(SITE + "/", SITE + "/en/")}</url>')
+    for s in en_live:
+        loc = SITE + en_url(s["id"])
+        ko = SITE + s["ko_url"]
+        urls.append(f'<url><loc>{loc}</loc><lastmod>{s.get("date", TODAY)}</lastmod>'
+                    f'<changefreq>monthly</changefreq><priority>0.8</priority>{alts(ko, loc)}</url>')
+    urls.append(f'<url><loc>{SITE}/en/about</loc><lastmod>{TODAY}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority>'
+                f'{alts(SITE + "/about", SITE + "/en/about")}</url>')
+    sm = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+          'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n  ' + "\n  ".join(urls) + "\n</urlset>\n")
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sm)
     print("sitemap urls:", len(urls))
 

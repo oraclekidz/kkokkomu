@@ -120,3 +120,13 @@ python3 tools/nofig_dossier.py                   # 미출원 편 기록 카드(S
 | C64 실리퍼티 (US 2,431,878) | B (도면면 없음 · `No Drawing` 인쇄) | `us2431878-spec1.png` — 명세서 첫 면(코닝 글래스 웍스·청구항 6개) | 2026-12-01 |
 
 이 표는 새 사례가 생길 때마다 한 줄씩 추가합니다.
+
+---
+
+## 7. 영문판(/en/)
+
+- 영문판은 **손으로 고치지 않습니다.** 원고는 `tools/en/en_stories.py`, 페이지 껍데기는 `tools/en/en_page_template.html`·`en_home_template.html`·`en_about_template.html`에 있고, `python3 tools/build_site.py`가 `en/index.html`·`en/about.html`·`en/stories/{id}.html`을 매번 다시 만듭니다.
+- 영문판은 **한국어 원문이 이미 공개된 편만** 빌드합니다. `en_stories.py`에 미래 편을 넣어도 한국어 발행일 전에는 페이지가 만들어지지 않고, 이미 있던 파일은 지워집니다.
+- 새 영문 편을 추가하려면 ① 한국어편을 먼저 발행하고 ② `tools/en/en_stories.py`에 같은 `id`로 항목을 넣고 ③ `build_site.py`를 실행합니다. 특허번호와 한국어 주소는 한국어 원고에서 자동으로 가져옵니다.
+- 영문판도 같은 규칙을 지킵니다: 원문 도면, 특허번호, `Google Patents` 출처 링크 유지. 각 편에는 라라시스터의 특허 실무 코멘트(`note`, ‘From the patent desk’)를 한 곳 넣습니다.
+- `hreflang`은 한국어편과 영문편이 서로를 가리키고, `sitemap.xml`에 `/en/` URL과 `xhtml:link` 대응이 함께 들어갑니다. 애드센스 코드(`ca-pub-1557846616100836`)는 영문 페이지에도 그대로 들어갑니다.
