@@ -49,7 +49,7 @@ STORIES = [
     "이 편에서 기억할 것은 세 날짜다. 1859년, 유정에서 왁스를 처음 본 해. 1870년, 제품에 이름이 붙은 해. 1872년, 그 이름이 특허가 된 해. 물질은 원래 아무것도 아니었다. 버려야 했던 잔류물이었다."
    ]}
  ],
- "quote": ("그는 유전의 폐기물에 이름을 붙였고, 그 이름이 150년을 갔다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 유전의 폐기물에 이름을 붙였고, 그 이름이 150년을 갔다.", "— 라라시스터"),
  "sources": [
   ("US 127,568 A 「Improvement in products from petroleum」 전문", "https://patents.google.com/patent/US127568A/en", "등록 1872. 6. 4, Robert A. Chesebrough, 도면 없음, 청구항 1개"),
   ("New-York Historical Society, 「It Started on Long Island」 (2025. 1. 27)", "https://www.nyhistory.org/blogs/long-island-vaseline-roller-coaster-weight-watchers", "1837~1933, 1859년 타이터스빌, 로드 왁스, 1870년 공장, 시연, 1880년 가정 보급"),
@@ -105,7 +105,7 @@ STORIES = [
     "이 편에서 기억할 것은 두 개의 숫자다. 658병, 그리고 2년. 특허는 1870년에 났지만, 그 특허가 지킨 것은 조리법이 아니라 ‘특허를 냈다’는 사실 자체였다."
    ]}
  ],
- "quote": ("특허는 경쟁자에게 진짜 조리법을 알려 주지 않으려고 쓴 문서였다.", "— 꼬꼬무 편집부"),
+ "quote": ("특허는 경쟁자에게 진짜 조리법을 알려 주지 않으려고 쓴 문서였다.", "— 라라시스터"),
  "sources": [
   ("US 107,701 A 「Improvement in pepper-sauce」 전문", "https://patents.google.com/patent/US107701A/en", "등록 1870. 9. 27, Edmund McIlhenny, 도면 없음, 청구항 2개"),
   ("TABASCO, 「Our History」", "https://www.tabasco.com/tabasco-history/", "1868년 첫 작물, 1869년 658병 1달러, 1870년 특허, 이름의 뜻"),
@@ -161,7 +161,7 @@ STORIES = [
     "이 방식은 다른 회사들도 따라 했다. 피아노, 자동차, 냉장고가 나중에 쓴 소비자 신용의 원형이 여기 있었다. 싱어는 1863년 회사를 정리해 싱어 매뉴팩처링 컴퍼니를 세웠고, 1875년에 죽었다. 회사는 그 뒤 100년 넘게 세계에서 가장 큰 재봉틀 회사로 남았다."
    ]}
  ],
- "quote": ("기계를 판 것은 속도였고, 팔리게 한 것은 달마다 내는 5달러였다.", "— 꼬꼬무 편집부"),
+ "quote": ("기계를 판 것은 속도였고, 팔리게 한 것은 달마다 내는 5달러였다.", "— 라라시스터"),
  "sources": [
   ("US 8,294 A 「Improvement in sewing-machines」 전문", "https://patents.google.com/patent/US8294A/en", "등록 1851. 8. 12, Isaac M. Singer, 도면 4장"),
   ("Bard Graduate Center, 「Number 1 Standard sewing machine」", "https://www.bgc.bard.edu/research/articles/183/number-1-standard-sewing-machine", "하우 1846년 특허, 직선 바늘·팔, 분당 900바늘, 1854년 1만 5,000달러와 대당 25달러, 1856년 특허 풀"),
@@ -217,7 +217,7 @@ STORIES = [
     "아이디어를 낸 가이어는 발명자로 이름을 올리지 않았다. 대신 그는 로열티를 받았다. 특허에 이름이 있는 사람과 돈을 받는 사람이 달랐던 셈이다. 트위스터는 그 뒤로 60년 가까이 팔렸고, 지금도 같은 규칙으로 만들어진다."
    ]}
  ],
- "quote": ("사람을 게임의 말로 만든다는 발상은 특허청에서도 이해되지 않아, 발명자들이 직접 몸으로 보여 주어야 했다.", "— 꼬꼬무 편집부"),
+ "quote": ("사람을 게임의 말로 만든다는 발상은 특허청에서도 이해되지 않아, 발명자들이 직접 몸으로 보여 주어야 했다.", "— 라라시스터"),
  "sources": [
   ("US 3,454,279 A 「Apparatus for playing a game wherein the players constitute the game pieces」 전문", "https://patents.google.com/patent/US3454279A/en", "출원 1966. 4. 14 / 등록 1969. 7. 8, Charles F. Foley·Neil W. Rabens, Milton Bradley, 도면 2장"),
   ("HISTORY, 「How Johnny Carson Saved Twister」 (2016. 11. 2)", "https://www.history.com/articles/how-johnny-carson-saved-twister", "가이어의 구두약 기획, 24칸, 프레첼, 멜 태프트, 시어스 거절, 1966. 5. 3 방송, 하루 4만 상자, 300만 개"),
@@ -273,7 +273,7 @@ STORIES = [
     "이 편에서 기억할 것은 특허 문서에 적히지 않은 한 줄이다. 이 약은 원래 가슴을 치료하려고 만들어졌다. 임상시험 지원자들이 먼저 알아챈 것은 심장이 아니라 다른 곳이었다."
    ]}
  ],
- "quote": ("특허는 협심증 약을 청구했고, 시장은 다른 이름으로 그 약을 기억한다.", "— 꼬꼬무 편집부"),
+ "quote": ("특허는 협심증 약을 청구했고, 시장은 다른 이름으로 그 약을 기억한다.", "— 라라시스터"),
  "sources": [
   ("US 5,250,534 A 「Pyrazolopyrimidinone antianginal agents」 전문", "https://patents.google.com/patent/US5250534A/en", "출원 1992. 5. 14 / 등록 1993. 10. 5, Bell·Brown·Terrett, Pfizer, 영국 우선일 1990. 6. 20, No Drawings"),
   ("Ghofrani·Osterloh·Grimminger, 「Sildenafil: from angina to erectile dysfunction to pulmonary hypertension and beyond」 (PMC, 2006)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7097805/", "1986년 프로젝트, 1989년 UK-92,480, 1991년 첫 임상, 1992년 다회 투여, 1997년까지 4,500명·21개 시험, 1998년 승인"),

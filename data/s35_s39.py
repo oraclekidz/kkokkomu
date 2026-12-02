@@ -56,7 +56,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 특허를 죽이지 않고 좁게 읽었다. 그 결과 특허는 살아 있었지만 아무것도 막지 못했다."}},
  ],
- "quote": ("16년 동안 서랍에 있던 청구항이, 산업이 완성된 뒤에야 세상에 나왔다.", "— 꼬꼬무 편집부"),
+ "quote": ("16년 동안 서랍에 있던 청구항이, 산업이 완성된 뒤에야 세상에 나왔다.", "— 라라시스터"),
  "sources": [
    ("US 549,160 A 「Road engine」 전문", "https://patents.google.com/patent/US549160A/en", "출원 1879. 5. 8 / 등록 1895. 11. 5, George B. Selden"),
    ("John Howells·Ron D. Katznelson, 「Freedom to Operate analysis as competitive necessity — the Selden automobile patent case revisited」, JIPLP 19:6 (2024)", "https://academic.oup.com/jiplp/article/19/6/493/7623074", "ALAM의 1903년 실시권, 1909년 호프 판결, 1911년 항소심의 브레이턴 한정"),
@@ -112,7 +112,7 @@ STORIES = [
      "오늘날 삼각뿔 티백은 생분해되는 그물망 소재로도 나온다. 모양은 그대로인데 재료가 바뀌었다. 특허는 2014년 무렵 만료됐고, 기계는 여전히 비싸다. 권리가 끝난 뒤에도 값이 남는 것은 대개 이렇게 생긴다."
    ]},
  ],
- "quote": ("모양은 사진으로 베낄 수 있지만, 1분에 2,000봉을 접는 방법은 공장을 지어야 베낄 수 있다.", "— 꼬꼬무 편집부"),
+ "quote": ("모양은 사진으로 베낄 수 있지만, 1분에 2,000봉을 접는 방법은 공장을 지어야 베낄 수 있다.", "— 라라시스터"),
  "sources": [
    ("US 5,548,947 A 「Apparatus and method for producing packets」 전문", "https://patents.google.com/patent/US5548947A/en", "출원 1994. 7. 6 (영국 우선권 1993. 7. 8) / 등록 1996. 8. 27, Fincham·Seaward·Shirley·Vernon, Thomas J. Lipton Co."),
    ("The Independent, 「Change brewing for reshaped tea market」 (1996. 2. 24)", "https://www.independent.co.uk/news/change-brewing-for-reshaped-tea-market-1320676.html", "브룩본드의 삼각뿔 발표, 50퍼센트 공간, 임페리얼 칼리지 시험, 4월 출시"),
@@ -178,7 +178,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 명세서 첫 문장이 ‘별도의 조리 없이 소화되기 좋은 식품’이라고 적는다. 아침식사는 나중에 붙은 용도다."}},
  ],
- "quote": ("그가 특허로 지키려 한 것은 맛이 아니라 소화였고, 회사를 키운 것은 설탕이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그가 특허로 지키려 한 것은 맛이 아니라 소화였고, 회사를 키운 것은 설탕이었다.", "— 라라시스터"),
  "sources": [
    ("US 558,393 A 「Flaked cereals and process of preparing same」 전문", "https://patents.google.com/patent/US558393A/en", "출원 1895. 5. 31 / 등록 1896. 4. 14, John Harvey Kellogg, 청구항 2개"),
    ("Wikipedia, 「John Harvey Kellogg」", "https://en.wikipedia.org/wiki/John_Harvey_Kellogg", "1894년의 플레이크, 1898년 옥수수, 1902년 개량, 1906년 윌의 회사"),
@@ -240,7 +240,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 부경로는 작은 신호에서만 크게 작동하고, 큰 신호는 제한 회로에 걸려 거의 영향을 받지 않는다."}},
  ],
- "quote": ("잡음은 조용한 구간에서만 들린다. 그래서 조용한 구간만 손대는 회로를 만들었다.", "— 꼬꼬무 편집부"),
+ "quote": ("잡음은 조용한 구간에서만 들린다. 그래서 조용한 구간만 손대는 회로를 만들었다.", "— 라라시스터"),
  "sources": [
    ("US 3,631,365 A 「Signal compressors and expanders」 전문", "https://patents.google.com/patent/US3631365A/en", "출원 1969. 10. 20 (영국 우선권 1968. 11. 1) / 등록 1971. 12. 28, Ray M. Dolby"),
    ("Stanford University Libraries, 「Ray Dolby papers」", "https://archives.stanford.edu/catalog/m2959", "1965년 아프가니스탄에서 정리한 아이디어, A301과 데카 레코드"),
@@ -302,7 +302,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 힘이 사라지는 순간이 곧 작동 신호다. 전원도 판단도 필요 없는 구조라 오늘날까지 남았다."}},
  ],
- "quote": ("안전은 올라가는 힘이 아니라, 힘이 사라졌을 때 멈추는 장치에서 온다.", "— 꼬꼬무 편집부"),
+ "quote": ("안전은 올라가는 힘이 아니라, 힘이 사라졌을 때 멈추는 장치에서 온다.", "— 라라시스터"),
  "sources": [
    ("US 31,128 A 「Improvement in hoisting apparatus」 전문", "https://patents.google.com/patent/US31128A/en", "등록 1861. 1. 15, E. G. Otis of Yonkers, 갈고리 톱니와 스프링 걸쇠"),
    ("Otis Elevator Company, 「Otis History」", "https://www.otis.com/en/our-company/history", "1853년 첫 판매, 1854년 유리 궁전 시연, 1857년 호프하우트, 1861년 특허"),

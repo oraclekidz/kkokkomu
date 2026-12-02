@@ -46,7 +46,7 @@ STORIES = [
      {"year": "1946", "tag": "FILING", "h": "8월 21일 출원", "p": "장난감과 함께 ‘걷는 방법’을 청구한다."},
      {"year": "1947", "tag": "PATENT", "h": "1월 28일 등록", "p": "US 2,415,012. 청구항 19개."}]}},
  ],
- "quote": ("용수철 하나가 계단을 걸어 내려갔고, 그 회사는 아내가 걸어서 지켰다.", "— 꼬꼬무 편집부"),
+ "quote": ("용수철 하나가 계단을 걸어 내려갔고, 그 회사는 아내가 걸어서 지켰다.", "— 라라시스터"),
  "sources": [
    ("US 2,415,012 A 「Toy and process of use」 전문", "https://patents.google.com/patent/US2415012A/en", "출원 1946. 8. 21 / 등록 1947. 1. 28, Richard T. James, James Industries, 도면 3매"),
    ("Smithsonian Magazine, 「The Accidental Invention of the Slinky」 (2019. 8. 29)", "https://www.smithsonianmag.com/innovation/accidental-invention-slinky-180973016/", "1943년의 낙하, 1944년 베티의 이름, 500달러, 1945년 김벨스 400개, 1960년 볼리비아"),
@@ -105,7 +105,7 @@ STORIES = [
      {"year": "1961", "tag": "PATENT", "h": "11월 21일 특허", "p": "US 3,009,284. 청구항 하나, 발명자는 라이언 개인."},
      {"year": "1964", "tag": "DEAL", "h": "8만 5천 마르크", "p": "릴리의 저작권과 특허권을 약 2만 1,600달러에 사들인다."}]}},
  ],
- "quote": ("인형은 혼자 서려고 한쪽 무릎을 굽혔다. 그 각도가 60년 넘게 팔렸다.", "— 꼬꼬무 편집부"),
+ "quote": ("인형은 혼자 서려고 한쪽 무릎을 굽혔다. 그 각도가 60년 넘게 팔렸다.", "— 라라시스터"),
  "sources": [
    ("US 3,009,284 A 「Doll construction」 전문", "https://patents.google.com/patent/US3009284A/en", "출원 1959. 7. 24 / 등록 1961. 11. 21, John W. Ryan, 청구항 1개, 도면 1매"),
    ("Mattel, Inc. v. Greiner and Hausser GmbH, 제9순회항소법원 판결 (2003. 12. 22)", "https://cdn.ca9.uscourts.gov/datastore/opinions/2003/12/19/0256272.pdf", "1959년 30만 개 이상·1961년 300만 개, 1961년 3월 소송, 1963년 3월 4일 종결, 1964년 8만 5천 마르크(약 2만 1,600달러)"),
@@ -164,7 +164,7 @@ STORIES = [
      {"year": "1980", "tag": "GOLD", "h": "모스크바 올림픽", "p": "스티브 오벳의 금메달, 특허 등록."},
      {"year": "1987", "tag": "VISIBLE", "h": "에어맥스 1", "p": "밑창 옆면에 창을 내 공기를 드러낸다."}]}},
  ],
- "quote": ("공기는 빠져나가지 못한다. 그 사실 하나가 신발 밑창의 40년을 바꿨다.", "— 꼬꼬무 편집부"),
+ "quote": ("공기는 빠져나가지 못한다. 그 사실 하나가 신발 밑창의 40년을 바꿨다.", "— 라라시스터"),
  "sources": [
    ("US 4,219,945 A 「Footwear」 전문", "https://patents.google.com/patent/US4219945A/en", "출원 1978. 6. 26 / 등록 1980. 9. 2, Marion F. Rudy, 양수인 Robert C. Bogert(일부 지분), 4,183,156의 일부계속출원, 청구항 25개"),
    ("European Patent Office, 「Marion Franklin Rudy」 (2009 유럽 발명가상 후보)", "https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/marion-franklin-rudy", "나사의 블로우 러버 몰딩, 1979년 테일윈드, 1986~1993년 20억 달러, 250개 이상의 특허"),
@@ -222,7 +222,7 @@ STORIES = [
      {"year": "1900", "tag": "PATENT", "h": "2월 27일 등록", "p": "US 644,077. 청구항은 물질 하나."},
      {"year": "1919", "tag": "SEIZED", "h": "상표 몰수", "p": "연합국이 독일 재산을 몰수. 이듬해 미국에서 보통명사가 된다."}]}},
  ],
- "quote": ("물질은 17년짜리 특허를 가졌고, 이름은 100년을 더 갔다.", "— 꼬꼬무 편집부"),
+ "quote": ("물질은 17년짜리 특허를 가졌고, 이름은 100년을 더 갔다.", "— 라라시스터"),
  "sources": [
    ("US 644,077 A 「Acetyl salicylic acid」 전문", "https://patents.google.com/patent/US644077A/en", "출원 1898. 8. 1 / 등록 1900. 2. 27, Felix Hoffmann, Farbenfabriken of Elberfeld, 도면 없음"),
    ("독일 특허상표청(DPMA), 「Aspirin」", "https://www.dpma.de/en/explore/milestones/brands-with-history/aspirin", "1897. 8. 10 합성, 독일 특허 거절, 1899. 3. 6 상표 36433, 미국 특허 644077, 전시 중 상표 몰수, 아이헨그륀 주장"),
@@ -281,7 +281,7 @@ STORIES = [
      {"year": "1919", "tag": "PATENT", "h": "5월 27일 두 특허", "p": "1,304,622 그릇, 1,304,623 유리. 둘 다 도면이 없다."},
      {"year": "1936", "tag": "EXPIRY", "h": "특허 만료", "p": "코닝, 알루미노규산염 유리로 배합을 바꾼다."}]}},
  ],
- "quote": ("회사가 지키려 한 것은 그릇이 아니라 유리의 배합비였다.", "— 꼬꼬무 편집부"),
+ "quote": ("회사가 지키려 한 것은 그릇이 아니라 유리의 배합비였다.", "— 라라시스터"),
  "sources": [
    ("US 1,304,623 A 「Glass」 전문", "https://patents.google.com/patent/US1304623A/en", "원출원 1915. 6. 24 / 분할출원 1916. 9. 18 / 등록 1919. 5. 27, Eugene C. Sullivan·William C. Taylor, Corning Glass Works, No Drawing"),
    ("Corning Museum of Glass, 「The Beginning of Pyrex」", "https://pyrex.cmog.org/content/beginning-pyrex", "노넥스와 신호등, 베시 리틀턴의 배터리 항아리, 설리번·테일러의 특허, 이름의 유래, 가정학 교사의 시험"),

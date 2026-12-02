@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 {{head}}
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1557846616100836"
+     crossorigin="anonymous"></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FBWC0HSGHM"></script>
 <script>
@@ -239,15 +242,15 @@
       <p class="masthead__issue num">{{issue}}</p>
     </div>
     <div class="header-main">
-      <a class="brand" href="index.html" aria-label="꼬꼬무 특허 이야기, 홈">
+      <a class="brand" href="/" aria-label="꼬꼬무 특허 이야기, 홈">
         <span class="brand__mark">꼬꼬무</span>
         <span class="brand__sub">특허 이야기</span>
       </a>
       <nav class="nav" aria-label="주요 메뉴">
-        <a class="nav__link" href="index.html">홈</a>
-        <a class="nav__link" href="index.html#stories" aria-current="page">이야기</a>
-        <a class="nav__link" href="about.html">소개</a>
-        <a class="nav__link" href="contact.html">문의</a>
+        <a class="nav__link" href="/">홈</a>
+        <a class="nav__link" href="/#stories" aria-current="page">이야기</a>
+        <a class="nav__link" href="/about">소개</a>
+        <a class="nav__link" href="/contact">문의</a>
       </nav>
       <div class="header-tools">
         <label class="search-field">
@@ -255,7 +258,7 @@
           <input type="search" placeholder="본문·특허번호 검색" aria-label="이야기 검색" data-search>
         </label>
         <span class="header-tools__divider" aria-hidden="true"></span>
-        <a class="icon-btn" href="index.html#stories" aria-label="목록으로">
+        <a class="icon-btn" href="/#stories" aria-label="목록으로">
           <svg aria-hidden="true"><use href="#i-book"/></svg>
         </a>
         <button class="icon-btn js-search-toggle" type="button" aria-label="검색 열기" aria-expanded="false" aria-controls="mobileSearch">
@@ -276,9 +279,9 @@
   <article class="article">
     <div class="container">
       <nav class="breadcrumb" aria-label="현재 위치">
-        <a href="index.html">홈</a>
+        <a href="/">홈</a>
         <svg aria-hidden="true"><use href="#i-chevron"/></svg>
-        <a href="index.html#stories">브랜드 비화</a>
+        <a href="/#stories">브랜드 비화</a>
         <svg aria-hidden="true"><use href="#i-chevron"/></svg>
         {{crumb}}
       </nav>
@@ -288,6 +291,8 @@
 {{figure}}
 
 {{prose}}
+
+{{author}}
 
 {{sources}}
 
@@ -309,36 +314,36 @@
       <div class="footer-col">
         <p class="footer-col__title">매거진</p>
         <ul>
-          <li><a href="index.html">홈</a></li>
-          <li><a href="index.html#stories">전체 이야기</a></li>
+          <li><a href="/">홈</a></li>
+          <li><a href="/#stories">전체 이야기</a></li>
           {{footer_current}}
         </ul>
       </div>
       <div class="footer-col">
         <p class="footer-col__title">사이트</p>
         <ul>
-          <li><a href="about.html">소개 (About)</a></li>
-          <li><a href="contact.html">문의 (Contact)</a></li>
+          <li><a href="/about">소개 (About)</a></li>
+          <li><a href="/contact">문의 (Contact)</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <p class="footer-col__title">정책</p>
         <ul>
-          <li><a href="privacy.html">개인정보처리방침</a></li>
-          <li><a href="terms.html">이용약관</a></li>
+          <li><a href="/privacy">개인정보처리방침</a></li>
+          <li><a href="/terms">이용약관</a></li>
         </ul>
       </div>
     </div>
     <p class="footer-note">본 사이트의 모든 이야기는 미국·한국 특허청에 공개된 특허 원문과 언론 보도를 근거로 재구성한 것이며, 특허의 권리 범위에 대한 법적 해석을 제공하지 않습니다.</p>
     <div class="footer-bottom">
       <span>© 2026 꼬꼬무 · 특허 이야기. All rights reserved.</span>
-      <span class="num">ISSN — · Vol. 01</span>
+      <span class="num">Vol. 01</span>
     </div>
   </div>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="assets/search-index.js"></script>
-<script src="assets/app.js"></script>
+<script src="/assets/search-index.js"></script>
+<script src="/assets/app.js"></script>
 </body>
 </html>

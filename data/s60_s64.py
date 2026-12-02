@@ -49,7 +49,7 @@ STORIES = [
     "오늘날 세계 어딘가의 도로를 달리는 타이어 옆면에는 그의 이름이 새겨져 있다. 그가 특허로 남긴 것은 배합비 일곱 줄과 가열 온도 하나였고, 그 이름이 붙은 것은 그가 한 번도 본 적 없는 공장이었다."
    ]}
  ],
- "quote": ("그는 고무가 계절을 견디게 만드는 법을 찾았고, 자기 이름은 회사에 남겼다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 고무가 계절을 견디게 만드는 법을 찾았고, 자기 이름은 회사에 남겼다.", "— 라라시스터"),
  "sources": [
   ("US 3,633 A 「Improvement in india-rubber fabrics」 전문", "https://patents.google.com/patent/US3633A/en", "등록 1844. 6. 15, Charles Goodyear, 도면 없음, 배합 25·5·7, 270도"),
   ("Lemelson-MIT, 「Charles Goodyear」", "https://lemelson.mit.edu/resources/charles-goodyear", "1834년 구명조끼 밸브, 1837년 우편 가방, 1839년 우번의 난로, 1855년 프랑스 감옥, 1860년 20만 달러 빚, 1898년 회사"),
@@ -106,7 +106,7 @@ STORIES = [
     "안도는 1964년 즉석식품공업협회를 세우고, 자기 회사가 쥐고 있던 제조 특허를 업계에 공개했다. 그가 2007년 1월 5일 96세로 죽었을 때, 그가 만든 컵은 세계 여러 나라의 선반에 놓여 있었다."
    ]}
  ],
- "quote": ("그는 국수를 오래 두는 법을 찾으려 했고, 결국 국수를 담을 그릇까지 발명했다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 국수를 오래 두는 법을 찾으려 했고, 결국 국수를 담을 그릇까지 발명했다.", "— 라라시스터"),
  "sources": [
   ("US 3,997,676 A 「Instant-cooking cupped noodles and a method of producing the same」 전문", "https://patents.google.com/patent/US3997676A/en", "1976. 3. 19 출원, 1976. 12. 14 등록, Momofuku Ando, Nissin Shokuhin, 청구항 8개·도면 3장"),
   ("NISSIN FOODS GROUP, 「Our Founder」", "https://www.nissin.com/en_jp/about/founder/", "1958. 8. 25 치킨라멘 35엔, 1966년 미국 슈퍼마켓, 1971. 9. 18 컵누들 100엔, 자판기 2만 대, 아사마 산장"),
@@ -162,7 +162,7 @@ STORIES = [
     "1964년 무렵 레인보우 크래프츠는 한 해에 100만 통이 넘는 플레이도를 출하했다. 1965년 제너럴 밀스가 회사를 샀고, 1972년 케너 브랜드로 옮겨 갔으며, 1991년 해즈브로가 그 브랜드를 인수했다. 지금까지 팔린 양은 20억 통이 넘는다고 한다. 처음 그 반죽을 만든 목적은 벽지에 앉은 그을음을 닦는 일이었다."
    ]}
  ],
- "quote": ("벽지의 그을음을 닦으려고 만든 반죽은, 아이들의 손에서 다시 벽지가 아니라 모양이 되었다.", "— 꼬꼬무 편집부"),
+ "quote": ("벽지의 그을음을 닦으려고 만든 반죽은, 아이들의 손에서 다시 벽지가 아니라 모양이 되었다.", "— 라라시스터"),
  "sources": [
   ("US 3,167,440 A 「Plastic modeling composition of a soft, pliable working consistency」 전문", "https://patents.google.com/patent/US3167440A/en", "1960. 5. 17 출원, 1965. 1. 26 등록, Noah W.·Joseph S. McVicker, Rainbow Crafts, 도면 없음, 청구항 16개"),
   ("Smithsonian Magazine, 「The Accidental Invention of Play-Doh」 (2019. 11. 12)", "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/", "1933년 크로거 계약, 케이 주팔, 1956년 레인보우 크래프츠, 캡틴 캥거루, 1965년 특허와 제너럴 밀스"),
@@ -219,7 +219,7 @@ STORIES = [
     "나일론이라는 이름은 상표가 아니라 섬유의 종류를 가리키는 말로 정해졌다. 그래서 어느 회사도 그 이름을 독점하지 못했다. 특허가 보호한 것은 이름이 아니라 반응이었다. 다이아민과 산을 가열해 사슬을 만드는 그 방법이 특허가 살아 있는 동안 듀폰의 것이었다."
    ]}
  ],
- "quote": ("그는 실크를 대신할 실을 만들었고, 그 실이 등록된 해에는 이미 세상에 없었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 실크를 대신할 실을 만들었고, 그 실이 등록된 해에는 이미 세상에 없었다.", "— 라라시스터"),
  "sources": [
   ("US 2,130,948 A 「Synthetic fiber」 전문", "https://patents.google.com/patent/US2130948A/en", "1937. 4. 9 출원, 1938. 9. 20 등록, Wallace H. Carothers, DuPont, 도면 없음, 청구항 56개"),
   ("American Chemical Society, 「Wallace Carothers and the Development of Nylon」", "https://web.archive.org/web/20170207090345/https:/www.acs.org/content/acs/en/education/whatischemistry/landmarks/carotherspolymers.html", "1935. 2. 28 섬유 66, 냉간 연신, 시퍼드 공장, 1940. 5. 15 판매, 1941년 30퍼센트"),
@@ -277,7 +277,7 @@ STORIES = [
     "1977년 1월 시카고 법원의 존 그레이디 판사는 샌더스의 특허 3,728,480을 ‘비디오 게임 업계의 선구적 특허’라고 불렀다. 퐁을 만든 회사는 그 특허를 사지 않았고, 라이선스를 받아 팔았다. 오늘날 게임기의 원형을 기억하는 사람들은 아타리의 이름을 떠올리지만, 그 원리를 청구한 문서에는 랠프 베어의 이름이 적혀 있다."
    ]}
  ],
- "quote": ("1972년의 술집은 퐁을 기억하지만, 퐁의 원리를 적은 종이에는 다른 이름이 남았다.", "— 꼬꼬무 편집부"),
+ "quote": ("1972년의 술집은 퐁을 기억하지만, 퐁의 원리를 적은 종이에는 다른 이름이 남았다.", "— 라라시스터"),
  "sources": [
   ("US 3,728,480 A 「Television gaming and training apparatus」 전문", "https://patents.google.com/patent/US3728480A/en", "1971. 3. 22 출원, 1973. 4. 17 등록, Ralph H. Baer, Sanders Associates, 청구항 46개·도면 26장"),
   ("US 3,793,483 A 「Video image positioning control system for amusement device」", "https://patents.google.com/patent/US3793483A/en", "1972. 11. 24 출원, 1974. 2. 19 등록, Nolan K. Bushnell"),

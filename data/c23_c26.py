@@ -51,7 +51,7 @@ STORIES = [
      "롤이 필요해진 것은 집의 구조가 바뀌면서였다. 실내 화장실과 배관이 퍼지면서, 종이를 걸어 두고 한 장씩 쓸 수 있는 자리가 생겼다. 1890년대의 배관 카탈로그에는 종이 걸이가 등장하고, 1895년의 통신판매 카탈로그에는 화장지가 세 종류로 실린다. 휠러의 특허는 그 변화의 한가운데에 있었다.",
      "그래서 이 도면은 한 물건의 그림이 아니라 한 시대의 단면이다. 종이를 거는 철사, 그 위에 걸린 롤, 앞으로 늘어뜨린 한 장. 130년이 지나 이 그림을 보는 사람들은 방향을 두고 싸우지만, 정작 그림은 그런 논쟁을 예상하지 않았다."]},
  ],
- "quote": ("도면에 그려진 것과 청구된 것은 다를 수 있다. 그 차이를 읽는 것이 특허 읽기다.", "— 꼬꼬무 편집부"),
+ "quote": ("도면에 그려진 것과 청구된 것은 다를 수 있다. 그 차이를 읽는 것이 특허 읽기다.", "— 라라시스터"),
  "sources": [
    ("US 465,588 A 「Toilet-paper roll」 전문", "https://patents.google.com/patent/US465588A/en", "출원 1891. 6. 8 / 등록 1891. 12. 22, Seth Wheeler, Albany"),
    ("Hagley Museum, 「Toilet Paper — The Great Debate!」 (2015. 6. 17)", "https://www.hagley.org/about-us/news/published-collections-toilet-paper-great-debate", "1871년 US 117,355, 1883년 272,369, 1891년 459,516과 465,588의 계보"),
@@ -108,7 +108,7 @@ STORIES = [
      "1950년대에 실바니아의 엔지니어들이 같은 원리를 전자식으로 바꿨다. 테이프 대신 회로가 주파수를 바꿨고, 그 방식은 1962년 쿠바 미사일 위기 때 실제로 쓰였다. 1985년에는 미국 연방통신위원회가 이 기술을 민간에 개방했고, 그때부터 무선 통신의 문법이 달라졌다.",
      "오늘의 와이파이와 블루투스, 위성 위치확인은 모두 넓은 주파수 대역을 나눠 쓰는 방식 위에 서 있다. 88개였던 주파수는 수천 개로 늘었고, 종이테이프는 칩이 됐다. 도면의 곡선 하나가 80년을 건너온 셈이다."]},
  ],
- "quote": ("아이디어는 직업을 가리지 않지만, 그 아이디어가 쓰이는 데는 시간이 걸린다.", "— 꼬꼬무 편집부"),
+ "quote": ("아이디어는 직업을 가리지 않지만, 그 아이디어가 쓰이는 데는 시간이 걸린다.", "— 라라시스터"),
  "sources": [
    ("US 2,292,387 A 「Secret communication system」 전문", "https://patents.google.com/patent/US2292387A/en", "출원 1941. 6. 10 / 등록 1942. 8. 11, Hedy Kiesler Markey·George Antheil"),
    ("Smithsonian Magazine, 「Team Hollywood’s Secret Weapons System」 (2012. 5. 23)", "https://www.smithsonianmag.com/history/team-hollywoods-secret-weapons-system-103619955/", "플레이어 피아노와 88개 주파수, 해군의 거절, 1962년 사용"),
@@ -162,7 +162,7 @@ STORIES = [
      "그의 아내는 훗날 이렇게 말했다. “처음부터 돈 이야기가 아니라고 했어요. 변호사는 아무도 믿지 않았지만.” 그는 소송에서 대부분 자기 변론을 했다. 변호사에게 해고당하기를 세 번, 크라이슬러와의 재판에서는 직접 증인을 심문했다.",
      "특허는 1984년에 만료됐고, 그 뒤로 그는 소송을 계속하지 않았다. 2005년 그가 세상을 떠났을 때, 신문은 그를 ‘간헐 와이퍼를 발명한 사람’으로 기렸다. 오늘 대부분의 자동차에는 간헐 와이퍼가 달려 있고, 비의 세기에 따라 속도가 바뀌는 기능도 달려 있다. 그 기능의 출발점에 이 도면이 있다."]},
  ],
- "quote": ("좋은 발명은 부품을 더하는 대신, 이미 있는 움직임에서 정보를 뽑아낸다.", "— 꼬꼬무 편집부"),
+ "quote": ("좋은 발명은 부품을 더하는 대신, 이미 있는 움직임에서 정보를 뽑아낸다.", "— 라라시스터"),
  "sources": [
    ("US 3,351,836 A 「Windshield wiper system with intermittent operation」 전문", "https://patents.google.com/patent/US3351836A/en", "출원 1964. 12. 1 / 등록 1967. 11. 7, Robert W. Kearns, Tann Company"),
    ("Wikipedia, 「Robert Kearns」", "https://en.wikipedia.org/wiki/Robert_Kearns", "1963년 가랑비 운전, 포드 1969년 채택, 1978~1990 소송, 1,020만 달러, 크라이슬러 1,870만 달러"),
@@ -219,7 +219,7 @@ STORIES = [
      "헌트가 남긴 것은 안전핀만이 아니다. 마차가 사람을 치는 사고를 보고 만든 발 받침 종, 가로등의 점화 장치, 병마개, 종이 편지지를 접는 기계. 그중 스무 가지 가까운 물건이 오늘날에도 거의 같은 형태로 쓰인다. 그는 특허를 자산으로 다루지 않았고, 그래서 부자가 되지 못했다.",
      "안전핀은 그가 만든 물건 중 가장 단순하고 가장 오래 살아남았다. 부품이 하나이기 때문에 고칠 곳이 없고, 한 번 만들어지면 모양을 바꿀 이유도 없다. 1849년의 도면과 오늘 기저귀를 채우는 핀은 나란히 놓아도 구별하기 어렵다."]},
  ],
- "quote": ("가장 오래 쓰이는 발명은 대개 가장 적은 부품으로 만들어진다.", "— 꼬꼬무 편집부"),
+ "quote": ("가장 오래 쓰이는 발명은 대개 가장 적은 부품으로 만들어진다.", "— 라라시스터"),
  "sources": [
    ("US 6,281 A 「Improvement in the make or form of dress-pins」 전문", "https://patents.google.com/patent/US6281A/en", "1849. 4. 10 등록, Walter Hunt, Wm.·Jno. Richardson에게 양도"),
    ("Smithsonian Magazine, 「The Inventive Mind of Walter Hunt」 (2013. 10. 24)", "https://www.smithsonianmag.com/arts-culture/the-inventive-mind-of-walter-hunt-yankee-mechanical-genius-5331323/", "세 시간의 발명, 15달러 빚, 400달러 매각"),

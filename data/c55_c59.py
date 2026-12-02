@@ -49,7 +49,7 @@ STORIES = [
     "메이슨은 1902년 2월 26일 뉴욕의 셋방에서 죽었다. 당시 신문은 그가 가난했다고 전했다. 그의 이름이 붙은 병은 그 뒤로 100년 넘게 만들어졌고, ‘메이슨 병’은 상표가 아니라 보통명사가 되었다."
    ]}
  ],
- "quote": ("그가 특허로 지킨 것은 나사산 두 개였고, 지키지 못한 것은 그 두 개를 세상에 내놓은 시기였다.", "— 꼬꼬무 편집부"),
+ "quote": ("그가 특허로 지킨 것은 나사산 두 개였고, 지키지 못한 것은 그 두 개를 세상에 내놓은 시기였다.", "— 라라시스터"),
  "sources": [
   ("US 22,186 A 「Improvement in screw-neck bottles」 전문", "https://patents.google.com/patent/US22186A/en", "등록 1858. 11. 30, John L. Mason, 도면 1장, 청구항 2개"),
   ("Smithsonian Magazine, 「A Brief History of the Mason Jar」 (2020. 8. 26)", "https://www.smithsonianmag.com/innovation/brief-history-mason-jar-180975546/", "1858년 26세, 나사 목, 1868년 고무링 특허, 법정 다툼, 1902년 빈곤한 죽음"),
@@ -105,7 +105,7 @@ STORIES = [
     "플레밍과 플로리, 체인은 1945년 노벨 생리의학상을 받았다. 모이어의 이름은 그 목록에 없다. 그러나 1944년 6월 6일의 상륙정에 실린 약의 통에는 그의 배양액이 들어 있었다."
    ]}
  ],
- "quote": ("약을 만든 것은 의사가 아니라, 곰팡이가 무엇을 먹는지 알던 사람이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("약을 만든 것은 의사가 아니라, 곰팡이가 무엇을 먹는지 알던 사람이었다.", "— 라라시스터"),
  "sources": [
   ("US 2,442,141 A 「Method for production of penicillin」 전문", "https://patents.google.com/patent/US2442141A/en", "출원 1945. 5. 11 / 등록 1948. 5. 25, Andrew J. Moyer, USDA, No Drawing, 청구항 9개"),
   ("USDA ARS, 「Penicillin: Opening the Era of Antibiotics」", "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/", "1941. 7. 14 피오리아 도착, 옥수수 침지액, 깊은 통, 멜론 균주, D-Day, 가격 하락"),
@@ -161,7 +161,7 @@ STORIES = [
     "이 편에서 기억할 것은 두 개의 날짜다. 1947년 12월 23일, 소리가 18배 커진 날. 1950년 10월 3일, 그 구조가 특허가 된 날. 특허 도면의 금박 두 장은 오늘날 웨이퍼 위의 수십억 개의 소자로 이어졌다."
    ]}
  ],
- "quote": ("진공관을 이긴 것은 크기가 아니라, 유리가 없다는 것이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("진공관을 이긴 것은 크기가 아니라, 유리가 없다는 것이었다.", "— 라라시스터"),
  "sources": [
   ("US 2,524,035 A 「Three-electrode circuit element utilizing semiconductive materials」 전문", "https://patents.google.com/patent/US2524035A/en", "출원 1948. 6. 17 / 등록 1950. 10. 3, Bardeen·Brattain, Bell Telephone Laboratories, 우선일 1948. 2. 26, 도면 3장"),
   ("Computer History Museum, 「1947: Invention of the Point-Contact Transistor」", "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/", "1947. 12. 16 첫 증폭, 12. 23 시연, 1948. 6. 30 발표, ‘transistor’ 명명, Type A"),
@@ -217,7 +217,7 @@ STORIES = [
     "그는 1998년에 죽었다. 렌즈를 만든 것은 정교한 공장이 아니라, 아이들 장난감과 자전거 발전기였다."
    ]}
  ],
- "quote": ("그가 필요로 한 것은 연구소가 아니라, 아들의 장난감과 아내의 손이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그가 필요로 한 것은 연구소가 아니라, 아들의 장난감과 아내의 손이었다.", "— 라라시스터"),
  "sources": [
   ("US 3,408,429 A 「Method for centrifugal casting a contact lens」 전문", "https://patents.google.com/patent/US3408429A/en", "출원 1965. 1. 4 / 등록 1968. 10. 29, Otto Wichterle, Czechoslovak Academy of Sciences, 체코 우선일 1963. 9. 11"),
   ("The Contact Lens Museum, 「Otto Wichterle」", "https://www.thecontactlensmuseum.org/otto-wichterle.html", "1961. 12 네 개의 렌즈, 메르쿠르·자전거 발전기·초인종 변압기, 아내 린다, 1962년 4개월 5,500개"),
@@ -273,7 +273,7 @@ STORIES = [
     "버드아이는 1956년에 죽었다. 그가 특허를 낸 것은 얼리는 기계였지만, 그가 바꾼 것은 얼리는 방식이었다. 같은 온도에서도 빨리 얼리면 조직이 덜 상한다는 사실은 그 뒤 모든 냉동 공정의 기본이 되었다."
    ]}
  ],
- "quote": ("그가 배운 것은 추위가 아니라 속도였다.", "— 꼬꼬무 편집부"),
+ "quote": ("그가 배운 것은 추위가 아니라 속도였다.", "— 라라시스터"),
  "sources": [
   ("US 1,773,079 A 「Method of preparing food products」 전문", "https://patents.google.com/patent/US1773079A/en", "출원 1927. 6. 18 / 등록 1930. 8. 12, Clarence Birdseye, Frosted Foods, 우선일 1926. 7. 13, 도면 5장"),
   ("Encyclopedia.com, 「Clarence Birdseye」", "https://www.encyclopedia.com/people/science-and-technology/technology-biographies/clarence-birdseye", "1912년 래브라도, 1924년 제너럴 시푸드, 더블 벨트, 1929년 2,200만 달러(특허 2,000만·자산 200만)"),

@@ -49,7 +49,7 @@ STORIES = [
     "그 구조는 오늘날의 컴퓨터에도 남아 있다. 프로세서와 메모리가 버스로 이어지고, 메모리의 주소를 지정해 데이터를 주고받는다. 1971년의 계산기 한 대를 위해 만들어진 그 배치가, 50년이 지난 뒤에도 같은 모양으로 남아 있는 것이다."
    ]}
  ],
- "quote": ("인텔이 이 칩에 쓴 돈은, 이 칩을 만들어 준 대가로 받은 돈과 같았다.", "— 꼬꼬무 편집부"),
+ "quote": ("인텔이 이 칩에 쓴 돈은, 이 칩을 만들어 준 대가로 받은 돈과 같았다.", "— 라라시스터"),
  "sources": [
   ("US 3,821,715 A 「Memory system for a multi-chip digital computer」 전문", "https://patents.google.com/patent/US3821715A/en", "출원 1973. 1. 22, 등록 1974. 6. 28, Hoff·Mazor·Faggin, 권리 Intel, 도면 5장"),
   ("Intel, 「Announcing a New Era of Integrated Electronics」", "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-intel-4004.html", "1969년 부시콤의 12칩 주문, 4칩 제안, 1971년 5월 6만 달러 반환"),
@@ -106,7 +106,7 @@ STORIES = [
     "오늘날 보온병의 단면은 1907년의 도면과 크게 다르지 않다. 유리 대신 스테인리스가 들어가고, 석면 대신 다른 받침이 쓰이지만, 이중벽 사이를 비우고 안쪽 벽을 비추는 원리는 같다. 병의 역사에서 바뀐 것은 재료보다 이름이었다."
    ]}
  ],
- "quote": ("그는 병을 들고 다닐 수 있게 만들었고, 그 병은 그의 이름 대신 회사의 이름을 얻었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 병을 들고 다닐 수 있게 만들었고, 그 병은 그의 이름 대신 회사의 이름을 얻었다.", "— 라라시스터"),
  "sources": [
   ("US 872,795 A 「Double walled vessel with a space for a vacuum between the walls」 전문", "https://patents.google.com/patent/US872795A/en", "출원 1906. 10. 23, 등록 1907. 12. 3, Reinhold Burger, 권리 American Thermos Bottle Co."),
   ("Wikipedia(독일어), 「Isolierkanne」", "https://de.wikipedia.org/wiki/Isolierkanne", "DRP 170057, 1903. 10. 1 등록, 1906년 써모스 유한회사, 부르거의 지분 65,500마르크 매각"),
@@ -163,7 +163,7 @@ STORIES = [
     "차의 앞부분에서 막대를 꽂던 구멍은 사라졌다. 캐딜락은 그 구멍을 없앤 첫 회사 중 하나였고, 그 결정의 출발점에는 다리 위에서 멈춘 차 한 대와, 그 차를 도와주다 죽은 사람이 있었다."
    ]}
  ],
- "quote": ("그는 크랭크를 돌리는 사람을 돕다 죽은 친구 대신, 크랭크를 없애기로 했다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 크랭크를 돌리는 사람을 돕다 죽은 친구 대신, 크랭크를 없애기로 했다.", "— 라라시스터"),
  "sources": [
   ("US 1,150,523 A 「Engine-starting device」 전문", "https://patents.google.com/patent/US1150523A/en", "출원 1911. 6. 15, 등록 1915. 8. 17, Charles F. Kettering, 권리 Dayton Engineering Laboratories Co., 도면 3장"),
   ("General Motors Heritage Collection, 「1912 Cadillac Model 30」", "https://www.gm.com/heritage/collection/cadillac/1912-cadillac-model-30", "벨 아일 다리의 사고, 릴런드의 결정, 1912년 모델 30, 듀어 트로피"),
@@ -220,7 +220,7 @@ STORIES = [
     "1869년의 특허 도면에는 아직 자동 밸브가 없다. 그 도면은 공기를 써서 브레이크를 거는 첫걸음이고, 브레이크가 스스로 걸리게 만드는 일은 그 뒤 3년에 걸쳐 이루어졌다. 한 사람의 이름으로 남은 것은 완성품이 아니라 그 첫걸음이었다."
    ]}
  ],
- "quote": ("법원은 그가 공기 브레이크를 처음 생각한 사람은 아니라고 적었다. 다만 처음으로 그것을 작동시킨 사람이라고 적었다.", "— 꼬꼬무 편집부"),
+ "quote": ("법원은 그가 공기 브레이크를 처음 생각한 사람은 아니라고 적었다. 다만 처음으로 그것을 작동시킨 사람이라고 적었다.", "— 라라시스터"),
  "sources": [
   ("US 88,929 A 「Steam power brake」 원문", "https://patents.google.com/patent/US88929A/en", "등록 1869. 4. 13, George Westinghouse, Jr., 도면 6장"),
   ("Wabtec, 「Mission: Top a Train」", "https://www.wabteccorp.com/Mission%20-top-a-Train.pdf", "스키넥터디-트로이 충돌, 1868년 스튜번빌 열차 시험, 댄 테이트, 88,929"),
@@ -277,7 +277,7 @@ STORIES = [
     "오늘날 전구의 유리구와 나사 모양은 1880년의 도면과 거의 같다. 그러나 그 도면이 청구한 것은 모양이 아니라 실이었다. 발명의 값은 모양이 아니라, 그 물건이 어디에 쓰일 수 있는가로 매겨진다는 것을 이 특허는 보여 준다."
    ]}
  ],
- "quote": ("그는 전구를 발명하지 않았다. 그는 전구를 팔 수 있게 만든 사람이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 전구를 발명하지 않았다. 그는 전구를 팔 수 있게 만든 사람이었다.", "— 라라시스터"),
  "sources": [
   ("US 223,898 A 「Electric lamp」 전문", "https://patents.google.com/patent/US223898A/en", "출원 1879. 11. 4, 등록 1880. 1. 27, Thomas A. Edison, 도면 3장"),
   ("Engineering and Technology History Wiki, 「Edison's Incandescent Lamp」", "https://ethw.org/Edison's_Incandescent_Lamp", "1879년 10월 21~22일의 실험, 13.5시간, 1879년 12월 31일 공개"),

@@ -49,7 +49,7 @@ STORIES = [
     "라바램프는 1960년대 영국 드라마와 영화에 등장했고, 1990년대에 회사 이름이 마트모스로 바뀐 뒤에도 풀에서 계속 만들어졌다. 1963년에 만든 병의 구조는 지금도 거의 그대로다."
    ]}
  ],
- "quote": ("그는 달걀이 익는 시간을 재던 병을, 아무것도 재지 않는 등불로 바꾸었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 달걀이 익는 시간을 재던 병을, 아무것도 재지 않는 등불로 바꾸었다.", "— 라라시스터"),
  "sources": [
   ("US 3,570,156 A 「Display device」 전문", "https://patents.google.com/patent/US3570156A/en", "1968. 11. 13 출원, 1971. 3. 16 등록, Edward C. Walker, 영국 우선일 1967. 11. 14"),
   ("Lemelson-MIT, 「Edward Walker」", "https://lemelson.mit.edu/resources/edward-walker", "1948년 달걀 타이머, 1963년 아스트로 램프, 1964년 영국 특허, 1965년 함부르크, 라바 라이트"),
@@ -106,7 +106,7 @@ STORIES = [
     "어느 쪽 이야기가 맞든, 1904년의 박람회는 콘을 미국 전역에 알린 자리였다. 관람객들은 집으로 돌아가 동네 아이스크림 가게에 원뿔 모양을 요구했고, 콘은 몇 해 만에 표준이 되었다. 마키오니의 틀은 그 뒤로도 오랫동안 쓰였다. 그가 1954년에 죽었을 때, 그의 특허는 이미 모든 아이스크림 가게의 것이 되어 있었다."
    ]}
  ],
- "quote": ("그는 잔을 잃지 않으려고 그릇을 먹을 수 있게 만들었고, 그 그릇이 디저트의 모양을 바꾸었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 잔을 잃지 않으려고 그릇을 먹을 수 있게 만들었고, 그 그릇이 디저트의 모양을 바꾸었다.", "— 라라시스터"),
  "sources": [
   ("US 746,971 A 「Mold」 전문", "https://patents.google.com/patent/US746971A/en", "1903. 9. 22 출원, 1903. 12. 15 등록, Italo Marchiony, 도면 4장"),
   ("America Comes Alive, 「Ice Cream Cones: The True Story」 (2015. 7. 20)", "https://americacomesalive.com/ice-cream-cones-the-true-story/", "1896년 월스트리트 수레, 열 개를 굽는 틀, 딸 제인 마키오니 파레티의 기록, 1904년 박람회"),
@@ -163,7 +163,7 @@ STORIES = [
     "프랑스에서는 다른 회사와의 계약 때문에 ‘텔레크랑(Télécran)’이라는 이름으로 팔렸다. 지금까지 팔린 수는 1억 대를 넘는다. 카사뉴는 2013년에 죽었고, 그의 이름은 장난감의 역사에는 남았지만 특허 문서에는 남지 않았다."
    ]}
  ],
- "quote": ("장난감을 만든 사람과 특허를 낸 사람이 달랐고, 그 차이는 서류 한 장에서 생겼다.", "— 꼬꼬무 편집부"),
+ "quote": ("장난감을 만든 사람과 특허를 낸 사람이 달랐고, 그 차이는 서류 한 장에서 생겼다.", "— 라라시스터"),
  "sources": [
   ("US 3,055,113 A 「Tracing device」 전문", "https://patents.google.com/patent/US3055113A/en", "1959. 7. 23 출원, 1962. 9. 25 등록, Arthur Grandjean, Paul Chaze, 청구항 4개, 프랑스 우선일 1959. 5. 28"),
   ("Toy Tales, 「Etch A Sketch from Ohio Art Company (1960)」", "https://toytales.ca/etch-a-sketch-from-ohio-art-company-1960/", "카사뉴와 린크루스타, 1959년 뉘른베르크, 2만 5천 달러, 1960. 7. 12, 2.99달러"),
@@ -220,7 +220,7 @@ STORIES = [
     "오늘날의 티백은 종이와 부직포로 만들어진다. 모양은 달라졌지만 원리는 같다. 물은 지나가고 찻잎은 남는다. 한 잔을 위해 만든 작은 주머니는 120년이 지나도 그대로 쓰이고 있다."
    ]}
  ],
- "quote": ("그들은 차 한 잔의 낭비를 줄이려고 주머니를 만들었고, 그 주머니가 차를 마시는 방식을 바꾸었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그들은 차 한 잔의 낭비를 줄이려고 주머니를 만들었고, 그 주머니가 차를 마시는 방식을 바꾸었다.", "— 라라시스터"),
  "sources": [
   ("US 723,287 A 「Tea-leaf holder」 전문", "https://patents.google.com/patent/US723287A/en", "1901. 8. 26 출원, 1903. 3. 24 등록, Roberta C. Lawson·Mary Molaren, 도면 5장, 모형 없음"),
   ("Smithsonian Magazine, 「Ever Wonder Who Invented the Tea Bag?」 (2016. 12. 15)", "https://www.smithsonianmag.com/smart-news/ever-wonder-who-invented-tea-bag-180961469/", "1901년 밀워키의 두 여성, 술리번 이야기의 근거 부족"),
@@ -276,7 +276,7 @@ STORIES = [
     "처음에는 잘 팔리지 않았다. 그러나 1950년 8월 26일자 『뉴요커』가 더블데이 서점에서 이 물건을 발견했다는 짧은 기사를 실었고, 사흘 만에 25만 개 주문이 들어왔다. 호지슨은 1976년에 죽었고, 그의 유산은 1억 4천만 달러로 평가되었다. 그는 자기가 발명하지 않은 물건으로 부자가 되었다. 크레욜라는 1977년에 실리퍼티의 제조 권리를 샀다."
    ]}
  ],
- "quote": ("고무를 대신하려던 물질은 고무가 되지 못했고, 대신 아이들의 손에서 튀었다.", "— 꼬꼬무 편집부"),
+ "quote": ("고무를 대신하려던 물질은 고무가 되지 못했고, 대신 아이들의 손에서 튀었다.", "— 라라시스터"),
  "sources": [
   ("US 2,431,878 A 「Treating dimethyl silicone polymer with boric oxide」 전문", "https://patents.google.com/patent/US2431878A/en", "1943. 3. 30 출원, 1947. 12. 2 등록, Rob Roy McGregor·Earl Leathen Warrick, Corning Glass Works, 도면 없음, 청구항 6개"),
   ("US 2,541,851 A 「Process for making puttylike elastic plastic」", "https://patents.google.com/patent/US2541851A/en", "1944. 12. 23 출원, 1951. 2. 13 등록, James Wright, General Electric"),

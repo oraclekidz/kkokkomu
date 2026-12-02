@@ -57,7 +57,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 카드를 표준으로 널리 퍼뜨리고, 기계와 컴퓨터에서 수익을 냈다. 카드를 다루는 장치는 뒤에 특허가 됐다."}},
  ],
- "quote": ("카드에 값을 매기지 않았기 때문에, 카드는 세계의 표준이 될 수 있었다.", "— 꼬꼬무 편집부"),
+ "quote": ("카드에 값을 매기지 않았기 때문에, 카드는 세계의 표준이 될 수 있었다.", "— 라라시스터"),
  "sources": [
    ("IBM, 「The magnetic stripe」 (IBM History)", "https://www.ibm.com/history/magnetic-stripe", "1960년 CIA 신분증, 아내의 다리미, 1969년 미국 표준·1971년 국제 표준, 표준화를 무상으로 진행, 1990년까지 개발비 1달러당 1,500달러 매출"),
    ("Computer History Museum, 「Portable Personal Storage Devices」", "https://www.computerhistory.org/storageengine/portable-personal-storage-devices/", "패리의 다리미 시작품, IBM 정보기록사업부(데이턴), F. C. Parry, 「Identification Card」 IBM Technical Disclosure Bulletin Vol. 3, No. 6 (1960. 11), p. 8"),
@@ -120,7 +120,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 그는 문이 열리지 않게 하는 구조를 특허로 냈고, ‘회전문’이라는 이름은 나중에 붙었다."}},
  ],
- "quote": ("그가 없앤 것은 문이 아니라, 문이 열리는 순간이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그가 없앤 것은 문이 아니라, 문이 열리는 순간이었다.", "— 라라시스터"),
  "sources": [
    ("US 387,571 A 「Storm-door structure」 전문", "https://patents.google.com/patent/US387571A/en", "출원 1888. 2. 10 (출원번호 263,630) / 등록 1888. 8. 7, Theophilus Van Kannel, Philadelphia, 청구항 8개"),
    ("Wikipedia, 「Revolving door」", "https://en.wikipedia.org/wiki/Revolving_door", "1881년 보크하커 DE 18349, 1889년 존 스콧 메달, 1899년 레스터스, 1942년 코코넛 그로브 화재와 1943년 매사추세츠 법, 2007년 NIHF"),
@@ -183,7 +183,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 심판관은 대중이 상품의 출처가 아니라 물건의 이름으로 안다고 판단했다. 오티스는 상표를 잃었다."}},
  ],
- "quote": ("특허는 20년 만에 끝났고, 상표는 50년 만에 사라졌고, 그 단어는 남았다.", "— 꼬꼬무 편집부"),
+ "quote": ("특허는 20년 만에 끝났고, 상표는 50년 만에 사라졌고, 그 단어는 남았다.", "— 라라시스터"),
  "sources": [
    ("US 470,918 A 「Endless conveyer or elevator」 전문", "https://patents.google.com/patent/US470918A/en", "출원 1891. 1. 2 (출원번호 376,455) / 등록 1892. 3. 15, Jesse W. Reno, 청구항 3개"),
    ("Wikipedia, 「Escalator」", "https://en.wikipedia.org/wiki/Escalator", "1859년 에임스, 1892년 리노·휠러, 1896년 코니아일랜드, 1899년 시버거·오티스, 1900년 상표, 1950년 Haughton 판정"),
@@ -245,7 +245,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 사무실의 접는 의자 두 개에서 좌판 두 개와 바퀴, 등받이 손잡이를 가져왔다. 그래서 첫 제품은 의자처럼 접혔다."}},
  ],
- "quote": ("손님이 바구니를 놓고 가는 순간 쇼핑이 끝난다. 그는 그 순간을 붙잡으려고 의자를 빌려 왔다.", "— 꼬꼬무 편집부"),
+ "quote": ("손님이 바구니를 놓고 가는 순간 쇼핑이 끝난다. 그는 그 순간을 붙잡으려고 의자를 빌려 왔다.", "— 라라시스터"),
  "sources": [
    ("US 2,196,914 A 「Folding basket carriage for self-service stores」 전문", "https://patents.google.com/patent/US2196914A/en", "출원 1938. 3. 14 / 등록 1940. 4. 9, Sylvan N. Goldman, Oklahoma City, 청구항 9개"),
    ("Wikipedia, 「Sylvan Goldman」", "https://en.wikipedia.org/wiki/Sylvan_Goldman", "1937년 6월 4일 험티 덤티 배치, 프레드 영과 아서 코스테드, 모델과 안내원, ‘바구니를 들지 않아도 되는 계획’"),
@@ -308,7 +308,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 조명은 실패했고, 그리츠가 가라앉는 모습이 남았다. 기념품은 그다음에 붙은 용도다."}},
  ],
- "quote": ("조명을 밝히려던 실험은 실패했다. 대신 유리구 안에 눈이 내렸고, 그 눈은 120년을 내렸다.", "— 꼬꼬무 편집부"),
+ "quote": ("조명을 밝히려던 실험은 실패했다. 대신 유리구 안에 눈이 내렸고, 그 눈은 120년을 내렸다.", "— 라라시스터"),
  "sources": [
    ("Smithsonian Magazine, 「How an Experiment to Amplify Light in Hospital Operating Rooms Led to the Accidental Invention of the Snow Globe」 (2024. 12. 27)", "https://www.smithsonianmag.com/innovation/how-an-experiment-to-amplify-light-in-hospital-operating-rooms-led-to-the-accidental-invention-of-the-snow-globe-180985742/", "슈스터쿠겔 실험, 마리아첼 성당 모형, 1900년의 첫 유리구, 1889년 에펠탑 스노우 웨이트"),
    ("Österreichisches Biographisches Lexikon(ÖAW), 「Schneekugel und Silvesterguss: der Erfinder Erwin Perzy I.」 (2014. 12)", "https://www.oeaw.ac.at/acdh/oebl/biographien-des-monats/2014/dezember", "1876년 출생, 그리츠, 1905년 회사 설립, 1908년 수상, 1920년 세 가지 크기와 인도 수출, 1960년 사망, 왁스·플라스틱 눈"),

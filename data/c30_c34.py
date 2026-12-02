@@ -53,7 +53,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 1992년 9월 납부 안내가 나갔고, 내지 않아 이듬해 4월 소멸했다. 등록 8년 만이었다."}},
  ],
- "quote": ("발명은 세 개의 다리로 끝났고, 사업은 사출 성형기 값에서 끝났다.", "— 꼬꼬무 편집부"),
+ "quote": ("발명은 세 개의 다리로 끝났고, 사업은 사출 성형기 값에서 끝났다.", "— 라라시스터"),
  "sources": [
    ("US 4,498,586 A 「Package saver」 전문", "https://patents.google.com/patent/US4498586A/en", "출원 1983. 2. 10 / 등록 1985. 2. 12, Carmela Vitale, 청구항 4개"),
    ("Eater, 「All Hail the Pizza Saver」 (2016. 9. 27)", "https://www.eater.com/2016/9/27/13033254/pizza-saver", "딕스힐스의 발명자, 성형 설비 비용, 1992년 유지료 안내와 1993년 소멸"),
@@ -115,7 +115,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 색이 아니라 간격이다. 노란불의 기능은 여기서 왔고, 색은 다른 사람들이 먼저 만들었다."}},
  ],
- "quote": ("그가 발명한 것은 색이 아니라 사이였다. 모두가 멈추는 짧은 시간.", "— 꼬꼬무 편집부"),
+ "quote": ("그가 발명한 것은 색이 아니라 사이였다. 모두가 멈추는 짧은 시간.", "— 라라시스터"),
  "sources": [
    ("US 1,475,024 A 「Traffic signal」 전문", "https://patents.google.com/patent/US1475024A/en", "출원 1922. 2. 27 / 등록 1923. 11. 20, Garrett A. Morgan"),
    ("U.S. Federal Highway Administration, 「Safer Stop and Go: Garrett Morgan’s Traffic Signal Legacy」", "https://highways.dot.gov/highway-history/general-highway-history/safer-stop-and-go-garrett-morgans-traffic-signal-legacy", "세 위치와 야간 반쯤 내린 자세, 4만 달러에 판 사실"),
@@ -174,7 +174,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 렌즈는 1927년 머레이의 특허였다. 쇼가 잡은 것은 렌즈를 지키고 닦는 운반체다."}},
  ],
- "quote": ("발명은 반사경이 아니라, 반사경을 밟히게 만든 고무였다.", "— 꼬꼬무 편집부"),
+ "quote": ("발명은 반사경이 아니라, 반사경을 밟히게 만든 고무였다.", "— 라라시스터"),
  "sources": [
    ("GB 436,290 A 「Improvements relating to blocks for road surface marking」", "https://patents.google.com/patent/GB436290A/en", "출원 1934. 4. 3 / 공개 1935. 10. 3, Percy Shaw of Boothtown, Halifax"),
    ("Yorkshire Philosophical Society, 「Percy Shaw OBE (1890–1976)」", "https://www.ypsyork.org/resources/yorkshire-scientists-and-innovators/percy-shaw/", "1934년 4월 3일 세 건의 출원, 1935년 3월 15일 회사, 캣츠아이 상표"),
@@ -236,7 +236,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 공은 1972년 제록스 파크의 빌 잉글리시가 바퀴를 대체하면서 등장한다."}},
  ],
- "quote": ("손의 움직임을 화면의 움직임으로 옮긴다는 발상은 나무 상자에서 완성됐다.", "— 꼬꼬무 편집부"),
+ "quote": ("손의 움직임을 화면의 움직임으로 옮긴다는 발상은 나무 상자에서 완성됐다.", "— 라라시스터"),
  "sources": [
    ("US 3,541,541 A 「X-Y position indicator for a display system」 전문", "https://patents.google.com/patent/US3541541A/en", "출원 1967. 6. 21 / 등록 1970. 11. 17, Douglas C. Engelbart, Stanford Research Institute"),
    ("SRI International, 「75 Years of Innovation: The Computer Mouse」", "https://www.sri.com/75-years-of-innovation/75-years-of-innovation-the-computer-mouse/", "1964년 빌 잉글리시의 시제품, 1968년 시연, 1972년 공 방식"),
@@ -300,7 +300,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 관이 납작해지는 만큼 공기가 빠진다. 마개를 닫으면 남은 물감이 공기와 닿지 않는다."}},
  ],
- "quote": ("그림을 바꾼 것은 안료가 아니라, 안료를 담아 들고 나갈 수 있는 그릇이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그림을 바꾼 것은 안료가 아니라, 안료를 담아 들고 나갈 수 있는 그릇이었다.", "— 라라시스터"),
  "sources": [
    ("US 2,252 A 「Improvement in the construction of vessels or apparatus for preserving paint」 전문", "https://patents.google.com/patent/US2252A/en", "등록 1841. 9. 11, John Rand, Howland Street, Middlesex"),
    ("Smithsonian Archives of American Art, 「The Paint Tube」", "https://www.aaa.si.edu/essays/paint-tube", "돼지 방광에서 주석관으로, 야외 사생의 조건"),

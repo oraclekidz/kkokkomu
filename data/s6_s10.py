@@ -44,7 +44,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 돌기는 지면과 맞물려 미끄러짐을 막고, 홈은 재료를 덜어내 무게를 줄인다. 같은 무게의 평평한 밑창보다 접지력이 높고, 같은 접지력의 두꺼운 밑창보다 가볍다."}},
  ],
- "quote": ("발명은 연구소에서만 나오지 않는다. 누군가의 주방, 누군가의 트랙, 누군가의 욕설 속에서도 나온다.", "— 꼬꼬무 편집부"),
+ "quote": ("발명은 연구소에서만 나오지 않는다. 누군가의 주방, 누군가의 트랙, 누군가의 욕설 속에서도 나온다.", "— 라라시스터"),
  "sources": [
    ("US 3,793,750 「Athletic shoe for artificial turf」 전문", "https://patents.google.com/patent/US3793750A/en", "출원 1972. 8. 30 / 등록 1974. 2. 26, William J. Bowerman, BRS Inc."),
    ("Nike, “The Waffle Trainer” 브랜드 기록", "https://www.nike.com/a/waffle-trainer-history", "1971년 와플 기계 실험과 1974년 와플 트레이너"),
@@ -86,7 +86,7 @@ STORIES = [
            "paras": ["실용 특허(utility patent)는 ‘어떻게 작동하는가’를 지킨다. 청구항에 구조와 방법이 문장으로 적힌다. 디자인 특허는 ‘어떻게 보이는가’를 지킨다. 청구항 대신 도면이 들어가고, 보호 범위도 그림에서 읽는다.",
                      "그래서 디자인 특허는 문장을 비껴가는 회피 설계가 쉽지 않다. 곡선을 조금 바꾸면 되지만, ‘보통 소비자가 헷갈릴 정도’로 비슷하면 침해로 본다. 코카콜라가 병 모양으로 소송을 이어온 이유다."]}},
  ],
- "quote": ("디자인은 설명되지 않는다. 다만 알아볼 수 있다. 특허가 지키는 것은 그 ‘알아봄’이다.", "— 꼬꼬무 편집부"),
+ "quote": ("디자인은 설명되지 않는다. 다만 알아볼 수 있다. 특허가 지키는 것은 그 ‘알아봄’이다.", "— 라라시스터"),
  "sources": [
    ("US D 48,160 「A bottle or similar article」 전문", "https://patents.google.com/patent/USD48160S/en", "디자인 특허 (출원 1915. 8. 15 / 등록 1915. 11. 16), Alexander Samuelson, Coca-Cola"),
    ("Coca-Cola, “The Story of the Coca-Cola Contour Bottle”", "https://www.coca-colacompany.com/about-us/history/the-history-of-the-coca-cola-contour-bottle", "1915년 공모 조건과 루트 유리공장"),
@@ -139,7 +139,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 크레이프 종이는 한쪽으로 늘어나고, 그 늘어남이 접착제와 도장면 사이의 분리를 돕는다. 접착제를 약하게 만드는 대신, 종이에게 ‘늘어날 자유’를 준 것이 해법이었다."}},
  ],
- "quote": ("좋은 발명은 재료를 바꾸지 않는다. 재료들이 서로 어떻게 버티는지를 바꾼다.", "— 꼬꼬무 편집부"),
+ "quote": ("좋은 발명은 재료를 바꾸지 않는다. 재료들이 서로 어떻게 버티는지를 바꾼다.", "— 라라시스터"),
  "sources": [
    ("US 1,760,820 「Adhesive tape」 전문", "https://patents.google.com/patent/US1760820A/en", "출원 1928. 5. 28 / 등록 1930. 5. 27, Richard Gurley Drew, 3M"),
    ("3M, “The History of Scotch Tape”", "https://www.3m.com/3M/en_US/scotch-tape-us/about/history/", "1925년 마스킹 테이프와 1930년 셀로판 테이프"),
@@ -188,7 +188,7 @@ STORIES = [
            "paras": ["돈을 버는 방식, 거래의 순서, 화면의 흐름처럼 ‘사업의 절차’를 청구하는 특허를 비즈니스 방법 특허라고 부른다. 미국에서는 컴퓨터로 구현되면 특허가 될 수 있다는 해석이 1990년대 후반에 자리 잡았다.",
                      "한국과 유럽은 더 엄격하다. 순수한 사업 방법은 특허가 되지 않고, 기술적 수단으로 구현된 경우에만 인정된다. 같은 ‘1-클릭’이라도 어느 나라에서 출원하느냐에 따라 운명이 달라지는 이유다."]}},
  ],
- "quote": ("발명은 기계에서만 나오지 않는다. 사람이 덜 누르게 만드는 일도 발명이다.", "— 꼬꼬무 편집부"),
+ "quote": ("발명은 기계에서만 나오지 않는다. 사람이 덜 누르게 만드는 일도 발명이다.", "— 라라시스터"),
  "sources": [
    ("US 5,960,411 「Method and system for placing a purchase order via a communications network」", "https://patents.google.com/patent/US5960411A/en", "출원 1997. 9. 12 / 등록 1999. 9. 28, Amazon.com"),
    ("Amazon v. Barnesandnoble.com 소송 기록", "https://www.courtlistener.com/docket/4222359/amazoncom-inc-v-barnesandnoblecom-inc/", "1999년 12월 제소와 2000년 금지 명령 기각"),
@@ -239,7 +239,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 링크를 추천서로 본다. 중요한 페이지가 A를 가리키면 A의 순위가 오르고, 링크를 많이 뿌리는 페이지의 추천은 가중치가 낮아진다. 이 계산을 반복해 순위가 수렴한다."}},
  ],
- "quote": ("좋은 아이디어는 대개 이미 있던 신호를 다르게 읽는 데서 나온다. 링크는 원래 이동 통로였는데, 누군가는 그것을 추천서로 읽었다.", "— 꼬꼬무 편집부"),
+ "quote": ("좋은 아이디어는 대개 이미 있던 신호를 다르게 읽는 데서 나온다. 링크는 원래 이동 통로였는데, 누군가는 그것을 추천서로 읽었다.", "— 라라시스터"),
  "sources": [
    ("US 6,285,999 「Method for node ranking in a linked database」", "https://patents.google.com/patent/US6285999B1/en", "출원 1998. 1. 9 / 등록 2001. 9. 4, Lawrence Page, 스탠퍼드대학교"),
    ("Lawrence Page et al., “The PageRank Citation Ranking” (1998)", "http://ilpubs.stanford.edu:8090/422/", "페이지랭크의 원 논문"),

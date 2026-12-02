@@ -51,7 +51,7 @@ STORIES = [
      {"year": "1947", "tag": "DEMO", "h": "2월 21일 광학회", "p": "8×10인치 인화를 1분에. 다음 날 신문 1면."},
      {"year": "1948", "tag": "SALE", "h": "11월 26일 조던 마시", "p": "모델 95, 89.75달러. 그날 56대 완판."}]}},
  ],
- "quote": ("한 시간의 산책이 암실 하나를 카메라 안으로 밀어 넣었다.", "— 꼬꼬무 편집부"),
+ "quote": ("한 시간의 산책이 암실 하나를 카메라 안으로 밀어 넣었다.", "— 라라시스터"),
  "sources": [
    ("US 2,435,720 A 「Apparatus for exposing and processing photographic film」 전문", "https://patents.google.com/patent/US2435720A/en", "출원 1946. 8. 29 / 등록 1948. 2. 10, Edwin H. Land, Polaroid Corp., 도면 2매(FIG. I~6)"),
    ("Harvard Business School Baker Library, 「The Idea of Instant Photography」", "https://www.library.hbs.edu/hc/polaroid/instant-photography/the-idea-of-instant-photography/", "1943년 산타페, 제니퍼의 질문, ‘한 시간’ 회고, 1943. 12. 10 크리벨·12. 13 빈다 메모"),
@@ -110,7 +110,7 @@ STORIES = [
      {"year": "1989", "tag": "DSLR", "h": "120만 화소", "p": "팔 수 있지만 팔지 않는다는 결정."},
      {"year": "2012", "tag": "CHAPTER 11", "h": "1월 19일 파산보호", "p": "디지털 특허 사용료 30억 달러를 남기고 법원으로."}]}},
  ],
- "quote": ("카메라를 만든 회사는 사진을 팔았고, 사진을 팔던 회사는 카메라를 미뤘다.", "— 꼬꼬무 편집부"),
+ "quote": ("카메라를 만든 회사는 사진을 팔았고, 사진을 팔던 회사는 카메라를 미뤘다.", "— 라라시스터"),
  "sources": [
    ("US 4,131,919 A 「Electronic still camera」 전문", "https://patents.google.com/patent/US4131919A/en", "출원 1977. 5. 20 / 등록 1978. 12. 26, Gareth A. Lloyd·Steven J. Sasson, Eastman Kodak"),
    ("The New York Times, 「At Kodak, Some Old Things Are New Again」 (2008) 및 「Kodak’s First Digital Moment」 (2015)", "https://www.nytimes.com/2008/05/04/technology/04kodak.html", "1975년 시작품, 23초 기록, 경영진의 ‘귀엽긴 한데’, 15~20년 계산, 2008년 CTO 발언"),
@@ -169,7 +169,7 @@ STORIES = [
      {"year": "1955", "tag": "EXPIRY", "h": "원 특허 만료", "p": "보호는 끝났고, 시장은 아직 오지 않았다."},
      {"year": "1959", "tag": "914", "h": "9월 16일 공개", "p": "648파운드, 2만 9,500달러, 월 95달러 임대. 분당 7장."}]}},
  ],
- "quote": ("그의 특허는 돈이 되기 전에 만료됐다. 세상이 복사를 필요로 하기까지 4년이 더 걸렸다.", "— 꼬꼬무 편집부"),
+ "quote": ("그의 특허는 돈이 되기 전에 만료됐다. 세상이 복사를 필요로 하기까지 4년이 더 걸렸다.", "— 라라시스터"),
  "sources": [
    ("US 2,297,691 A 「Electrophotography」 전문", "https://patents.google.com/patent/US2297691A/en", "출원 1939. 4. 4 / 등록 1942. 10. 6, Chester F. Carlson, 도면 10장"),
    ("American Physical Society, 「October 22, 1938: Invention of Xerography」 (APS News, 2003. 10)", "https://www.aps.org/apsnews/2003/10/october-1938-invention-xerography", "퀸스의 부엌, 오토 코르나이, 10-22-38 아스토리아, 20개 회사 거절, 1944년 배텔, 1959년 914"),
@@ -228,7 +228,7 @@ STORIES = [
      {"year": "1983", "tag": "MARKET", "h": "다이나택 8000X", "p": "1억 달러와 10년 뒤. 값 3,995달러."},
      {"year": "1990", "tag": "1 MILLION", "h": "미국 사용자 100만", "p": "벽돌은 사업의 필수품이 된다."}]}},
  ],
- "quote": ("전화기는 방에 붙어 있던 물건이었다. 그날 오후부터 사람에게 붙었다.", "— 꼬꼬무 편집부"),
+ "quote": ("전화기는 방에 붙어 있던 물건이었다. 그날 오후부터 사람에게 붙었다.", "— 라라시스터"),
  "sources": [
    ("US 3,906,166 A 「Radio telephone system」 전문", "https://patents.google.com/patent/US3906166A/en", "출원 1973. 10. 17 / 등록 1975. 9. 16, Martin Cooper 외 5인, Motorola, 도면 11장·정정 증서(1976. 11. 16)"),
    ("Wikipedia, 「Martin Cooper (inventor)」", "https://en.wikipedia.org/wiki/Martin_Cooper_(inventor)", "1973. 4. 3 6번가 통화, 조엘 엥겔, 벌링턴 하우스 옥상 기지국, 1973~1993년 1억 달러 투자"),
@@ -288,7 +288,7 @@ STORIES = [
      {"year": "1958", "tag": "DESIGN", "h": "9월 30일 디자인 특허", "p": "US D 183,626, 보호 7년."},
      {"year": "1967", "tag": "RIM", "h": "헤드릭의 테두리", "p": "기능 특허 US 3,359,678. 디자인과 기능이 갈라진다."}]}},
  ],
- "quote": ("발명가는 접시를 만들었고, 학생들은 이름을 붙였고, 회사는 그 둘을 샀다.", "— 꼬꼬무 편집부"),
+ "quote": ("발명가는 접시를 만들었고, 학생들은 이름을 붙였고, 회사는 그 둘을 샀다.", "— 라라시스터"),
  "sources": [
    ("US D 183,626 S 「Flying toy」 전문", "https://patents.google.com/patent/USD183626S/en", "출원 1957. 7. 22 / 등록 1958. 9. 30, Walter Frederick Morrison, 보호 7년"),
    ("World Flying Disc Federation, 「Timeline of early history of Flying Disc Play」", "https://wfdf.sport/2011/04/timeline-of-early-history-of-flying-disc-play-1871-1995/", "1871년 프리스비 파이 컴퍼니, 1955년 화이트험오의 첫 목격, 1957년 판권 인수, 1958년 디자인 특허, 1959년 상표 등록"),

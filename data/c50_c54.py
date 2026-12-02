@@ -51,7 +51,7 @@ STORIES = [
      {"year": "1870", "tag": "WHEEL", "h": "7월 12일 회전 칼날", "p": "라이먼의 US 105,346. 통 가운데를 찌르고 돌려 자른다."},
      {"year": "1920s", "tag": "GEAR", "h": "톱니바퀴식", "p": "가장자리를 물고 스스로 나아가는 지금의 따개."}]}},
  ],
- "quote": ("통은 전쟁이 만들었고, 따개는 가게 주인이 대신 들어 주다가 만들어졌다.", "— 꼬꼬무 편집부"),
+ "quote": ("통은 전쟁이 만들었고, 따개는 가게 주인이 대신 들어 주다가 만들어졌다.", "— 라라시스터"),
  "sources": [
    ("US 19,063 A 「Instrument for opening cans」 전문", "https://patents.google.com/patent/US19063A/en", "등록 1858. 1. 5, Ezra J. Warner, 도면 5개, 청구항 1개"),
    ("Smithsonian Magazine, 「Why the Can Opener Wasn’t Invented Until Almost 50 Years After the Can」 (2017. 8. 24)", "https://www.smithsonianmag.com/smart-news/why-can-opener-wasnt-invented-until-almost-50-years-after-can-180964590/", "통과 따개 사이의 50년, 라이먼의 1870년 회전 칼날, 1920년대의 톱니바퀴식"),
@@ -108,7 +108,7 @@ STORIES = [
      {"year": "1884", "tag": "NCR", "h": "패터슨의 인수", "p": "6,500달러에 권리를 사고, 종이 롤을 붙인다."},
      {"year": "1906", "tag": "ELECTRIC", "h": "전동식 등록기", "p": "NCR의 케터링이 모터로 돌아가는 등록기를 설계한다."}]}},
  ],
- "quote": ("기계는 종업원을 믿지 않아서가 아니라, 주인이 증명할 수 없어서 만들어졌다.", "— 꼬꼬무 편집부"),
+ "quote": ("기계는 종업원을 믿지 않아서가 아니라, 주인이 증명할 수 없어서 만들어졌다.", "— 라라시스터"),
  "sources": [
    ("US 221,360 A 「Improvement in cash register and indicator」 전문", "https://patents.google.com/patent/US221360A/en", "등록 1879. 11. 4, James Ritty·John Ritty, 도면 2매"),
    ("Wired, 「Nov. 4, 1879: Ka-Ching! The World’s First Cash Register」 (2009. 11. 4)", "https://www.wired.com/2009/11/1104ritty-cash-register/", "프로펠러 계수기, 세 번째 시제품, 1884년 패터슨과 NCR"),
@@ -165,7 +165,7 @@ STORIES = [
      {"year": "1874", "tag": "PATENT", "h": "11월 24일 ‘더 위너’", "p": "특허청이 글리든의 우선권을 인정한다."},
      {"year": "1887", "tag": "FENCED", "h": "열린 목초지의 끝", "p": "철사가 서부를 나눴고, 겨울 폭풍이 목축업을 마무리했다."}]}},
  ],
- "quote": ("가시는 소를 막으려고 만든 것이 아니라, 나무가 없는 땅을 울타리로 만들려고 만든 것이다.", "— 꼬꼬무 편집부"),
+ "quote": ("가시는 소를 막으려고 만든 것이 아니라, 나무가 없는 땅을 울타리로 만들려고 만든 것이다.", "— 라라시스터"),
  "sources": [
    ("US 157,124 A 「Improvement in wire-fences」 전문", "https://patents.google.com/patent/US157,124A/en", "출원 1873. 10. 27 / 등록 1874. 11. 24, Joseph F. Glidden, 도면 3개"),
    ("National Archives, 「Glidden’s Patent Application for Barbed Wire」", "https://www.archives.gov/education/lessons/barbed-wire", "1868년 켈리부터 1874년 글리든까지 9개 특허, ‘더 위너’, 열린 목초지의 종말과 ‘악마의 밧줄’"),
@@ -223,7 +223,7 @@ STORIES = [
      {"year": "1875", "tag": "COURT", "h": "대법원 심리", "p": "파버를 상대로 한 침해 소송이 최고 법원에 올라간다."},
      {"year": "1876", "tag": "VOID", "h": "두 특허 모두 무효", "p": "‘공통의 손잡이는 새로운 작용을 만들지 않는다.’"}]}},
  ],
- "quote": ("편리함은 발명이 아니다. 그런데 세상은 편리한 쪽을 샀다.", "— 꼬꼬무 편집부"),
+ "quote": ("편리함은 발명이 아니다. 그런데 세상은 편리한 쪽을 샀다.", "— 라라시스터"),
  "sources": [
    ("US 19,783 A 「Combination of lead-pencil and eraser」 전문", "https://patents.google.com/patent/US19,783A/en", "등록 1858. 3. 30, Hymen L. Lipman, 도면 1매"),
    ("Reckendorfer v. Faber, 92 U.S. 347 (1876) 판결문", "https://www.law.cornell.edu/supremecourt/text/92/347", "립먼 특허의 명세서와 청구항, 1872년 연장, 대법원의 무효 판단과 반대 의견"),
@@ -281,7 +281,7 @@ STORIES = [
      {"year": "1938", "tag": "PATENT", "h": "5월 24일 등록", "p": "US 2,118,318. 계량기가 서고 3년 뒤."},
      {"year": "1940s", "tag": "SPREAD", "h": "미국에 14만 대", "p": "1935~40년 5만 대 판매. 도시의 새 수입원이 된다."}]}},
  ],
- "quote": ("계량기는 시간을 팔았다. 그 시간은 원래 누구의 것도 아니었다.", "— 꼬꼬무 편집부"),
+ "quote": ("계량기는 시간을 팔았다. 그 시간은 원래 누구의 것도 아니었다.", "— 라라시스터"),
  "sources": [
    ("US 2,118,318 A 「Coin controlled parking meter」 전문", "https://patents.google.com/patent/US2118318A/en", "출원 1935. 5. 13 / 등록 1938. 5. 24, Carl C. Magee, Dual Parking Meter Co., 청구항 13개"),
    ("The Encyclopedia of Oklahoma History and Culture, 「Parking Meter」", "https://www.okhistory.org/publications/enc/entry?entry=PA015", "1932. 12. 21 첫 출원, OSU 공모전, ‘검은 마리아’, 매크닉, 1935. 7. 16 175대, 5센트와 20달러"),

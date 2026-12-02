@@ -49,7 +49,7 @@ STORIES = [
     "쟁기의 고랑은 밭을 한 줄씩 읽는 방법이었다. 그는 그 방법을 화면에 옮겼고, 그 옮김이 특허의 문장이 되었다. 열네 살의 그림이 법정에서 이긴 것은, 그림이 정확했기 때문이었다."
    ]}
  ],
- "quote": ("‘전기적 상을 만들고, 그 상의 각 부분을 훑어 전기 신호를 만드는 장치.’ 그 한 문장이 전자식 텔레비전의 출발점이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("‘전기적 상을 만들고, 그 상의 각 부분을 훑어 전기 신호를 만드는 장치.’ 그 한 문장이 전자식 텔레비전의 출발점이었다.", "— 라라시스터"),
  "sources": [
   ("US 1,773,980 A 「Television system」 전문", "https://patents.google.com/patent/US1773980A/en", "출원 1927. 1. 7, 등록 1930. 8. 26, Philo T. Farnsworth, 도면 4장"),
   ("Philo T. Farnsworth Archives, 「How Philo T. Farnsworth Invented Television」", "https://ptfarnsworth.com/television", "1927년 1월 7일 출원, 1927년 9월 7일 첫 화면, 1939년 RCA 계약"),
@@ -106,7 +106,7 @@ STORIES = [
     "책상 위의 클립 하나에는 두 개의 이름이 겹쳐 있다. 철사를 구부린 사람과, 그 철사를 값싸게 찍어낸 기계를 만든 사람. 특허는 두 번째 사람의 이름으로 남았고, 물건은 첫 번째 사람의 생각으로 남았다."
    ]}
  ],
- "quote": ("가장 유명한 클립의 모양은 특허가 없었다. 특허를 받은 것은 그 클립을 만드는 기계였다.", "— 꼬꼬무 편집부"),
+ "quote": ("가장 유명한 클립의 모양은 특허가 없었다. 특허를 받은 것은 그 클립을 만드는 기계였다.", "— 라라시스터"),
  "sources": [
   ("US 64,088 A 「Tags and checks」 원문", "https://patents.google.com/patent/US64088A/en", "등록 1867. 4. 23, Samuel B. Fay, 이름표용 철사 고리"),
   ("Early Office Museum, 「Paper Clips」", "https://www.earlyofficemuseum.com/paper_clips.htm", "1867년 페이, 1896년 클린치, 1892년 젬 클립, 특허 없음, 1904년 상표"),
@@ -163,7 +163,7 @@ STORIES = [
     "그는 자기 발명을 팔지 않았다. 친구들에게 나눠 준 것만으로 충분했다. 발명이 돈이 되지 않아도 남는 것이 있다는 것을, 그의 특허는 조용히 보여 준다."
    ]}
  ],
- "quote": ("그는 미국에서 첫 골프 티 특허를 받았고, 그 티를 친구들에게 나눠 주었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 미국에서 첫 골프 티 특허를 받았고, 그 티를 친구들에게 나눠 주었다.", "— 라라시스터"),
  "sources": [
   ("US 638,920 A 「Golf-tee」 전문", "https://patents.google.com/patent/US638920A/en", "출원 1899. 7. 1, 등록 1899. 12. 12, George F. Grant, 도면 3장"),
   ("Harvard School of Dental Medicine, 「Trailblazer, inventor, scholar: Dr. George Grant」", "https://www.hsdm.harvard.edu/news/trailblazer-inventor-scholar-dr-george-grant-takes-his-place-history", "1846년 출생, 1870년 졸업, 1884년 교수, 1899년 12월 12일 특허, 1910년 사망"),
@@ -220,7 +220,7 @@ STORIES = [
     "1970년 푸에르토리코 공항에서 그가 본 것은 기계를 실은 손수레였다. 그는 그 손수레를 가방 밑에 붙였다. 발명은 가끔 새로운 것을 만드는 일이 아니라, 이미 굴러다니는 것을 다른 곳에 붙이는 일이다."
    ]}
  ],
- "quote": ("그는 가구 다리에서 바퀴 네 개를 떼어 가방에 붙였다. 그것이 여행의 무게를 바꾸었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 가구 다리에서 바퀴 네 개를 떼어 가방에 붙였다. 그것이 여행의 무게를 바꾸었다.", "— 라라시스터"),
  "sources": [
   ("US 3,653,474 A 「Rolling luggage」 전문", "https://patents.google.com/patent/US3653474A/en", "출원 1970. 2. 16, 등록 1972. 4. 4, Bernard D. Sadow, 권리 United States Luggage Corp."),
   ("Hagley Museum and Library, 「Unpacking the Baggage Behind America's Slow Acceptance of the Wheeled Suitcase」", "https://www.hagley.org/librarynews/unpacking-baggage-behind-americas-slow-acceptance-wheeled-suitcase", "1970년 공항, 1972년 특허, 초기 가방의 결함"),
@@ -277,7 +277,7 @@ STORIES = [
     "셰일스는 1890년에 죽었다. 그는 타자기로 큰돈을 벌지 못했고, 특허는 회사들의 것이 되었다. 그러나 오늘날 컴퓨터 자판의 첫 줄은 그의 기계에서 나온 배열 그대로다. 번호를 찍으려던 기계가, 글자를 찍고, 결국 손가락의 순서까지 정하게 되었다."
    ]}
  ],
- "quote": ("그는 페이지 번호를 찍으려고 기계를 만들었다. 그 기계는 글을 찍었고, 마침내 자판의 순서를 정했다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 페이지 번호를 찍으려고 기계를 만들었다. 그 기계는 글을 찍었고, 마침내 자판의 순서를 정했다.", "— 라라시스터"),
  "sources": [
   ("US 79,265 A 「Improvement in type-writing machines」 전문", "https://patents.google.com/patent/US79265A/en", "출원 1868. 5. 1, 등록 1868. 6. 23, Sholes·Glidden·Soule, 도면 2장"),
   ("Curious Patents, 「The Typewriter and QWERTY, US 79,265」", "https://www.curiouspatents.com/typewriter-qwerty/", "밀워키의 기계 공장, 놋쇠 원판과 활자 막대, 1873년 레밍턴 계약, 1874년 판매"),

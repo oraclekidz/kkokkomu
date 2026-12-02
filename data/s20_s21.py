@@ -48,7 +48,7 @@ STORIES = [
      {"year": "1993", "tag": "COURT", "h": "영국 법원, 특허 무효", "p": "진보성이 없다는 판단. 1996년 항소법원이 확정한다."},
      {"year": "2003", "tag": "SETTLE", "h": "소니와 화해", "p": "보상금과 일부 모델 로열티. 첫 출원에서 26년 만이다."}]}},
  ],
- "quote": ("제품을 먼저 만든 회사와 발명을 먼저 적은 사람 사이에서, 법은 늘 종이를 먼저 본다.", "— 꼬꼬무 편집부"),
+ "quote": ("제품을 먼저 만든 회사와 발명을 먼저 적은 사람 사이에서, 법은 늘 종이를 먼저 본다.", "— 라라시스터"),
  "sources": [
    ("US 4,412,106 A 「High fidelity stereophonic reproduction system」 전문", "https://patents.google.com/patent/US4412106A/en", "출원 1981. 5. 19 (최우선 1977. 3. 24) / 등록 1983. 10. 25, Andreas Pavel"),
    ("DE 28 13 000 C2 (독일 대응 특허)", "", "1978년 3월 21일 출원 / 1982년 4월 8일 등록 — 독일에서 먼저 권리가 인정된 건"),
@@ -104,7 +104,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 청구항 1은 ‘아직 받지 않은 모든 조각을 그 화질로 받아 재생할 수 있는가’를 조건으로 삼는다. 순간 속도가 아니라 남은 분량 전체가 기준이다."}},
  ],
- "quote": ("좋은 화질은 가장 선명한 순간이 아니라, 가장 흐린 순간으로 기억된다.", "— 꼬꼬무 편집부"),
+ "quote": ("좋은 화질은 가장 선명한 순간이 아니라, 가장 흐린 순간으로 기억된다.", "— 라라시스터"),
  "sources": [
    ("US 9,014,545 B2 「Adaptive streaming for digital content distribution」 전문", "https://patents.google.com/patent/US9014545B2/en", "출원 2009. 7. 24 / 등록 2015. 4. 21, Anthony Neal Park · Wei Wei, Netflix, Inc."),
    ("US 9,769,505 B2 (계속출원)", "https://patents.google.com/patent/US9769505B2/en", "2015년 출원된 계속출원 — 같은 발명의 권리 범위를 이어 간다."),

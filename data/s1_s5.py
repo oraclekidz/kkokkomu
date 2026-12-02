@@ -67,7 +67,7 @@ STORIES = [
             "correct": 2,
             "answer": "정답은 <b>C</b>. 1978년 특허가 만료되고 2010년 입체 상표까지 무효가 됐지만, 레고는 금형 정밀도와 ‘레고 시스템’이라는 브랜드, 호환성에 대한 사용자 기대를 남겼다. 특허가 지킨 것은 구조였고, 회사를 지킨 것은 그 구조를 계속 만들어낼 수 있는 능력이었다."}},
  ],
- "quote": ("특허는 발명의 끝이 아니라 시작이다. 문장이 만료되는 날, 그 문장을 실제로 만들어낼 수 있었던 회사만 남는다.", "— 꼬꼬무 편집부"),
+ "quote": ("특허는 발명의 끝이 아니라 시작이다. 문장이 만료되는 날, 그 문장을 실제로 만들어낼 수 있었던 회사만 남는다.", "— 라라시스터"),
  "sources": [
    ("US 3,005,282 「Toy building brick」 전문", "https://patents.google.com/patent/US3005282A/en", "미국 특허상표청 공개 원문 (출원 1958. 7. 28 / 등록 1961. 10. 24)"),
    ("LEGO Group, Our History", "https://www.lego.com/en-us/aboutus/lego-group/the-lego-group-history", "1932년 창업, 1949년 브릭, 1963년 ABS 전환"),
@@ -119,7 +119,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 공기를 소용돌이로 돌려 먼지를 벽으로 밀어내면, 공기가 지나갈 통로가 막히지 않는다. 슈라우드(US 5,078,761)는 여기에 한 겹을 더해 큰 이물질이 필터로 넘어가지 않게 막았다."}},
  ],
- "quote": ("실패는 발명의 반대말이 아니다. 실패는 발명의 재료다. 다만 그 재료를 특허라는 그릇에 담아야 남에게 보여줄 수 있다.", "— 꼬꼬무 편집부"),
+ "quote": ("실패는 발명의 반대말이 아니다. 실패는 발명의 재료다. 다만 그 재료를 특허라는 그릇에 담아야 남에게 보여줄 수 있다.", "— 라라시스터"),
  "sources": [
    ("US 5,078,761 「Shroud」 전문", "https://patents.google.com/patent/US5078761A/en", "미국 특허상표청 공개 원문 (출원 1990. 12. 3 / 등록 1992. 1. 7)"),
    ("Dyson, Our story", "https://www.dyson.com/discover/dyson-history", "1978년 후버 분해, 5,127번의 시제품, 1993년 DC01"),
@@ -175,7 +175,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 미소구체는 닿는 면적이 작아 약하게 붙고, 떼면 깨끗하게 분리된다. ‘강한 접착’을 원한 3M에게는 실패였지만, 책갈피가 필요했던 사람에게는 정확히 필요한 성질이었다."}},
  ],
- "quote": ("쓸모없는 발명은 없다. 아직 쓸 곳을 만나지 못한 발명이 있을 뿐이다. 특허는 그 만남이 일어날 때까지 기다리는 시간을 사준다.", "— 꼬꼬무 편집부"),
+ "quote": ("쓸모없는 발명은 없다. 아직 쓸 곳을 만나지 못한 발명이 있을 뿐이다. 특허는 그 만남이 일어날 때까지 기다리는 시간을 사준다.", "— 라라시스터"),
  "sources": [
    ("US 3,691,140 「Acrylate copolymer microspheres」 전문", "https://patents.google.com/patent/US3691140A/en", "출원 1970. 3. 9 / 등록 1972. 9. 12, Spencer Ferguson Silver"),
    ("US 4,416,392 「Dispenser for adhesive coated sheet material」", "https://patents.google.com/patent/US4416392A/en", "3M, 1983. 포스트잇 계열 디스펜서 도면의 출처"),
@@ -232,7 +232,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. PTAB은 2003년 스웨덴 휴대폰 네오노드 N1이 화면을 쓸어 올려 잠금을 푸는 방식을 이미 공개했다고 봤다. 애플이 내세운 ‘잠금 이미지가 손가락을 따라 움직인다’는 차이는 통상의 기술자에게 자명한 수준이라는 판단이었다."}},
  ],
- "quote": ("인터페이스 특허는 문장이 아니라 습관을 겨눈다. 습관이 모두의 것이 되는 순간, 문장은 더 이상 아무것도 지키지 못한다.", "— 꼬꼬무 편집부"),
+ "quote": ("인터페이스 특허는 문장이 아니라 습관을 겨눈다. 습관이 모두의 것이 되는 순간, 문장은 더 이상 아무것도 지키지 못한다.", "— 라라시스터"),
  "sources": [
    ("US 8,046,721 「Unlocking a device by performing gestures on an unlock image」", "https://patents.google.com/patent/US8046721B2/en", "출원 2009. 6. 2 / 등록 2011. 10. 25, 애플"),
    ("US 7,479,949 「Touch screen device, method, and graphical user interface…」", "https://patents.google.com/patent/US7479949B2/en", "같은 시기 애플의 터치 UI 특허. ‘밀어서 잠금 해제’와 함께 소송에 인용됐다."),

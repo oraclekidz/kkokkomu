@@ -39,7 +39,7 @@ STORIES = [
            "paras": ["특허는 발명을 숨기는 제도가 아니라, 숨기지 않게 만드는 제도다. 발명을 비밀로 두면 회사는 오래 독점할 수 있지만, 세상은 그 기술을 모른 채로 남는다. 특허는 ‘공개하면 20년 독점’이라는 거래를 제안한다.",
                      "1449년의 색유리 문서는 이 거래가 법보다 먼저, 왕의 명령으로 존재했음을 보여준다. 기술을 가르치게 한 그 한 줄이 오늘날 특허 명세서의 첫 문장이다."]}},
  ],
- "quote": ("특허는 발명가를 위한 제도가 아니다. 발명을 세상에 남기려는 사회의 장치다.", "— 꼬꼬무 편집부"),
+ "quote": ("특허는 발명가를 위한 제도가 아니다. 발명을 세상에 남기려는 사회의 장치다.", "— 라라시스터"),
  "sources": [
    ("영국 지식재산청(IPO), “The first English patent”", "https://www.gov.uk/government/publications/the-first-english-patent", "1449년 존 어티넘의 색유리 특허 기록"),
    ("Nature, “Early British Patent Grants” (1927)", "https://www.nature.com/articles/119494b0", "존 어티넘 특허가 최초의 기록이라는 논평"),
@@ -83,7 +83,7 @@ STORIES = [
            "paras": ["특허(patent)는 ‘공개된(patent)’이라는 뜻의 형용사에서 왔다. 원래는 봉인하지 않은 공개 문서, 즉 레터스 패턴트를 가리켰다. 반대말은 ‘봉인된(closed)’ 문서였다.",
                      "그래서 특허의 본질은 ‘공개’에 있다. 1617년의 지도 독점도 문서가 공개됐기 때문에 특허라고 불린다. 오늘날 특허 명세서가 출원일로부터 18개월 뒤 공개되는 것도 같은 원리다."]}},
  ],
- "quote": ("1호라는 숫자는 시작을 뜻하지 않는다. 누군가 번호를 매기기 시작한 자리를 뜻한다.", "— 꼬꼬무 편집부"),
+ "quote": ("1호라는 숫자는 시작을 뜻하지 않는다. 누군가 번호를 매기기 시작한 자리를 뜻한다.", "— 라라시스터"),
  "sources": [
    ("Chronological Index of Patents of Invention (1617~1852), No.1", "https://archive.org/stream/chronologicalin1617grea_0/chronologicalin1617grea_0_djvu.txt", "라스본·버지스 문서의 원문 기록"),
    ("Science Museum Blog, “Celebrating 400 years of British patents”", "https://blog.sciencemuseum.org.uk/celebrating-400-years-british-patents/", "1852년 번호 부여와 GB1·GB2"),
@@ -127,7 +127,7 @@ STORIES = [
      {"year": "1836", "tag": "FIRE", "h": "12월 15일, 특허청 화재", "p": "약 1만 건의 특허 기록과 7,000점의 모형이 소실된다."},
      {"year": "1837", "tag": "RESTART", "h": "번호 다시 1번부터", "p": "이전 특허는 X-특허로 남고, 새 번호 체계가 시작된다."}]}},
  ],
- "quote": ("기록이 사라지면 역사도 번호도 다시 시작된다. 특허청의 화재는 그 사실을 가장 비싼 값으로 보여줬다.", "— 꼬꼬무 편집부"),
+ "quote": ("기록이 사라지면 역사도 번호도 다시 시작된다. 특허청의 화재는 그 사실을 가장 비싼 값으로 보여줬다.", "— 라라시스터"),
  "sources": [
    ("US 1 「Traction wheels」 전문", "https://patents.google.com/patent/US1A/en", "1836. 7. 13 등록, John Ruggles"),
    ("USPTO, “The 1836 Patent Act”", "https://www.uspto.gov/about-us/history", "1836년 특허법과 같은 해 화재"),
@@ -172,7 +172,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 중앙공업연구소의 이범순·김찬구가 낸 ‘유화염료 제조법’이 1947년 2월 14일 접수돼 1948년 11월 20일 등록됐다. 같은 날 실용신안 1호(유모차)와 디자인 1호도 함께 등록됐다."}},
  ],
- "quote": ("가장 필요한 발명은 가장 화려한 발명이 아니다. 그 시대에 없어서 가장 불편한 것을 만드는 발명이다.", "— 꼬꼬무 편집부"),
+ "quote": ("가장 필요한 발명은 가장 화려한 발명이 아니다. 그 시대에 없어서 가장 불편한 것을 만드는 발명이다.", "— 라라시스터"),
  "sources": [
    ("특허청, “대한민국 특허 제1호 유화염료 제조법”", "https://www.kipo.go.kr/", "1947. 2. 14 출원 / 1948. 11. 20 등록, 중앙공업연구소"),
    ("서울신문, “국내 첫 특허 1948년 염료 제조법… 실용신안 1호는 유모차” (2018)", "https://www.seoul.co.kr/news/publicnews/Public_IN/2018/07/18/20180718018002", "특허 1호의 출원인·발명자와 등록일"),
@@ -217,7 +217,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 기구가 아니라 타는 방법을 청구했다. 그래서 이 특허를 피하려면 ‘좌우로 흔드는 절차’를 쓰지 않으면 된다. 실제로 대부분의 그네는 앞뒤로 탄다."}},
  ],
- "quote": ("특허는 발명이 위대한지 묻지 않는다. 새로운지, 자명하지 않은지만 묻는다.", "— 꼬꼬무 편집부"),
+ "quote": ("특허는 발명이 위대한지 묻지 않는다. 새로운지, 자명하지 않은지만 묻는다.", "— 라라시스터"),
  "sources": [
    ("US 6,368,227 「Method of swinging on a swing」", "https://patents.google.com/patent/US6368227B1/en", "출원 2000. 11. 17 / 등록 2002. 4. 9, Steven Olson"),
    ("US 5,443,036 「Method of exercising a cat」", "https://patents.google.com/patent/US5443036A/en", "출원 1993. 11. 2 / 등록 1995. 8. 22, Kevin T. Amiss·Martin H. Abbott"),

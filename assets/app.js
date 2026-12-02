@@ -52,16 +52,6 @@
 
   /* Site-root prefix ("", "../") worked out from the script tag that loads
      assets/search-index.js, so links stay correct on every page depth. */
-  function basePrefix() {
-    var tag = doc.querySelector('script[src$="search-index.js"]');
-    if (tag) {
-      var src = tag.getAttribute("src") || "";
-      var cut = src.indexOf("assets/");
-      if (cut !== -1) return src.slice(0, cut);
-    }
-    return /\/stories\//.test(window.location.pathname) ? "../" : "";
-  }
-
   /* ---------------- mobile search ---------------- */
   var searchToggle = doc.querySelector(".js-search-toggle");
   var mobileSearch = doc.getElementById("mobileSearch");
@@ -100,10 +90,10 @@
     panel.setAttribute("aria-label", "모바일 메뉴");
     panel.hidden = true;
     panel.innerHTML =
-      '<a href="' + basePrefix() + 'index.html">홈</a>' +
-      '<a href="' + basePrefix() + 'index.html#stories">이야기 전체</a>' +
-      '<a href="' + basePrefix() + 'about.html">소개</a>' +
-      '<a href="' + basePrefix() + 'contact.html">문의</a>';
+      '<a href="/">홈</a>' +
+      '<a href="/#stories">이야기 전체</a>' +
+      '<a href="/about">소개</a>' +
+      '<a href="/contact">문의</a>';
     headerMain.parentNode.insertBefore(panel, headerMain.nextSibling);
 
     var setMenu = function (open) {
@@ -253,7 +243,6 @@
 
     var results = searchIndex(q);
     var shown = results.slice(0, 6);
-    var prefix = basePrefix();
     var html = '<p class="search-drop__head">' +
       (results.length ? "이야기 <strong>" + results.length + "</strong>편에서 찾았습니다" : "일치하는 이야기가 없습니다") +
       "</p>";
@@ -263,7 +252,7 @@
         .map(function (hit) {
           var item = hit.item;
           return (
-            '<a class="search-drop__item" role="option" aria-selected="false" href="' + prefix + item.url + '">' +
+            '<a class="search-drop__item" role="option" aria-selected="false" href="' + item.url + '">' +
             '<span class="search-drop__eyebrow">' + escapeHtml(item.label + " · " + item.catLabel) + "</span>" +
             '<span class="search-drop__title">' + mark(item.title, tokens) + "</span>" +
             '<span class="search-drop__meta">' + mark(item.patent, tokens) + " · " + escapeHtml(item.minutes + "분") + "</span>" +
@@ -273,7 +262,7 @@
         .join("");
       html +=
         '<a class="search-drop__all" role="option" aria-selected="false" href="' +
-        prefix + "index.html?q=" + encodeURIComponent(q) + '#stories">' +
+        "/?q=" + encodeURIComponent(q) + '#stories">' +
         (results.length > shown.length
           ? "나머지 " + (results.length - shown.length) + "편 포함, 목록에서 전체 보기"
           : "목록에서 전체 보기") +
@@ -309,7 +298,7 @@
         scrollToStories();
         return;
       }
-      window.location.href = basePrefix() + "index.html?q=" + encodeURIComponent(q) + "#stories";
+      window.location.href = "/?q=" + encodeURIComponent(q) + "#stories";
     };
 
     input.addEventListener("input", function () {

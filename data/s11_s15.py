@@ -51,7 +51,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 청구항은 요오드 지수 0.01~6, 지질 함량, 물 25~55퍼센트의 조합이 FIG. 1의 빗금 친 영역에 들어오는 반죽을 규정한다. 통과 모양은 특허의 대상이 아니다."}},
  ],
- "quote": ("감자를 칩으로 만드는 일은 쉽다. 감자를 칩이 아닌 것으로 만들면서 칩이라고 부르게 하는 일은 어렵다.", "— 꼬꼬무 편집부"),
+ "quote": ("감자를 칩으로 만드는 일은 쉽다. 감자를 칩이 아닌 것으로 만들면서 칩이라고 부르게 하는 일은 어렵다.", "— 라라시스터"),
  "sources": [
    ("US 3,998,975 「Potato chip products and process for making same」 전문", "https://patents.google.com/patent/US3998975A/en", "출원 1974. 8. 2 / 등록 1976. 12. 21, Alexander L. Liepa, Procter & Gamble"),
    ("HMRC v Procter & Gamble UK [2009] EWCA Civ 407 (영국 항소법원 판결)", "https://www.bailii.org/ew/cases/EWCA/Civ/2009/407.html", "2008년 고등법원 판단을 뒤집고 프링글스를 과세 대상 감자칩으로 판단"),
@@ -108,7 +108,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 특허는 게임판의 구조를 지킨다. 규칙은 특허의 대상이 아니어서, 판은 지켜졌지만 교육의 내용은 보호받지 못했다."}},
  ],
- "quote": ("판을 그린 사람은 규칙을 남겼고, 판을 산 사람은 이름을 남겼다. 특허는 그 둘 사이를 갈라놓았다.", "— 꼬꼬무 편집부"),
+ "quote": ("판을 그린 사람은 규칙을 남겼고, 판을 산 사람은 이름을 남겼다. 특허는 그 둘 사이를 갈라놓았다.", "— 라라시스터"),
  "sources": [
    ("US 748,626 「Game-board」 전문", "https://patents.google.com/patent/US748626A/en", "출원 1903. 3. 23 / 등록 1904. 1. 5, Lizzie J. Magie"),
    ("The Strong National Museum of Play, “Making Monopoly”", "https://artsandculture.google.com/story/making-monopoly-a-history-of-the-origins-of-america%E2%80%99s-favorite-board-game-the-strong/8wXRngw0ZZDFLQ", "랜드로드의 게임 규칙, 1906년 출판, 1935년 500달러 계약"),
@@ -162,7 +162,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 고리를 세워 열처리로 굳힌 뒤 끝을 잘라 갈고리를 만든다. 갈고리는 고리에 걸려 붙고, 충분히 당기면 휘어지며 빠진다. 접착제가 아니라 모양이 붙잡는 힘이다."}},
  ],
- "quote": ("자연은 씨앗에 갈고리를 달아 이동했고, 인간은 그 갈고리를 옷에 달아 옷을 여몄다.", "— 꼬꼬무 편집부"),
+ "quote": ("자연은 씨앗에 갈고리를 달아 이동했고, 인간은 그 갈고리를 옷에 달아 옷을 여몄다.", "— 라라시스터"),
  "sources": [
    ("US 2,717,437 「Velvet type fabric and method of producing same」 전문", "https://patents.google.com/patent/US2717437A/en", "출원 1952. 10. 15 / 등록 1955. 9. 13, George de Mestral, Velcro SA"),
    ("National Inventors Hall of Fame, “How Did a Walk in the Woods Lead to the Invention of VELCRO Fasteners?”", "https://www.invent.org/blog/inventors/walk-in-the-woods-velcro", "1941년 아이리시 포인터와 도꼬마리, 리옹의 직조공, 벨크로라는 이름"),
@@ -216,7 +216,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 막은 압력이 차오르는 동안 버티다가, 약선을 따라 찢어진다. 그때까지 커피가 물에 잠겨 있어야 향이 우러나고, 터진 뒤에는 거름망을 지나 잔으로 흘러나온다."}},
  ],
- "quote": ("바리스타의 손끝에 있던 것을 작은 용기 안에 옮겨 담으면, 그 용기는 어디서나 같은 커피를 만든다.", "— 꼬꼬무 편집부"),
+ "quote": ("바리스타의 손끝에 있던 것을 작은 용기 안에 옮겨 담으면, 그 용기는 어디서나 같은 커피를 만든다.", "— 라라시스터"),
  "sources": [
    ("US 4,136,202 「Capsule for beverage preparation」 전문", "https://patents.google.com/patent/US4136202A/en", "출원 1977. 12. 7 / 등록 1979. 1. 23, Eric Favre, Nestlé 계열사"),
    ("WIPO Magazine, “Anyone for coffee? The story behind the coffee capsule”", "https://www.wipo.int/en/web/wipo-magazine/articles/anyone-for-coffee-the-story-behind-the-coffee-capsule-37455", "1975년 네슬레 입사, 로마 산테우스타키오의 바리스타, 캡슐의 착상"),
@@ -270,7 +270,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 특허는 홈의 가장자리 사이를 떨어뜨려 두고 평평한 부분만 붙인다. 그래서 한 방울이 터져도 옆 방울은 공기를 잃지 않는다."}},
  ],
- "quote": ("실패한 벽지는 사라졌고, 그 벽지에 갇혔던 공기는 모든 택배 상자에 남았다.", "— 꼬꼬무 편집부"),
+ "quote": ("실패한 벽지는 사라졌고, 그 벽지에 갇혔던 공기는 모든 택배 상자에 남았다.", "— 라라시스터"),
  "sources": [
    ("US 3,142,599 「Method for making laminated cushioning material」 전문", "https://patents.google.com/patent/US3142599A/en", "출원 1959. 11. 27 / 등록 1964. 7. 28, Marc A. Chavannes, Sealed Air Corp"),
    ("Smithsonian Magazine, “The Accidental Invention of Bubble Wrap”", "https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/", "1957년 입체 벽지 실험, 온실 단열재, IBM 1401과 포장 시장"),

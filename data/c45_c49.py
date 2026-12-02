@@ -52,7 +52,7 @@ STORIES = [
      {"year": "1933", "tag": "MAJORITY", "h": "잘린 빵이 다수", "p": "미국에서 팔리는 빵의 절반을 넘는다."},
      {"year": "1943", "tag": "BAN", "h": "1월 18일 금지령", "p": "밀랍 종이를 아끼려 식빵 판매를 막았다가 3월 8일 철회."}]}},
  ],
- "quote": ("편리함은 그것을 금지해 본 뒤에야 얼마나 큰 것인지 드러난다.", "— 꼬꼬무 편집부"),
+ "quote": ("편리함은 그것을 금지해 본 뒤에야 얼마나 큰 것인지 드러난다.", "— 라라시스터"),
  "sources": [
    ("US 1,867,377 A 「Machine for slicing an entire loaf of bread at a single operation」 전문", "https://patents.google.com/patent/US1867377A/en", "출원 1928. 11. 26 / 등록 1932. 7. 12, Otto F. Rohwedder, Mac-Roh Sales & Manufacturing, 도면 3매"),
    ("Lemelson-MIT, 「Otto Rohwedder」", "https://lemelson.mit.edu/resources/otto-rohwedder", "1912년 착수, 1917년 먼머스 화재, 1927년 절단·포장 기계, 1928. 7. 7 칠리코시, 1930년 원더브레드, 1933년 역전"),
@@ -113,7 +113,7 @@ STORIES = [
      {"year": "1893", "tag": "AWARD", "h": "시카고 만국박람회", "p": "200개 접시를 2분에. 최고상 수상."},
      {"year": "1926", "tag": "HOBART", "h": "호바트 인수", "p": "뒤에 키친에이드가 된다."}]}},
  ],
- "quote": ("손으로 닦지 않겠다는 결심이 물의 힘을 빌렸다.", "— 꼬꼬무 편집부"),
+ "quote": ("손으로 닦지 않겠다는 결심이 물의 힘을 빌렸다.", "— 라라시스터"),
  "sources": [
    ("US 355,139 A 「Dish-washing machine」 전문", "https://patents.google.com/patent/US355139A/en", "출원 1885. 12. 31 / 등록 1886. 12. 28, Josephine G. Cochran(Shelbyville, Ill.), 도면 8매"),
    ("USPTO, 「‘I’ll do it myself’ — Josephine Cochrane」", "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/ill-do-it-myself", "1839년 출생, 1883년 남편 사망과 1,500달러, 1885. 12. 31 출원, 조지 버터스, 1887년 파머 하우스, 1893년 박람회 최고상, 1898년 크레센트"),
@@ -172,7 +172,7 @@ STORIES = [
      {"year": "1922", "tag": "CADILLAC", "h": "기본 장비", "p": "자동차 회사들이 앞유리에 닦개를 단다."},
      {"year": "2011", "tag": "HONOR", "h": "명예의 전당", "p": "사후 58년, 특허 만료 91년 뒤."}]}},
  ],
- "quote": ("그녀는 17년 동안 권리를 가졌다. 그 권리를 사겠다는 회사는 한 곳뿐이었고, 그 회사도 사지 않았다.", "— 꼬꼬무 편집부"),
+ "quote": ("그녀는 17년 동안 권리를 가졌다. 그 권리를 사겠다는 회사는 한 곳뿐이었고, 그 회사도 사지 않았다.", "— 라라시스터"),
  "sources": [
    ("US 743,801 A 「Window cleaning device」 전문", "https://patents.google.com/patent/US743801A/en", "출원 1903. 6. 18 / 등록 1903. 11. 10, Mary Anderson(Birmingham, Ala.), 도면 1매(Fig. 1~6)"),
    ("Encyclopedia of Alabama, 「Anderson, Mary」", "https://encyclopediaofalabama.org/article/mary-anderson/", "1866년 출생, 1902년 뉴욕 전차, 1903년 특허, 1905년 캐나다 회사의 거절, 1953년 사망, 2011년 명예의 전당"),
@@ -231,7 +231,7 @@ STORIES = [
      {"year": "1945", "tag": "BICH", "h": "마르셀 비시", "p": "펜의 권리를 사 간다. 1950년 BIC 크리스탈."},
      {"year": "1950", "tag": "BIC", "h": "크리스탈", "p": "1,000억 자루의 시작."}]}},
  ],
- "quote": ("그가 발명한 것은 펜이 아니라, 잉크가 공을 타고 나오는 길이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그가 발명한 것은 펜이 아니라, 잉크가 공을 타고 나오는 길이었다.", "— 라라시스터"),
  "sources": [
    ("US 2,390,636 A 「Writing instrument」 전문", "https://patents.google.com/patent/US2390636A/en", "출원 1943. 6. 17(아르헨티나 1943. 4. 17) / 등록 1945. 12. 11, Laszlo Jozsef Biro, 도면 3매"),
    ("Smithsonian Air & Space Magazine, 「If You Like Ballpoint Pens, Thank the R.A.F.」 (2015. 6. 10)", "https://www.smithsonianmag.com/air-space-magazine/ballpoint-pens-RAF-180955537/", "헨리 마틴, 마일스 에어크래프트, 여성 노동자 17명, RAF 3만 자루"),
@@ -289,7 +289,7 @@ STORIES = [
      {"year": "1924", "tag": "SALE", "h": "9월 8일 권리 양도", "p": "팝시클 주식회사에 모든 권리를 넘긴다."},
      {"year": "1925", "tag": "JOE LOWE", "h": "전국 판매", "p": "조 로 회사가 판매를 맡아 미국 전역으로."}]}},
  ],
- "quote": ("얼린 음료 한 컵은 100년을 갔고, 그 컵을 지키던 특허는 17년을 갔다.", "— 꼬꼬무 편집부"),
+ "quote": ("얼린 음료 한 컵은 100년을 갔고, 그 컵을 지키던 특허는 17년을 갔다.", "— 라라시스터"),
  "sources": [
    ("US 1,505,592 A 「Frozen confectionery」 전문", "https://patents.google.com/patent/US1505592A/en", "원출원 1923. 3. 5 · 1924. 6. 11, 분할출원 1924. 7. 19, 등록 1924. 8. 19, Frank W. Epperson"),
    ("National Archives, 「The Frozen Sucker War: Good Humor v. Popsicle」 (Prologue, 2005 봄)", "https://www.archives.gov/publications/prologue/2005/spring/popsicle", "1905년의 컵, 1923년 코니아일랜드 8,000개, 1924년 650만 개, 9월 8일 권리 양도, 1924~26년 특허 소송"),

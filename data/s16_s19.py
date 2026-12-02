@@ -57,7 +57,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 자력은 두 커넥터를 붙잡고, 접촉압은 솟아 있던 접점이 눌리며 생긴다. 청구항 1은 이 분업을 첫 문장에 적는다."}},
  ],
- "quote": ("튼튼한 단자를 만드는 일보다 어려운 것은, 끊어져도 되는 곳을 정하는 일이다.", "— 꼬꼬무 편집부"),
+ "quote": ("튼튼한 단자를 만드는 일보다 어려운 것은, 끊어져도 되는 곳을 정하는 일이다.", "— 라라시스터"),
  "sources": [
    ("US 7,311,526 B2 「Magnetic connector for electronic device」 전문", "https://patents.google.com/patent/US7311526B2/en", "출원 2005. 9. 26 / 등록 2007. 12. 25, Matthew Dean Rohrbach 외, Apple Inc."),
    ("MagSafe — 위키백과", "https://en.wikipedia.org/wiki/MagSafe", "2006년 맥북 프로 도입, 2016년 USB-C 전환, 2021년 복귀"),
@@ -110,7 +110,7 @@ STORIES = [
      {"year": "2013", "tag": "GRANTED", "h": "12월 24일, US 8,615,473 등록", "p": "같은 달 미국 신문이 이 특허를 보도하며 ‘주문 전 배송’이 화제가 된다."},
      {"year": "2013", "tag": "REPORT", "h": "상용화 여부는 확인되지 않음", "p": "회사는 예측 배송을 실제로 운영한다고 밝히지 않았다."}]}},
  ],
- "quote": ("빠른 배송은 속도의 문제가 아니라, 손실을 어디까지 감당할지 정하는 문제다.", "— 꼬꼬무 편집부"),
+ "quote": ("빠른 배송은 속도의 문제가 아니라, 손실을 어디까지 감당할지 정하는 문제다.", "— 라라시스터"),
  "sources": [
    ("US 8,615,473 B2 「Method and system for anticipatory package shipping」 전문", "https://patents.google.com/patent/US8615473B2/en", "출원 2012. 8. 24 (원출원 2004. 12. 17) / 등록 2013. 12. 24, Joel R. Spiegel 외, Amazon Technologies"),
    ("US 8,086,546 B2 (원출원 계열)", "https://patents.google.com/patent/US8086546B2/en", "2004년 12월 17일 출원된 예측 배송 특허의 모출원"),
@@ -163,7 +163,7 @@ STORIES = [
      {"year": "2020", "tag": "US FILED", "h": "2월 18일, 미국 출원", "p": "우선권 1년 안에 해외 출원을 마친다."},
      {"year": "2022", "tag": "GRANTED", "h": "6월 7일, US 11,353,932 등록", "p": "청구항 17개. 힌지 모듈과 멈춤쇠 구조가 권리로 확정된다."}]}},
  ],
- "quote": ("접는 기술의 승부는 펼친 화면이 아니라, 반쯤 접힌 각도에서 갈린다.", "— 꼬꼬무 편집부"),
+ "quote": ("접는 기술의 승부는 펼친 화면이 아니라, 반쯤 접힌 각도에서 갈린다.", "— 라라시스터"),
  "sources": [
    ("US 11,353,932 B2 「Hinge module including detent structure…」 전문", "https://patents.google.com/patent/US11353932B2/en", "출원 2020. 2. 18 (KR 우선 2019. 2. 19 / 2019. 5. 28) / 등록 2022. 6. 7, Jongyoon Kim 외, Samsung Electronics"),
    ("KR 10-2019-0019560 (우선권 출원)", "", "2019년 2월 19일 한국 특허청 출원 — 이 미국 특허의 우선권 기초"),
@@ -219,7 +219,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 팩의 뚜껑이 차의 실내 바닥이 된다는 문장이 청구항 1의 마지막에 있다. 팩을 매다는 프레임이 사라지고, 팩 자체가 차체의 일부가 된다."}},
  ],
- "quote": ("무게를 줄이는 가장 확실한 방법은, 같은 일을 두 번 하지 않는 것이다.", "— 꼬꼬무 편집부"),
+ "quote": ("무게를 줄이는 가장 확실한 방법은, 같은 일을 두 번 하지 않는 것이다.", "— 라라시스터"),
  "sources": [
    ("US 11,962,030 B2 「Integrated energy storage system」 전문", "https://patents.google.com/patent/US11962030B2/en", "출원 2020. 11. 20 (우선 2019. 11. 21 / 2020. 9. 21) / 등록 2024. 4. 16, Andrew Pires 외, Tesla, Inc."),
    ("US 62/938,646 (임시출원)", "", "2019년 11월 21일 — 이 특허의 첫 우선권"),

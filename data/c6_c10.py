@@ -43,7 +43,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 그들은 양력이 아니라 균형의 문제를 풀었다. 날개를 비틀어 롤을 만들고, 승강키와 방향키로 피치와 요를 잡는 세 축 제어가 특허의 핵심이었다."}},
  ],
- "quote": ("비행의 어려움은 뜨는 것이 아니라, 뜬 뒤에 버티는 것이다. 발명도 마찬가지다.", "— 꼬꼬무 편집부"),
+ "quote": ("비행의 어려움은 뜨는 것이 아니라, 뜬 뒤에 버티는 것이다. 발명도 마찬가지다.", "— 라라시스터"),
  "sources": [
    ("US 821,393 「Flying-machine」 전문", "https://patents.google.com/patent/US821393A/en", "출원 1903. 3. 23 / 등록 1906. 5. 22, Orville·Wilbur Wright"),
    ("Smithsonian National Air and Space Museum, “1903 Wright Flyer”", "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000", "1903년 12월 17일 첫 비행 기록"),
@@ -89,7 +89,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 1923년 B.F. 굿리치가 부츠에 이 잠금장치를 달며 ‘지퍼’라고 불렀다. 발명자는 선드백이지만 이름은 신발 회사에서 나왔다."}},
  ],
- "quote": ("발명은 구조를 남기고, 이름은 시장을 남긴다. 둘은 같은 회사에 머물지 않는다.", "— 꼬꼬무 편집부"),
+ "quote": ("발명은 구조를 남기고, 이름은 시장을 남긴다. 둘은 같은 회사에 머물지 않는다.", "— 라라시스터"),
  "sources": [
    ("US 1,219,881 「Separable fastener」 전문", "https://patents.google.com/patent/US1219881A/en", "출원 1914. 8. 27 / 등록 1917. 3. 20, Gideon Sundback"),
    ("US 1,065,375 「Separable fastener」 (1913)", "https://patents.google.com/patent/US1065375A/en", "선드백의 첫 실용적 지퍼 특허"),
@@ -139,7 +139,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 주름은 바깥쪽이 벌어지고 안쪽이 접히며 관의 단면을 거의 유지한다. 그냥 구부린 빨대는 안쪽이 겹쳐 막히지만, 주름이 있는 빨대는 꺾여도 물이 지나갈 길이 남는다."}},
  ],
- "quote": ("가장 널리 쓰이는 발명은 가장 조용하다. 아무도 그 특허번호를 외우지 않지만, 모두가 그 주름을 입에 물고 있다.", "— 꼬꼬무 편집부"),
+ "quote": ("가장 널리 쓰이는 발명은 가장 조용하다. 아무도 그 특허번호를 외우지 않지만, 모두가 그 주름을 입에 물고 있다.", "— 라라시스터"),
  "sources": [
    ("US 2,094,268 「Drinking tube」 전문", "https://patents.google.com/patent/US2094268A/en", "출원 1936. 11. 7 / 등록 1937. 9. 28, Joseph Bernard Friedman"),
    ("National Inventors Hall of Fame — Joseph B. Friedman", "https://www.invent.org/inductees/joseph-b-friedman", "프리드먼의 생애와 벤디 스트로"),
@@ -184,7 +184,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 마이크로파는 물처럼 극성을 가진 분자를 흔든다. 흔들리는 분자 사이의 마찰이 열이 되고, 물이 많은 음식일수록 빨리 데워진다."}},
  ],
- "quote": ("기술은 만들어진 목적대로만 쓰이지 않는다. 레이더를 만들던 파장이 저녁밥을 데우게 될 줄은 아무도 몰랐다.", "— 꼬꼬무 편집부"),
+ "quote": ("기술은 만들어진 목적대로만 쓰이지 않는다. 레이더를 만들던 파장이 저녁밥을 데우게 될 줄은 아무도 몰랐다.", "— 라라시스터"),
  "sources": [
    ("US 2,495,429 「Method of treating foodstuffs」 전문", "https://patents.google.com/patent/US2495429A/en", "출원 1945. 10. 8 / 등록 1950. 1. 24, Percy L. Spencer, Raytheon"),
    ("Raytheon, “The History of the Microwave Oven”", "https://www.raytheon.com/news/feature/history-microwave-oven", "1945년 실험과 1947년 레이더레인지"),
@@ -235,7 +235,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 2점식은 허리 한 곳에서 몸을 잡아 상반신이 앞으로 튀고 복부가 눌린다. 3점식은 어깨와 골반을 한 경로로 묶어 충격을 두 곳의 단단한 뼈로 나눈다."}},
  ],
- "quote": ("가장 좋은 특허는 돈을 버는 특허가 아니라, 사람을 살리는 특허다. 그리고 가장 좋은 결정은 그 특허를 열어두는 것이다.", "— 꼬꼬무 편집부"),
+ "quote": ("가장 좋은 특허는 돈을 버는 특허가 아니라, 사람을 살리는 특허다. 그리고 가장 좋은 결정은 그 특허를 열어두는 것이다.", "— 라라시스터"),
  "sources": [
    ("US 3,043,625 「Safety belt」 전문", "https://patents.google.com/patent/US3043625A/en", "출원 1959. 8. 17 / 등록 1962. 7. 10, Nils Ivar Bohlin, Volvo"),
    ("Volvo, “The three-point safety belt”", "https://www.volvocars.com/intl/v/car-safety/three-point-safety-belt", "1959년 도입과 특허 개방"),

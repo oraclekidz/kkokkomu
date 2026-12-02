@@ -47,7 +47,7 @@ STORIES = [
      {"year": "2017", "tag": "GRANTED", "h": "10월 31일, US 9,802,568 등록", "p": "권리자는 웨이모. 청구항 20개."},
      {"year": "2018", "tag": "FAMILY", "h": "후속 특허들", "p": "에어백을 끈으로 묶는 발명, 사람이 튕겨 나가지 않게 하는 접착층 발명이 이어진다."}]}},
  ],
- "quote": ("에어백의 어려움은 펼치는 기술이 아니라, 펼치지 않아도 된다고 확신하는 기술이다.", "— 꼬꼬무 편집부"),
+ "quote": ("에어백의 어려움은 펼치는 기술이 아니라, 펼치지 않아도 된다고 확신하는 기술이다.", "— 라라시스터"),
  "sources": [
    ("US 9,802,568 B1 「Interlocking vehicle airbags」 전문", "https://patents.google.com/patent/US9802568B1/en", "출원 2015. 9. 4 / 등록 2017. 10. 31, Daniel Lynn Larner, Waymo LLC"),
    ("US 10,106,124 B1 「Sticky airbag for pedestrian protection」", "https://patents.google.com/patent/US10106124B1/en", "사람이 에어백에 부딪힌 뒤 튕겨 나가지 않도록 접착층을 두는 후속 발명"),
@@ -103,7 +103,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. FIG. 3에서 튜브는 가로와 세로, 두 방향의 집게에 번갈아 눌린다. 그 엇갈림이 사면체를 만들고, 팩이 스스로 서게 한다."}},
  ],
- "quote": ("좋은 포장은 내용물을 담는 그릇이 아니라, 내용물이 먼 곳까지 살아서 가게 하는 시간이다.", "— 꼬꼬무 편집부"),
+ "quote": ("좋은 포장은 내용물을 담는 그릇이 아니라, 내용물이 먼 곳까지 살아서 가게 하는 시간이다.", "— 라라시스터"),
  "sources": [
    ("US 2,741,079 A 「Apparatus for continuous production of filled and sealed tetrahedral packages」 전문", "https://patents.google.com/patent/US2741079A/en", "원출원 1945. 9. 28 / 등록 1956. 4. 10, Ruben Rausing"),
    ("US 3,038,649 A 「Tetrahedron package with dispensing opening」", "https://patents.google.com/patent/US3038649A/en", "1962년 등록 — 사면체 팩에 따르는 입구를 더한 개선 특허"),
@@ -159,7 +159,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 암부품의 입구는 넓고 안쪽은 좁으며, 홈의 경사면이 서로 보완한다. 밀어 넣는 힘이 조이는 힘으로 바뀌는 구조다."}},
  ],
- "quote": ("가구는 유행을 타지만, 접합부는 손버릇으로 남는다.", "— 꼬꼬무 편집부"),
+ "quote": ("가구는 유행을 타지만, 접합부는 손버릇으로 남는다.", "— 라라시스터"),
  "sources": [
    ("US 9,447,804 B2 「Furniture joint」 전문", "https://patents.google.com/patent/US9447804B2/en", "PCT 출원 2012. 1. 13 / 미국 출원 2014. 3. 25 / 등록 2016. 9. 20, Benny Andersson 외, Inter IKEA Systems B.V."),
    ("IKEA Museum, “The Wedge Dowel”", "https://ikeamuseum.com/en/explore/the-story-of-ikea/the-wedge-dowel/", "시제품 작업실의 두 발명자, REGISSÖR에 처음 적용, LISABO로 발전한 과정"),
@@ -215,7 +215,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 명세서는 날을 갈고 벼리는 데 드는 수고와 비용을 문제로 세운다. 해법은 날을 튼튼하게 만드는 것이 아니라, 얇고 값싼 날로 바꾸는 것이었다."}},
  ],
- "quote": ("무뎌지면 갈아 쓰는 물건을, 무뎌지면 버리는 물건으로 바꾸는 데 특허 한 장이 필요했다.", "— 꼬꼬무 편집부"),
+ "quote": ("무뎌지면 갈아 쓰는 물건을, 무뎌지면 버리는 물건으로 바꾸는 데 특허 한 장이 필요했다.", "— 라라시스터"),
  "sources": [
    ("US 775,134 A 「Razor」 전문", "https://patents.google.com/patent/US775134A/en", "출원 1901. 12. 3 / 등록 1904. 11. 15, King C. Gillette"),
    ("Gillette, 회사 연혁", "", "1903년 첫 판매 기록(면도기 51개·날 168장), 1918년 미군 납품"),

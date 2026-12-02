@@ -8,7 +8,7 @@ search index for 꼬꼬무 — publishing only the stories whose KST date has ar
 Story source lives in data/*.py, the page shell in tools/story_template.html, so the
 whole build runs inside the repository (GitHub Actions, Cloudflare Workers builds).
 """
-import os, re, sys, html, json, importlib.util, datetime
+import os, re, sys, html, json, importlib.util, datetime, urllib.parse
 
 try:
     from zoneinfo import ZoneInfo
@@ -28,6 +28,14 @@ def today_kst():
 
 
 TODAY = today_kst()
+
+SITE = "https://rarasister.com"
+AUTHOR = "라라시스터"
+AUTHOR_ROLE = "특허 관련 업무 10년 경력"
+AUTHOR_BIO = ("USPTO·KIPRIS·EPO·Google Patents에 공개된 특허 원문과 도면을 직접 읽고, "
+              "기업과 발명의 결정적 순간을 기록합니다.")
+MASTHEAD = "ARCHIVE · SINCE 2026. 11"          # 사이트 전체에 같은 마스트헤드 표기
+FALLBACK_OG = SITE + "/assets/og-story.png"
 
 
 def load(path):
@@ -119,7 +127,7 @@ def build_search_index(stories, today=TODAY):
             "no": st["no"],
             "label": st["label"],
             "slug": st["id"],
-            "url": st["href"],
+            "url": st["url"],
             "title": st["title"],
             "subtitle": st["short"],
             "cat": st["cat"],
@@ -145,19 +153,30 @@ def kdate(iso):
     return f"{y}. {int(m)}. {int(d):02d}"
 
 
+def og_image(st):
+    """Social card image: the story's own patent plate when it has one."""
+    f = st.get("fig") or {}
+    if f.get("img"):
+        return (f"{SITE}/assets/patents/{f['img']}", f.get("w"), f.get("h"))
+    return (FALLBACK_OG, 1200, 630)
+
+
 def head(st, url, img):
     d = st.get("date", TODAY)
-    canon = f"https://rarasister.com/{clean_url(url)}"
+    canon = f"{SITE}{url}" if url.startswith("/") else f"{SITE}/{clean_url(url)}"
     ld = {
         "@context": "https://schema.org", "@type": "Article",
         "headline": st["title"], "description": st["desc"], "inLanguage": "ko-KR",
-        "datePublished": d, "author": {"@type": "Organization", "name": "꼬꼬무 편집부"},
-        "publisher": {"@type": "Organization", "name": "꼬꼬무 · 특허 이야기"},
+        "datePublished": d,
+        "author": {"@type": "Person", "name": AUTHOR, "description": AUTHOR_ROLE,
+                   "url": f"{SITE}/about#author"},
+        "publisher": {"@type": "Organization", "name": "꼬꼬무 · 특허 이야기",
+                      "url": SITE + "/"},
         "mainEntityOfPage": canon,
         "about": {"@type": "Patent", "name": st["ptitle"], "identifier": st["patent"]},
     }
-    ogimg = "https://rarasister.com/assets/og-story.png"
-    return f"""<title>{e(st['label'])}. {e(st['title'])} — 꼬꼬무</title>
+    ogimg, ow, oh = og_image(st)
+    return f"""<title>{e(st['label'])}. {e(st['title'])} — 꼬꼬무</title>""" + f"""
 <meta name="description" content="{e(st['desc'])}">
 <meta name="theme-color" content="#faf9f6">
 <meta name="robots" content="index, follow">
@@ -172,19 +191,24 @@ def head(st, url, img):
 <meta property="article:section" content="{e(st['catname'])}">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:image" content="{ogimg}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="{ow}">
+<meta property="og:image:height" content="{oh}">
 <meta property="og:image:alt" content="{e(st['title'])} — 꼬꼬무">
-<meta name="twitter:image" content="{ogimg}">
+<meta name="twitter:image" content="{ogimg}">""" + f"""
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141413'/%3E%3Ccircle cx='30' cy='29' r='13' fill='none' stroke='%23FAF9F6' stroke-width='3'/%3E%3Ccircle cx='45' cy='44' r='4.5' fill='%23B0492D'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="/assets/styles.css">
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
 </script>"""
+
+
+def byline(text):
+    """The site signs every piece as 라라시스터; older copy still says 꼬꼬무 편집부."""
+    return (text or "").replace("꼬꼬무 편집부", AUTHOR)
 
 
 def article_head(st):
@@ -201,7 +225,9 @@ def article_head(st):
         <h1 class="article-title">{st['title']}</h1>
         <p class="article-deck">{st['deck']}</p>
         <div class="article-byline">
-          <strong>꼬꼬무 편집부</strong>
+          <strong>{AUTHOR}</strong>
+          <span aria-hidden="true">·</span>
+          <span>{AUTHOR_ROLE}</span>
           <span aria-hidden="true">·</span>
           <span>사료 대조 — {e(st['byline_src'])}</span>
         </div>
@@ -213,7 +239,7 @@ def figure(st):
     if f.get("img"):
         w, h = f["w"], f["h"]
         style = f' style="max-width:{f["maxw"]}px"' if f.get("maxw") else ""
-        inner = (f'          <img class="plate__img" src="../assets/patents/{f["img"]}" alt="{e(f["alt"])}" '
+        inner = (f'          <img class="plate__img" src="/assets/patents/{f["img"]}" alt="{e(f["alt"])}" '
                  f'width="{w}" height="{h}"{style} decoding="async">')
     else:
         inner = f'          <svg class="plate__svg" viewBox="0 0 120 120" role="img" aria-label="{e(f["alt"])}"><use href="#{f["svg"]}"/></svg>'
@@ -318,9 +344,41 @@ def prose(st):
             out.append(f"""
         <blockquote class="pullquote">
           <p>{act['quote'][0]}</p>
-          <cite>— {act['quote'][1]}</cite>
+          <cite>— {byline(act['quote'][1])}</cite>
         </blockquote>""")
     return "      <div class=\"prose\" id=\"articleBody\">\n" + "\n".join(out) + "\n\n"
+
+
+PATENT_NO = re.compile(
+    r"\b(?:US|EP|KR|WO|JP|DE|GB|CN|CH|FR|CA|AU|TW|NL|SE|DK|IT|AT|BE|FI|NO|ES|RU|BR|IN|MX)"
+    r"\s?[A-Z]{0,2}\s?\d[\d,.\-/ ]{1,18}\d(?:\s?[A-Z]\d?)?")
+
+
+def patent_search_url(number):
+    q = re.sub(r"\s+", " ", number).strip(" ,.-")
+    return "https://patents.google.com/?q=" + urllib.parse.quote_plus(q)
+
+
+def linkify_patents(text):
+    """Source rows without a URL: make the patent number itself reach Google Patents."""
+    out, last = [], 0
+    for m in PATENT_NO.finditer(text):
+        num = m.group(0)
+        if sum(ch.isdigit() for ch in num) < 3:      # 「US 2」 같은 일반 숫자는 건너뜀
+            continue
+        out.append(text[last:m.start()])
+        out.append(f'<a href="{patent_search_url(num)}" target="_blank" rel="noopener">{e(num)}</a>')
+        last = m.end()
+    out.append(text[last:])
+    return "".join(out)
+
+
+def author_box():
+    return f"""        <section class="author-card" aria-labelledby="authorTitle">
+          <p class="author-card__label" id="authorTitle">글쓴이</p>
+          <p class="author-card__name">{AUTHOR}<span>{AUTHOR_ROLE}</span></p>
+          <p class="author-card__text">{AUTHOR_BIO} <a href="/about#author">소개 보기</a></p>
+        </section>"""
 
 
 def sources(st):
@@ -329,7 +387,7 @@ def sources(st):
         if s[1]:
             lis.append(f'            <li><a href="{s[1]}" target="_blank" rel="noopener">{s[0]}</a> — {s[2]}</li>')
         else:
-            lis.append(f'            <li>{s[0]} — {s[2]}</li>')
+            lis.append(f'            <li>{linkify_patents(s[0])} — {linkify_patents(s[2])}</li>')
     return f"""        <section class="sources" aria-labelledby="sourcesTitle">
           <h2 id="sourcesTitle">사료</h2>
           <ul>
@@ -342,10 +400,10 @@ def tail(st, nxt, next_published=True):
     if next_published:
         nf = nxt["fig"]
         if nf.get("img"):
-            thumb = f'<img src="../assets/patents/{nf["img"]}" alt="" width="{nf["w"]}" height="{nf["h"]}" loading="lazy" decoding="async">'
+            thumb = f'<img src="/assets/patents/{nf["img"]}" alt="" width="{nf["w"]}" height="{nf["h"]}" loading="lazy" decoding="async">'
         else:
             thumb = f'<svg viewBox="0 0 120 120" aria-hidden="true"><use href="#{nf["svg"]}"/></svg>'
-        card = f"""          <a class="next-card" href="{nxt['href']}">
+        card = f"""          <a class="next-card" href="{nxt['url']}">
             <div>
               <p class="next-card__eyebrow">다음 이야기 · {nxt['label']}</p>
               <p class="next-card__title">{nxt['short']}</p>
@@ -354,7 +412,7 @@ def tail(st, nxt, next_published=True):
             <div class="next-card__thumb" aria-hidden="true">{thumb}</div>
           </a>"""
     else:
-        card = f"""          <a class="next-card next-card--upcoming" href="../index.html#stories">
+        card = f"""          <a class="next-card next-card--upcoming" href="/#stories">
             <div>
               <p class="next-card__eyebrow">다음 이야기 · {kdate(nxt['date'])} 공개</p>
               <p class="next-card__title">매일 저녁 7~10시에 한 편씩 이어집니다</p>
@@ -384,7 +442,7 @@ def tail(st, nxt, next_published=True):
 def related(st, others):
     items = []
     for o in others:
-        items.append(f"""          <a class="related__item" href="../{o['href']}">
+        items.append(f"""          <a class="related__item" href="{o['url']}">
             <p class="related__cat">{o['catname']} · {o['label']}</p>
             <h3 class="related__title">{o['short']}</h3>
             <p class="related__meta">{o['patent']} · {o['minutes']}분</p>
@@ -404,12 +462,12 @@ def card(st):
     f = st["fig"]
     d = st.get("date", TODAY)
     if f.get("img"):
-        thumb = (f'              <img src="assets/patents/{f["img"]}" alt="" width="{f["w"]}" height="{f["h"]}" '
+        thumb = (f'              <img src="/assets/patents/{f["img"]}" alt="" width="{f["w"]}" height="{f["h"]}" '
                  f'loading="lazy" decoding="async" title="{e(st["patent"] + " " + st["ptitle"])}">')
     else:
         thumb = f'              <svg viewBox="0 0 120 120"><use href="#{f["svg"]}"/></svg>'
     data_title = f"{st['short']} {st['patent']} {st['ptitle']}"
-    href = st["href"]
+    href = st["url"]
     return f"""        <article class="story-card js-story" data-id="{st['id']}" data-cat="{st['cat']}" data-title="{e(data_title)}">
           <a class="story-card__link" href="{href}">
             <div class="story-card__body">
@@ -474,7 +532,8 @@ def main():
             continue                      # a story defined twice: first file wins
         seen.add(s["id"])
         s.setdefault("date", TODAY)
-        s["href"] = "story.html" if s["id"] == "s1" else f"stories/{s['id']}.html"
+        s["href"] = "story.html" if s["id"] == "s1" else f"stories/{s['id']}.html"   # file on disk
+        s["url"] = "/story" if s["id"] == "s1" else f"/stories/{s['id']}"           # address served
         story_list.append(s)
 
     def key(s):
@@ -499,27 +558,18 @@ def main():
         nxt_published = nxt["id"] in pub_ids
         page = TPL
         d = s.get("date", TODAY)
-        page = page.replace("{{issue}}", f"ISSUE 01 — {kdate(d)}")
-        page = page.replace("{{head}}", head(s, s["href"], None))
+        page = page.replace("{{issue}}", MASTHEAD)
+        page = page.replace("{{head}}", head(s, s["url"], None))
         page = page.replace("{{crumb}}", f'<span aria-current="page">{s["label"]} · {s["crumb"]}</span>')
-        page = page.replace('<a href="index.html#stories">브랜드 비화</a>', f'<a href="index.html#stories">{s["catname"]}</a>')
+        page = page.replace('<a href="/#stories">브랜드 비화</a>', f'<a href="/#stories">{s["catname"]}</a>')
         page = page.replace("{{article_head}}", article_head(s))
         page = page.replace("{{figure}}", figure(s))
         page = page.replace("{{prose}}", prose(s))
+        page = page.replace("{{author}}", author_box())
         page = page.replace("{{sources}}", sources(s))
         page = page.replace("{{tail}}", tail(s, nxt, nxt_published))
         page = page.replace("{{related}}", related(s, others))
-        page = page.replace("{{footer_current}}", f'<li><a href="{s["href"]}">{s["label"]} · {s["crumb"]}</a></li>')
-        # relative paths for pages under stories/
-        page = page.replace('href="index.html', 'href="../index.html')
-        page = page.replace('href="about.html"', 'href="../about.html"')
-        page = page.replace('href="contact.html"', 'href="../contact.html"')
-        page = page.replace('href="privacy.html"', 'href="../privacy.html"')
-        page = page.replace('href="terms.html"', 'href="../terms.html"')
-        page = page.replace('href="assets/', 'href="../assets/')
-        page = page.replace('src="assets/', 'src="../assets/')
-        page = page.replace('href="stories/', 'href="')
-        page = page.replace('href="story.html"', 'href="../story.html"')
+        page = page.replace("{{footer_current}}", f'<li><a href="{s["url"]}">{s["label"]} · {s["crumb"]}</a></li>')
         out = os.path.join(ROOT, "stories", s["id"] + ".html")
         open(out, "w", encoding="utf-8").write(page)
         built += 1
@@ -549,6 +599,13 @@ def main():
                  lambda m: m.group(1) + f"{nc:02d}", idx)
     idx = idx.replace('S1 완결 샘플 · 나머지는 원고 준비 중', f'전 {nb+nc}편 · 5분 완결')
     idx = re.sub(r'전 \d+편 · 5분 완결', f'전 {nb+nc}편 · 5분 완결', idx)
+    # hero strip: the running count and its two axes, always the published numbers
+    idx = re.sub(r'(<dt>연재</dt>\s*<dd>)\d+(<small>)[^<]*(</small></dd>)',
+                 lambda m: (m.group(1) + str(nb + nc) + m.group(2)
+                            + f"편 · 비화 {nb} · 특허 {nc}" + m.group(3)), idx)
+    # masthead keeps one honest label instead of a fixed issue date
+    idx = re.sub(r'<p class="masthead__issue num">[^<]*</p>',
+                 f'<p class="masthead__issue num">{MASTHEAD}</p>', idx)
     idx = ensure_naver_verification(idx)
 
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(idx)
@@ -560,7 +617,7 @@ def main():
     # ---- sitemap ----
     urls = ['<url><loc>https://rarasister.com/</loc><lastmod>%s</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>' % TODAY]
     for s in stories:
-        loc = "https://rarasister.com/" + clean_url(s["href"])
+        loc = SITE + s["url"]
         urls.append(f'<url><loc>{loc}</loc><lastmod>{s.get("date", TODAY)}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>')
     for p in ("about", "contact", "privacy", "terms"):
         urls.append(f'<url><loc>https://rarasister.com/{p}</loc><lastmod>{TODAY}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>')

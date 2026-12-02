@@ -60,7 +60,7 @@ STORIES = [
             "correct": 0,
             "answer": "정답은 <b>A</b>. 특허는 발명을 공개하는 대가로 20년을 준다. 회사는 공개를 피하는 쪽을 골랐고, 그 대신 법적 독점을 포기했다."}},
  ],
- "quote": ("특허는 20년을 주고 모든 것을 공개하게 한다. 영업비밀은 아무것도 주지 않고, 아무것도 말하지 않는다.", "— 꼬꼬무 편집부"),
+ "quote": ("특허는 20년을 주고 모든 것을 공개하게 한다. 영업비밀은 아무것도 주지 않고, 아무것도 말하지 않는다.", "— 라라시스터"),
  "sources": [
    ("WD-40 Company, 「WD-40 History」", "https://www.wd40.com/history/", "1953년 로켓케미컬, 마흔 번째 시도, 콘베어 아틀라스, 1958년 소비자 판매"),
    ("Iris H. W. Engstrand, 「WD-40: San Diego’s Marketing Miracle」, Journal of San Diego History 60:4 (2014)", "https://www.sandiegohistory.org/sites/default/files/journal/v60-4/v60-4engstrand.pdf", "아이버 노먼 로슨의 배합과 500달러, 라슨과의 이름 혼동"),
@@ -116,7 +116,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 청구항에는 천도 재단도 없다. 두 겹의 천을 묶는 리벳과 그 위치가 발명의 전부다."}},
  ],
- "quote": ("특허는 바지를 지키지 않았다. 바지가 터지지 않게 하는 작은 부품을 지켰다.", "— 꼬꼬무 편집부"),
+ "quote": ("특허는 바지를 지키지 않았다. 바지가 터지지 않게 하는 작은 부품을 지켰다.", "— 라라시스터"),
  "sources": [
    ("US 139,121 A 「Improvement in fastening pocket-openings」 전문", "https://patents.google.com/patent/US139121A/en", "출원 1872. 8. 9 / 등록 1873. 5. 20, Jacob W. Davis, Levi Strauss & Company"),
    ("Levi Strauss & Co., 「Jacob Davis: His Life and Contributions」", "https://www.levistrauss.com/wp-content/uploads/2014/01/Jacob-Davis-His-Life-and-Contributions1.pdf", "1870년의 첫 리벳 바지, 18개월에 200켤레, 1873년 4월 26일 샌프란시스코 도착"),
@@ -172,7 +172,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 공기를 밀어낸 뒤 뚜껑이 돌아오려는 힘과 바깥 기압이 뚜껑을 붙잡는다. 걸쇠도 접착제도 쓰지 않는다."}},
  ],
- "quote": ("밀폐는 힘으로 누르는 것이 아니라, 공기를 빼서 바깥이 누르게 하는 것이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("밀폐는 힘으로 누르는 것이 아니라, 공기를 빼서 바깥이 누르게 하는 것이었다.", "— 라라시스터"),
  "sources": [
    ("US 2,487,400 A 「Open mouth container and nonsnap type of closure therefor」 전문", "https://patents.google.com/patent/US2487400A/en", "출원 1947. 6. 2 / 등록 1949. 11. 8, Earl S. Tupper"),
    ("Hagley Museum and Library, 「From slag to swag: the story of Earl Tupper’s fantastic plastics」", "https://theconversation.com/from-slag-to-swag-the-story-of-earl-tuppers-fantastic-plastics-100564", "1946년 듀폰의 폴리에틸렌 펠릿, 성형에 대한 업계의 회의"),
@@ -237,7 +237,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 날개와 패킹은 이미 있던 구성이고, 청구항이 새롭다고 적은 것은 웰드라인을 힌지 밖으로 보내는 구멍이다."}},
  ],
- "quote": ("제품의 자랑은 네 면이지만, 특허의 청구항은 그 네 면이 부러지지 않게 만든 구멍 하나였다.", "— 꼬꼬무 편집부"),
+ "quote": ("제품의 자랑은 네 면이지만, 특허의 청구항은 그 네 면이 부러지지 않게 만든 구멍 하나였다.", "— 라라시스터"),
  "sources": [
    ("KIPRIS, 특허 등록번호 10-0335718 「음식물용 플라스틱재 4각 밀폐 용기」", "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent", "출원 10-2000-0040798 (2000. 7. 15) / 등록 2002. 4. 24, 하나코비, 발명자 김창호, 상태 소멸(등록료불납)"),
    ("한국일보, 「우수특허대상 특집 — 밀폐용기 락앤락/하나코비」 (2003. 7. 21)", "https://www.hankookilbo.com/news/article/200307210095220879", "1998년 출시, 중공형 실리콘, 일체형 4면 결착"),
@@ -293,7 +293,7 @@ STORIES = [
      "좋은 밸브는 잘 열리는 밸브가 아니라 잘 닫히는 밸브다. 내용물이 나오는 순간은 사용자가 원해서이고, 새지 않는 순간은 사용자가 잊고 있을 때다. 이 특허가 지킨 것은 두 번째 순간이다."
    ]},
  ],
- "quote": ("거꾸로 병의 조건은 십자 모양이 아니라, 열리는 압력이 무게보다 크다는 한 줄의 부등식이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("거꾸로 병의 조건은 십자 모양이 아니라, 열리는 압력이 무게보다 크다는 한 줄의 부등식이었다.", "— 라라시스터"),
  "sources": [
    ("US 5,213,236 A 「Dispensing valve for packaging」 전문", "https://patents.google.com/patent/US5213236A/en", "출원 1991. 12. 6 / 등록 1993. 5. 25, P. E. Brown·T. R. Socier, Liquid Molding Systems"),
    ("US 5,409,144 A 「Dispensing valve for packaging」 (계속출원)", "https://patents.google.com/patent/US5409144A/en", "십자 슬릿의 네 플랩과 밀봉 구조, 개방·폐쇄 압력의 조절"),

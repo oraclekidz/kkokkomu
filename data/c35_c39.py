@@ -55,7 +55,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 원래 24개였고, 홀수여야 레일 안에서 자세가 하나로 정해진다. 숫자는 DIN 6099가 규정한다."}},
  ],
- "quote": ("그가 정한 것은 뚜껑의 모양이 아니라, 병 목의 규격이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그가 정한 것은 뚜껑의 모양이 아니라, 병 목의 규격이었다.", "— 라라시스터"),
  "sources": [
    ("US 468,258 A 「Bottle-sealing device」 전문", "https://patents.google.com/patent/US468258A/en", "출원 1890. 6. 16 / 등록 1892. 2. 2, William Painter, Baltimore"),
    ("ASME, 「The Crown Cork Cap and Crown Soda Machine 1892 and 1898」 (Historic Landmark)", "https://www.asme.org/wwwasmeorg/media/resourcefiles/aboutasme/who%20we%20are/engineering%20history/landmarks/174-crown-cork-soda-filling-machine.pdf", "1882년 단일 사용 마개, 1891년 왕관 뚜껑, 병 목 규격 설득"),
@@ -114,7 +114,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 청구항은 두 항목 모두 입구의 테두리를 말한다. 위생은 광고의 언어다."}},
  ],
- "quote": ("종이컵을 만든 것은 위생이 아니라, 컵을 집어 올리는 기계의 갈고리였다.", "— 꼬꼬무 편집부"),
+ "quote": ("종이컵을 만든 것은 위생이 아니라, 컵을 집어 올리는 기계의 갈고리였다.", "— 라라시스터"),
  "sources": [
    ("US 1,032,557 A 「Cup」 전문", "https://patents.google.com/patent/US1032557A/en", "출원 1908. 5. 23 / 등록 1912. 7. 16, Lawrence W. Luellen, 청구항 2개"),
    ("Smithsonian Magazine, 「The Unnatural History of the Dixie Cup」 (2012. 6. 13)", "https://www.smithsonianmag.com/arts-culture/the-unnatural-history-of-the-dixie-cup-119828457/", "휴 무어와의 사업, 헬스 컵, 딕시 인형 회사에서 빌린 이름"),
@@ -176,7 +176,7 @@ STORIES = [
      {"year": "1926", "tag": "GRANTED", "h": "12월 28일, US 1,612,267", "p": "존슨앤드존슨 명의로 등록."},
      {"year": "1945", "tag": "HOME", "h": "전쟁 뒤의 상비약", "p": "군수품이었던 반창고가 가정의 기본품이 된다."}]}},
  ],
- "quote": ("발명은 붙이는 방법이 아니라, 위생을 지키며 벗기는 방법이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("발명은 붙이는 방법이 아니라, 위생을 지키며 벗기는 방법이었다.", "— 라라시스터"),
  "sources": [
    ("US 1,612,267 A 「Surgical dressing」 전문", "https://patents.google.com/patent/US1612267A/en", "출원 1925. 12. 29 / 등록 1926. 12. 28, E. E. Dickson, Johnson & Johnson"),
    ("IPWatchdog, 「Earle Dickson Invents Band-Aid Bandages」 (2017. 12. 28)", "https://ipwatchdog.com/2017/12/28/earle-dickson-invents-band-aid-bandages/", "아내의 부엌 상처, 1920년 첫 제품, 18인치 규격"),
@@ -241,7 +241,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 색이 어긋나는 원인이 습도였고, 습도를 맞추는 일이 냉방 기술의 시작이었다."}},
  ],
- "quote": ("더위를 식히는 기계는, 종이의 치수를 맞추려는 계산에서 나왔다.", "— 꼬꼬무 편집부"),
+ "quote": ("더위를 식히는 기계는, 종이의 치수를 맞추려는 계산에서 나왔다.", "— 라라시스터"),
  "sources": [
    ("US 808,897 A 「Apparatus for treating air」 전문", "https://patents.google.com/patent/US808897A/en", "출원 1904. 9. 16 / 등록 1906. 1. 2, Willis H. Carrier, Buffalo Forge Co."),
    ("Carrier Corporation, 「Willis Carrier: The Invention of Air Conditioning」", "https://www.carrier.com/carrier/en/worldwide/about-us/history/", "1902년 7월 17일 사켓-빌헬름스 인쇄소, 1911년 습공기 선도, 1925년 리볼리 극장"),
@@ -304,7 +304,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. USPTO의 연재가 직접 적는다. 1956년 출원료는 400달러, 그녀의 월급은 300달러였다."}},
  ],
- "quote": ("특허를 내지 않은 두 가지 이유가 있었다. 감추고 싶어서, 그리고 돈이 없어서.", "— 꼬꼬무 편집부"),
+ "quote": ("특허를 내지 않은 두 가지 이유가 있었다. 감추고 싶어서, 그리고 돈이 없어서.", "— 라라시스터"),
  "sources": [
    ("USPTO, 「Perseverance, thy name is Bette」 (Journeys of Innovation, 2023)", "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/perseverance-thy-name-bette", "1951년 주방 믹서, 1956년 400달러 출원료, 배합의 영업비밀 전환"),
    ("Lemelson Center, 「Bette Graham」", "https://lemelson.mit.edu/resources/bette-graham", "미스테이크 아웃, 1956년 회사, 1958년 해고와 개명"),

@@ -52,7 +52,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 모래 위의 네 줄에서 모스 부호를 떠올렸고, 읽는 방향 문제를 해결하려고 선을 동심원으로 감았다. 과녁은 그다음 단계의 발명이다."}},
  ],
- "quote": ("세상이 필요하다고 말한 지 26년 뒤에야, 그 필요가 기술을 만났다. 발명은 늦게 도착할 뿐 사라지지 않는다.", "— 꼬꼬무 편집부"),
+ "quote": ("세상이 필요하다고 말한 지 26년 뒤에야, 그 필요가 기술을 만났다. 발명은 늦게 도착할 뿐 사라지지 않는다.", "— 라라시스터"),
  "sources": [
    ("US 2,612,994 「Classifying apparatus and method」 전문", "https://patents.google.com/patent/US2612994A/en", "출원 1949. 10. 20 / 등록 1952. 10. 7, Norman J. Woodland · Bernard Silver"),
    ("IBM, “The UPC”", "https://www.ibm.com/history/upc", "1948년 드렉셀, 해변의 네 줄, 15,000달러 매각, 1974년 첫 스캔"),
@@ -105,7 +105,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 볼트의 넓은 머리가 굽의 좁아지는 홈에 걸리고, 발목 스트랩이 발이 신발에서 빠지지 않게 한다. 와이어는 영상에서 쓴 방법이고, 특허는 무대용 장치다."}},
  ],
- "quote": ("관객이 본 것은 중력을 이긴 몸이었고, 무대 아래에 있던 것은 홈과 볼트와 1초의 타이밍이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("관객이 본 것은 중력을 이긴 몸이었고, 무대 아래에 있던 것은 홈과 볼트와 1초의 타이밍이었다.", "— 라라시스터"),
  "sources": [
    ("US 5,255,452 「Method and means for creating anti-gravity illusion」 전문", "https://patents.google.com/patent/US5255452A/en", "출원 1992. 6. 29 / 등록 1993. 10. 26, Michael J. Jackson 외 2인, Triumph International"),
    ("Smithsonian Magazine, “Michael Jackson: Singer, Songwriter, American Inventor”", "https://www.smithsonianmag.com/arts-culture/michael-jackson-singer-songwriter-american-inventor-180950165/", "영상의 와이어와 무대용 특허 신발의 차이"),
@@ -159,7 +159,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 그래서 골드먼은 모델을 고용해 손님들 앞에서 카트를 쓰게 했다. 사람들이 다른 사람의 사용을 보고 나서야 카트는 팔리기 시작했다."}},
  ],
- "quote": ("발명이 팔리지 않을 때, 바꿔야 하는 것은 물건이 아니라 물건을 보는 사람의 눈이다.", "— 꼬꼬무 편집부"),
+ "quote": ("발명이 팔리지 않을 때, 바꿔야 하는 것은 물건이 아니라 물건을 보는 사람의 눈이다.", "— 라라시스터"),
  "sources": [
    ("US 2,155,896 「Combination basket and carriage」 전문", "https://patents.google.com/patent/US2155896A/en", "출원 1937. 5. 4 / 등록 1939. 4. 25, Sylvan N. Goldman"),
    ("Smithsonian Magazine, “An Industrious Grocer in the 1930s Wanted to Make It Easier for His Customers to Buy More”", "https://www.smithsonianmag.com/history/industrious-grocer-1930s-wanted-make-easier-customers-buy-more-just-needed-push-180987633/", "접이식 의자 시제품, 1937년 6월 4일 첫선, 모델 고용"),
@@ -214,7 +214,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 인도고무 천으로 만든 주머니를 배 옆에 달고, 수직 축으로 물속에 밀어 넣어 펼치면 부력이 생긴다. 짐을 내리지 않고 배를 띄우는 것이 목표였다."}},
  ],
- "quote": ("특허 제도는 관심이라는 연료를 천재라는 불에 더했다. — 에이브러햄 링컨, 1859년 강연", "— 꼬꼬무 편집부"),
+ "quote": ("특허 제도는 관심이라는 연료를 천재라는 불에 더했다. — 에이브러햄 링컨, 1859년 강연", "— 라라시스터"),
  "sources": [
    ("US 6,469 「Buoying vessels over shoals」 전문", "https://patents.google.com/patent/US6469A/en", "출원 1849. 3. 10 / 등록 1849. 5. 22, Abraham Lincoln"),
    ("USPTO, “Abraham Lincoln — A guide through troubled waters”", "https://www.uspto.gov/learning-and-resources/journeys-innovation/abraham-lincoln", "디트로이트강의 좌초, 1848년 수조 실험, 출원과 등록, 스미스소니언 소장"),
@@ -269,7 +269,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 커직의 특허는 절취선을 따라 탭을 캔 안으로 밀어 넣는 구조다. 떼어 낸 탭이 길에 버려지던 문제를 없애고, 탭은 캔과 함께 재활용된다."}},
  ],
- "quote": ("편리함은 쓰레기를 낳고, 쓰레기는 다음 발명의 씨앗이 된다. 캔 뚜껑 하나에 그 순환이 다 들어 있다.", "— 꼬꼬무 편집부"),
+ "quote": ("편리함은 쓰레기를 낳고, 쓰레기는 다음 발명의 씨앗이 된다. 캔 뚜껑 하나에 그 순환이 다 들어 있다.", "— 라라시스터"),
  "sources": [
    ("US 3,349,949 「Ring-shaped tab for tear strips of containers」 전문", "https://patents.google.com/patent/US3349949A/en", "출원 1965. 7. 6 / 등록 1967. 10. 31, Omar L. Brown · Don B. Peters"),
    ("US 3,967,752 「Easy-open wall」 전문", "https://patents.google.com/patent/US3967752A/en", "출원 1975. 11. 24 / 등록 1976. 7. 6, Daniel F. Cudzik, Reynolds Metals"),

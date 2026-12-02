@@ -57,7 +57,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 청구항은 부품이 아니라 조합 하나다. 하나를 빼면 같은 한 손 조작과 ‘딱’ 소리가 나오지 않는다."}},
  ],
- "quote": ("그가 지킨 것은 불꽃의 크기가 아니라, 주머니에 넣고 다닐 수 있는 조합이었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그가 지킨 것은 불꽃의 크기가 아니라, 주머니에 넣고 다닐 수 있는 조합이었다.", "— 라라시스터"),
  "sources": [
    ("US 2,032,695 A 「Pocket lighter」 전문", "https://patents.google.com/patent/US2032695A/en", "출원 1934. 5. 17 (출원번호 726,022) / 등록 1936. 3. 3, George Gimera·George G. Blaisdell, Zippo Manufacturing Co., 청구항 1개"),
    ("Zippo, 「The History of Zippo」", "https://kb.zippo.com/the-history-of-zippo", "1932년 컨트리클럽의 오스트리아제 라이터, 1.95달러와 평생 보증, 1941년 군용 전환, 1950년 2차 특허 2,517,191, 2002년 형태 상표"),
@@ -120,7 +120,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 압축된 공기가 물을 계속 누른다. 청구항 1의 첫 문장이 ‘물과 공기를 고압으로 담는 몸체’인 이유다."}},
  ],
- "quote": ("그는 로켓을 만들던 손으로, 물을 다 채우지 않는 법을 찾았다.", "— 꼬꼬무 편집부"),
+ "quote": ("그는 로켓을 만들던 손으로, 물을 다 채우지 않는 법을 찾았다.", "— 라라시스터"),
  "sources": [
    ("US 4,591,071 A 「Squirt gun」 전문", "https://patents.google.com/patent/US4591071A/en", "출원 1983. 10. 14 / 등록 1986. 5. 27, Lonnie G. Johnson, 청구항 9개, 2003. 10. 14 예상 만료"),
    ("Smithsonian Magazine, 「The Accidental Invention of the Super Soaker」 (2019. 6. 21)", "https://www.smithsonianmag.com/innovation/accidental-invention-super-soaker-180972428/", "1982년 열펌프 사고, 40피트 사거리, 라라미와 파워 드렌처, 1992년 2억 달러"),
@@ -175,7 +175,7 @@ STORIES = [
            "paras": ["액정은 액체이면서 분자의 방향이 일정한 상태다. 흐르기는 하는데, 분자가 아무렇게나 뒤섞여 있지 않고 한쪽으로 늘어서 있다.",
                      "보통 고분자는 용액에서 실처럼 엉킨다. 그래서 방사한 뒤 늘려서 분자를 펴야 강해진다. 액정 용액은 늘리는 단계 없이도 분자가 이미 펴져 있어서, 구멍을 통과하는 순간 강한 섬유가 된다. 크월렉이 발견한 것은 이 차이였다."]}},
  ],
- "quote": ("묽고 흐린 용액은 실패의 신호가 아니었다. 분자가 이미 나란히 서 있다는 신호였다.", "— 꼬꼬무 편집부"),
+ "quote": ("묽고 흐린 용액은 실패의 신호가 아니었다. 분자가 이미 나란히 서 있다는 신호였다.", "— 라라시스터"),
  "sources": [
    ("US 3,819,587 A 「Wholly aromatic carbocyclic polycarbonamide fiber…」 전문", "https://patents.google.com/patent/US3819587A/en", "출원 1971. 9. 7 (최초 1966. 6. 13) / 등록 1974. 6. 25, Stephanie L. Kwolek, E. I. du Pont, 청구항 16개·도면 9장"),
    ("Science History Institute, 「Oral history interview with Stephanie L. Kwolek」 (1998. 3. 21)", "https://digital.sciencehistory.org/works/vh53ww75r", "1964년 6월 착수, 12월의 흐린 용액, 방사 담당자의 거부와 황산 방사, ‘액정 용액’이라는 진단"),
@@ -237,7 +237,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 접착제를 아끼려다 테이프가 떨어졌고, 그 핀잔이 상표가 됐다."}},
  ],
- "quote": ("붙는 힘보다 떨어지는 힘을 정교하게 설계해야, 다시 붙일 수 있는 물건이 된다.", "— 꼬꼬무 편집부"),
+ "quote": ("붙는 힘보다 떨어지는 힘을 정교하게 설계해야, 다시 붙일 수 있는 물건이 된다.", "— 라라시스터"),
  "sources": [
    ("US 1,760,820 A 「Adhesive tape」 전문", "https://patents.google.com/patent/US1760820A/en", "출원 1928. 5. 28 (모출원 1927. 4. 11) / 등록 1930. 5. 27, Richard Gurley Drew, Minnesota Mining & Manufacturing, 청구항 5개"),
    ("Lemelson-MIT, 「Richard G. Drew」", "https://lemelson.mit.edu/resources/richard-g-drew", "1923년 3M 입사, 1925년 마스킹 테이프, 도장공의 핀잔과 ‘스카치’, 1930년 셀룰로판 테이프"),
@@ -301,7 +301,7 @@ STORIES = [
             "correct": 1,
             "answer": "정답은 <b>B</b>. 육불화우라늄을 견디는 재료가 필요했던 오크리지 공장이 첫 고객이었다. 프라이팬은 1950년대의 일이다."}},
  ],
- "quote": ("그 가루는 부엌에 도착하기 전에, 이미 배관 속에서 세상에서 가장 부식성 강한 가스를 견디고 있었다.", "— 꼬꼬무 편집부"),
+ "quote": ("그 가루는 부엌에 도착하기 전에, 이미 배관 속에서 세상에서 가장 부식성 강한 가스를 견디고 있었다.", "— 라라시스터"),
  "sources": [
    ("US 2,230,654 A 「Tetrafluoroethylene polymers」 전문", "https://patents.google.com/patent/US2230654A/en", "출원 1939. 7. 1 (출원번호 282,437) / 등록 1941. 2. 4, Roy J. Plunkett, Kinetic Chemicals, Inc., 청구항 3개, 도면 없음"),
    ("Science History Institute, 「Roy J. Plunkett」", "https://www.sciencehistory.org/education/scientific-biographies/roy-j-plunkett/", "1938년 잭슨 연구소, 100파운드의 가스, 무게가 그대로인 실린더, 맨해튼 계획의 첫 용도"),

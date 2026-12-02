@@ -51,7 +51,7 @@ STORIES = [
      "그렇다면 무엇이 새로운가. 청구항 첫 항목은 부품 목록을 이렇게 적는다. 위아래가 뚫린 원통, 구멍 뚫린 탈착식 캡, 탈착식 피스톤, 그리고 ‘열린 용기의 입 위에 프레스를 얹는 받침’. 마지막 부품이 눈에 덜 띄지만, 이것이 발명을 가정용으로 만든다. 받침이 없으면 두 손이 모두 필요하고, 있으면 한 손으로 누를 수 있다.",
      "1879년의 장치는 산업용이거나 값이 비쌌다. 2005년의 주사기는 플라스틱이고, 설거지통에 들어간다. 같은 원리를 가정의 크기로 줄이는 일이 기술사에서 가장 어려운 일 중 하나다. 이 특허가 지킨 것도 그 축소의 구체적인 모양이다."]},
  ],
- "quote": ("맛을 더하는 기술보다, 나쁜 맛이 생기는 시간을 줄이는 기술이 어려울 때가 많다.", "— 꼬꼬무 편집부"),
+ "quote": ("맛을 더하는 기술보다, 나쁜 맛이 생기는 시간을 줄이는 기술이 어려울 때가 많다.", "— 라라시스터"),
  "sources": [
    ("US 7,849,784 B2 「Coffee or tea filtering press」 전문", "https://patents.google.com/patent/US7849784B2/en", "출원 2005. 5. 18 / 등록 2010. 12. 14, Alan J. Adler, 청구항 17개"),
    ("Wired, 「First Alan Adler Invented the Aerobie. Now He’s Created the Perfect Cup of Coffee」 (2015. 3. 16)", "https://www.wired.com/2015/03/first-alan-adler-invented-the-aerobie-now-hes-created-the-perfect-cup-of-coffee/", "175도, 짧은 추출 시간, 40여 개 시제품, 2005년 공개"),
@@ -108,7 +108,7 @@ STORIES = [
      "규정을 만든 것은 기록 때문이었다. 2016년의 한 연구는 같은 선수가 이 신발을 신었을 때 달리기 효율이 약 4퍼센트 좋아진다고 보고했다. 4퍼센트는 마라톤에서 몇 분에 해당한다. 기록이 선수의 훈련만으로 설명되지 않는 순간, 스포츠는 장비를 규정으로 다루기 시작한다.",
      "이 특허의 존속 기간도 2026년에 끝난다. 출원 20년이 지나면 판을 만드는 방법은 누구의 것도 아니게 된다. 그때가 되면 카본 플레이트는 특별한 기술이 아니라 신발의 기본 부품이 된다. 규정은 남고, 특허는 사라지는 순서다."]},
  ],
- "quote": ("좋은 설계는 단단함의 정도가 아니라, 어디서 꺾이는가로 결정된다.", "— 꼬꼬무 편집부"),
+ "quote": ("좋은 설계는 단단함의 정도가 아니라, 어디서 꺾이는가로 결정된다.", "— 라라시스터"),
  "sources": [
    ("US 7,832,117 B2 「Article of footwear including full length composite plate」 전문", "https://patents.google.com/patent/US7832117B2/en", "출원 2006. 7. 17 / 등록 2010. 11. 16, Perry Auger 외, Nike Inc."),
    ("Nike News, 「Introducing the Nike Zoom Vaporfly Elite」 (2017. 3. 7)", "https://about.nike.com/en/newsroom/releases/introducing-nike-zoom-vaporfly-elite-featuring-zoomx-midsole", "줌X 폼과 휘어진 탄소 섬유 판, 발목 부담을 줄이는 곡률"),
@@ -165,7 +165,7 @@ STORIES = [
      "PET는 재활용 체계에서 1번 플라스틱으로 분류된다. 첫 재활용은 1977년, 병이 팔리기 시작한 해와 같다. 발명가가 재활용을 염두에 두고 설계한 것은 아니었다. 다만 분자가 정렬된 재료는 다시 녹여도 성질이 크게 나빠지지 않았고, 그 성질이 훗날 이 소재의 운명을 바꿨다.",
      "특허는 1990년에 만료됐다. 그 뒤로 병의 디자인은 수없이 바뀌었고, 무게는 계속 줄었고, 뚜껑은 작아졌다. 도면 제10도의 병과 오늘의 병은 같은 재료로 만들어졌지만 모양은 다르다. 특허가 지킨 것은 모양이 아니라 재료를 늘어놓는 방법이었고, 방법은 오래 살았다."]},
  ],
- "quote": ("발명가가 어디에 시간을 썼는지는 청구항보다 도면이 먼저 말해 준다.", "— 꼬꼬무 편집부"),
+ "quote": ("발명가가 어디에 시간을 썼는지는 청구항보다 도면이 먼저 말해 준다.", "— 라라시스터"),
  "sources": [
    ("US 3,733,309 A 「Biaxially oriented poly(ethylene terephthalate) bottle」 전문", "https://patents.google.com/patent/US3733309A/en", "출원 1970. 11. 30 (1969. 12. 17 일부계속) / 등록 1973. 5. 15, N. C. Wyeth·R. N. Roseveare, DuPont"),
    ("Lemelson Center, 「Nathaniel Wyeth」", "https://lemelson.mit.edu/resources/nathaniel-wyeth", "1967년 세제병과 진저에일, 예비 성형품과 이축 배향, 1973년 특허"),
