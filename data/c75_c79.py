@@ -226,7 +226,7 @@ STORIES = [
  ],
  "quote": ("그는 ‘장치와 방법’을 함께 청구했다. 기계를 조금 바꿔 만든 경쟁자도 방법 침해로 잡을 수 있게 하려는 선택이었다. 특허 명세서는 기술 문서이면서 동시에 사업 문서라는 것을, 이 마흔네 개의 청구항이 보여 준다.", "— 라라시스터"),
  "sources": [
-  ("US 5,121,329 A 「Apparatus and method for creating three-dimensional objects」 전문", "https://patents.google.com/patent/US5121329A/en", "접수 1989. 10. 30, 등록 1992. 6. 9, S. Scott Crump, 청구항 44개, 도면 15장"),
+  ("US 5,121,329 A 「Apparatus and method for creating three-dimensional objects」 전문", "https://patents.google.com/patent/US5121329A/en", "접수 1989. 10. 30, 등록 1992. 6. 9, S. Scott Crump, 청구항 44개"),
   ("TCT Magazine, 「AM's Defining Moments: Scott Crump invents FDM technology」", "https://www.tctmagazine.com/ams-defining-moments-2-scott-crump-invents-fdm-technology/", "시제품 지연, 주방의 개구리 인형, 글루건과 폴리에틸렌·초, 1989년 특허와 창업"),
   ("Wikipedia, 「Stratasys」", "https://en.wikipedia.org/wiki/Stratasys", "1989년 설립, 1988년 개구리 인형, 1992년 4월 3D 모델러, FDM"),
   ("Encyclopedia.com, 「Stratasys, Inc.」", "https://www.encyclopedia.com/books/politics-and-business-magazines/stratasys-inc", "13만 달러의 첫 제품, 첫 고객, 회사 설립 과정"),
