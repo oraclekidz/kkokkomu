@@ -8,7 +8,7 @@ search index for 꼬꼬무 — publishing only the stories whose KST date has ar
 Story source lives in data/*.py, the page shell in tools/story_template.html, so the
 whole build runs inside the repository (GitHub Actions, Cloudflare Workers builds).
 """
-import os, re, sys, html, json, importlib.util, datetime, urllib.parse
+import os, re, sys, html, json, shutil, importlib.util, datetime, urllib.parse
 
 try:
     from zoneinfo import ZoneInfo
@@ -25,6 +25,11 @@ EN_DIR = os.path.join(TOOLS, "en")
 EN_TPL_PATH = os.path.join(EN_DIR, "en_page_template.html")
 EN_HOME_PATH = os.path.join(EN_DIR, "en_home_template.html")
 EN_ABOUT_PATH = os.path.join(EN_DIR, "en_about_template.html")
+# 영문판(/en/) 공개 스위치 — 애드센스 승인 전까지 0(보류).
+#   0: /en/ 파일을 만들지 않고, 이미 만들어진 en/ 폴더도 지우며, 사이트맵·hreflang에도 넣지 않는다.
+#   1: 영문판을 정상 생성한다. (예: KKOKKOMU_EN=1 python3 tools/build_site.py)
+EN_PUBLISHED = os.environ.get("KKOKKOMU_EN", "0") == "1"
+
 EN_AUTHOR = "Rarasister"
 EN_AUTHOR_ROLE = "10 years in patent practice"
 EN_AUTHOR_BIO = ("Reads the specifications and drawings published on USPTO, KIPRIS, EPO and "
@@ -64,7 +69,7 @@ def load_en():
     return m.EN_STORIES
 
 
-EN_STORIES = load_en()
+EN_STORIES = load_en() if EN_PUBLISHED else []
 EN_BY_ID = {s["id"]: s for s in EN_STORIES}
 
 
@@ -533,6 +538,140 @@ def card(st):
         </article>"""
 
 
+# ---------------------------------------------------------------- 표지 이야기(히어로)
+# 홈의 표지 카드는 접속할 때마다 다른 이야기로 바뀐다(assets/hero-rotate.js).
+#   · 서버는 가장 최근에 발행한 이야기 한 편을 그려 둔다 — 자바스크립트·크롤러·광고 심사가
+#     보는 것은 언제나 완성된 HTML이다.
+#   · 빌드는 회전 후보 목록을 JSON 섬(#heroStories)에 다시 채운다. 매일 04:00 자동 빌드가
+#     새 이야기를 넣고 내려간 이야기를 빼므로, 목록이 손으로 관리되지 않는다.
+HERO_OPEN = "<!-- hero:auto:start -->"
+HERO_CLOSE = "<!-- hero:auto:end -->"
+HERO_DATA_OPEN = "<!-- hero:data:start -->"
+HERO_DATA_CLOSE = "<!-- hero:data:end -->"
+HERO_CAT_EN = {"brand": "Brand Secret", "curio": "Curious Patent"}
+
+
+def hero_cap(st):
+    f = st["fig"]
+    return f'{st["patent"]} 「{st["ptitle"]}」 — {f["tag"]}'
+
+
+def hero_markup(st):
+    """표지 카드의 서버 쪽 기본값 — 자바스크립트가 없어도 완성된 한 편이 보인다."""
+    f = st["fig"]
+    d = st.get("date", TODAY)
+    no = f'No. {st["label"]} — ' + HERO_CAT_EN.get(st["cat"], st["catname"])
+    return f"""      <div class="hero__label">
+        <span class="hero__label-text"><i aria-hidden="true"></i>표지 이야기</span>
+        <span class="hero__label-no num" data-hero-part="no">{e(no)}</span>
+      </div>
+
+      <div class="hero__grid">
+        <div class="hero__text">
+          <p class="kicker" data-hero-part="kicker">{e(st['catname'])} · {e(st['label'])}</p>
+          <h1 class="hero__title" id="heroTitle" data-hero-part="title">{e(st['title'])}</h1>
+          <p class="hero__deck" data-hero-part="deck">{e(st['deck'])}</p>
+          <div class="hero__meta">
+            <span class="badge" data-hero-part="patent">{e(st['patent'])}</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span data-hero-part="minutes">읽기 {st['minutes']}분</span>
+            <span class="meta-date"><span class="dot" aria-hidden="true"></span><span data-hero-part="date">{kdate(d)}</span></span>
+          </div>
+          <div class="cta-row">
+            <a class="btn" href="{st['url']}" data-hero-part="link">이야기 읽기
+              <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a class="link-quiet" href="#stories">이번 호 전체 보기</a>
+          </div>
+        </div>
+
+        <div class="hero__art">
+          <figure class="plate plate--real">
+            <div class="plate__frame">
+              <span class="plate__tag" data-hero-part="tag">{e(f['tag'])}</span>
+              <img class="plate__img" data-hero-part="img" src="/assets/patents/{f['img']}" alt="{e(f['alt'])}" width="{f['w']}" height="{f['h']}" decoding="async" fetchpriority="high">
+              <span class="plate__corner plate__corner--tl" aria-hidden="true"></span>
+              <span class="plate__corner plate__corner--tr" aria-hidden="true"></span>
+              <span class="plate__corner plate__corner--bl" aria-hidden="true"></span>
+              <span class="plate__corner plate__corner--br" aria-hidden="true"></span>
+            </div>
+            <figcaption class="plate__cap">
+              <span data-hero-part="cap">{e(hero_cap(st))}</span>
+              <span>Google Patents 원문 도면</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+"""
+
+
+def hero_item(st):
+    """회전 후보 한 편 — 화면에서 바뀌는 값만 담는다."""
+    f = st["fig"]
+    d = st.get("date", TODAY)
+    return {
+        "id": st["id"],
+        "no": f'No. {st["label"]} — ' + HERO_CAT_EN.get(st["cat"], st["catname"]),
+        "cat": st["cat"],
+        "kicker": f'{st["catname"]} · {st["label"]}',
+        "title": st["title"],
+        "short": st["short"],
+        "deck": st["deck"],
+        "patent": st["patent"],
+        "ptitle": st["ptitle"],
+        "minutes": st["minutes"],
+        "date": d,
+        "kdate": kdate(d),
+        "url": st["url"],
+        "img": f'/assets/patents/{f["img"]}',
+        "alt": f["alt"],
+        "w": f["w"],
+        "h": f["h"],
+        "tag": f["tag"],
+        "cap": hero_cap(st),
+    }
+
+
+def build_hero(idx, stories):
+    """표지 카드(서버 기본값 + 회전 후보 목록)를 다시 채운다.
+
+    도면 파일이 실제로 있는 이야기만 후보에 넣는다 — 없는 파일을 골라 빈 카드가
+    뜨는 일을 빌드에서 미리 막는다.
+    """
+    cands = [s for s in stories
+             if (s.get("fig") or {}).get("img")
+             and os.path.exists(os.path.join(ROOT, "assets", "patents", s["fig"]["img"]))]
+    skipped = len(stories) - len(cands)
+    if skipped:
+        print(f"hero: {skipped} stories without a figure kept out of the rotation")
+    if not cands:
+        print("hero: no candidate — hero left as it is")
+        return idx
+
+    lead = max(cands, key=lambda s: (s.get("date", TODAY), s["id"]))
+    a, b = idx.find(HERO_OPEN), idx.find(HERO_CLOSE)
+    if a < 0 or b < 0 or b < a:
+        print("hero: markers not found — hero left as it is")
+        return idx
+    idx = idx[:a + len(HERO_OPEN)] + "\n" + hero_markup(lead) + "      " + idx[b:]
+    # 표지 섹션의 분류·검색용 속성도 기본값과 맞춰 둔다 (app.js가 필터·검색에 쓴다)
+    idx = re.sub(r'<section class="hero" data-hero data-id="[^"]*" data-cat="[^"]*"(?: data-title="[^"]*")?',
+                 '<section class="hero" data-hero data-id="' + lead["id"] + '" data-cat="' + lead["cat"]
+                 + '" data-title="' + e(f"{lead['short']} {lead['patent']} {lead['ptitle']}") + '"',
+                 idx, count=1)
+
+    da, db = idx.find(HERO_DATA_OPEN), idx.find(HERO_DATA_CLOSE)
+    if da < 0 or db < 0 or db < da:
+        print("hero: data markers not found — rotation list left as it is")
+        return idx
+    payload = json.dumps([hero_item(s) for s in cands], ensure_ascii=False,
+                         separators=(",", ":")).replace("<", "\\u003c")
+    island = f'<script type="application/json" id="heroStories">{payload}</script>'
+    idx = idx[:da + len(HERO_DATA_OPEN)] + "\n" + island + "\n" + idx[db:]
+    print(f"hero: {len(cands)} candidates · lead {lead['id']}")
+    return idx
+
+
 NAVER_VERIFICATION = '<meta name="naver-site-verification" content="3dda8648f768c88a477e0ca9cb12a982b6ed4b07">'
 
 
@@ -916,6 +1055,12 @@ def build_english(korean_stories):
     Runs on every build, so the daily publish job regenerates the English
     edition too and can never leave a stale or prematurely published page.
     """
+    if not EN_PUBLISHED:
+        out_dir = os.path.join(ROOT, "en")
+        if os.path.isdir(out_dir):          # 승인 전: 남아 있는 영문 페이지를 지운다(404)
+            shutil.rmtree(out_dir)
+            print("english edition held back — en/ removed")
+        return []
     if not EN_STORIES:
         return []
     pub = {s["id"]: s for s in korean_stories}
@@ -1061,6 +1206,8 @@ def main():
     # masthead keeps one honest label instead of a fixed issue date
     idx = re.sub(r'<p class="masthead__issue num">[^<]*</p>',
                  f'<p class="masthead__issue num">{MASTHEAD}</p>', idx)
+    # hero: 표지 카드의 서버 기본값(최근 발행작)과 회전 후보 목록
+    idx = build_hero(idx, stories)
     idx = ensure_naver_verification(idx)
 
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(idx)
@@ -1086,18 +1233,19 @@ def main():
         urls.append(f'<url><loc>{loc}</loc><lastmod>{s.get("date", TODAY)}</lastmod>'
                     f'<changefreq>monthly</changefreq><priority>0.9</priority>{link}</url>')
     for p in ("about", "contact", "privacy", "terms"):
-        link = alts(SITE + "/about", SITE + "/en/about") if p == "about" else ""
+        link = alts(SITE + "/about", SITE + "/en/about") if (p == "about" and en_live) else ""
         urls.append(f'<url><loc>{SITE}/{p}</loc><lastmod>{TODAY}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority>{link}</url>')
-    # English edition
-    urls.append(f'<url><loc>{SITE}/en/</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>'
-                f'{alts(SITE + "/", SITE + "/en/")}</url>')
-    for s in en_live:
-        loc = SITE + en_url(s["id"])
-        ko = SITE + s["ko_url"]
-        urls.append(f'<url><loc>{loc}</loc><lastmod>{s.get("date", TODAY)}</lastmod>'
-                    f'<changefreq>monthly</changefreq><priority>0.8</priority>{alts(ko, loc)}</url>')
-    urls.append(f'<url><loc>{SITE}/en/about</loc><lastmod>{TODAY}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority>'
-                f'{alts(SITE + "/about", SITE + "/en/about")}</url>')
+    # English edition (승인 전에는 en_live가 비어 있어 한 줄도 들어가지 않는다)
+    if en_live:
+        urls.append(f'<url><loc>{SITE}/en/</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>'
+                    f'{alts(SITE + "/", SITE + "/en/")}</url>')
+        for s in en_live:
+            loc = SITE + en_url(s["id"])
+            ko = SITE + s["ko_url"]
+            urls.append(f'<url><loc>{loc}</loc><lastmod>{s.get("date", TODAY)}</lastmod>'
+                        f'<changefreq>monthly</changefreq><priority>0.8</priority>{alts(ko, loc)}</url>')
+        urls.append(f'<url><loc>{SITE}/en/about</loc><lastmod>{TODAY}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority>'
+                    f'{alts(SITE + "/about", SITE + "/en/about")}</url>')
     sm = ('<?xml version="1.0" encoding="UTF-8"?>\n'
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n  ' + "\n  ".join(urls) + "\n</urlset>\n")

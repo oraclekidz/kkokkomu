@@ -896,6 +896,21 @@ hr {
   margin-inline: auto;
 }
 
+/* 표지 도면 — 이야기마다 가로·세로 비율이 달라서(정사각·세로 장정·가로 도면),
+   그림 높이가 한 화면을 넘지 않게 상자를 지킨다. 비율은 그대로 두고 줄이기만 한다. */
+.hero .plate.plate--real .plate__img {
+  width: auto;
+  max-width: 100%;
+  max-height: min(58vh, 560px);
+  margin-inline: auto;
+}
+
+@media (max-width: 720px) {
+  .hero .plate.plate--real .plate__img {
+    max-height: 54vh;
+  }
+}
+
 .plate__corner {
   position: absolute;
   width: 11px;
@@ -957,6 +972,12 @@ hr {
   display: flex;
   justify-content: space-between;
   gap: 12px;
+}
+
+/* 출처 표기는 한 줄로 — 긴 설명에 밀려 'Google Patents 원문 / 도면'으로 끊기지 않게 */
+.plate__cap > span:last-child {
+  flex: 0 0 auto;
+  white-space: nowrap;
 }
 
 /* hero index strip */

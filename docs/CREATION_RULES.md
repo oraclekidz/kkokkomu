@@ -98,6 +98,14 @@ python3 tools/nofig_dossier.py                   # 미출원 편 기록 카드(S
 
 ---
 
+## 5-1. 홈의 표지 이야기(히어로)
+
+- 홈의 표지 카드는 **접속할 때마다 다른 이야기로 바뀝니다.** 자바스크립트(`assets/hero-rotate.js`)가 `index.html` 안의 `#heroStories` 목록에서 지난번과 다른 한 편을 골라 제목·요약·특허번호·날짜·도면·링크를 채웁니다. 같은 탭에서 연달아 열면 같은 편이 다시 나오지 않습니다.
+- **`index.html`의 히어로 부분은 손으로 고치지 않습니다.** `<!-- hero:auto:start -->`와 `<!-- hero:auto:end -->` 사이, 그리고 `<!-- hero:data:start -->`와 `<!-- hero:data:end -->` 사이는 빌드가 매번 다시 씁니다. 서버가 그려 두는 기본값은 **가장 최근에 발행한 편**이고, 회전 후보는 발행된 편 전체입니다(도면 파일이 실제로 있는 편만).
+- 그래서 새 편을 발행하면 그날 저녁 자동 빌드가 후보 목록에 자동으로 넣습니다. 목록을 따로 관리하지 않습니다.
+
+---
+
 ## 6. 적용 이력
 
 | 편 | 경우 | 그림 | 적용일 |
@@ -125,6 +133,7 @@ python3 tools/nofig_dossier.py                   # 미출원 편 기록 카드(S
 
 ## 7. 영문판(/en/)
 
+- **지금은 보류 상태입니다.** `tools/build_site.py`의 `EN_PUBLISHED`는 환경변수 `KKOKKOMU_EN`을 읽고 기본값이 `0`입니다. `0`이면 `en/` 폴더를 만들지 않고, 남아 있던 `en/` 파일도 지우며, 사이트맵과 `hreflang`에도 한 줄도 넣지 않습니다. 애드센스 승인 뒤 `KKOKKOMU_EN=1 python3 tools/build_site.py`로 다시 켭니다.
 - 영문판은 **손으로 고치지 않습니다.** 원고는 `tools/en/en_stories.py`, 페이지 껍데기는 `tools/en/en_page_template.html`·`en_home_template.html`·`en_about_template.html`에 있고, `python3 tools/build_site.py`가 `en/index.html`·`en/about.html`·`en/stories/{id}.html`을 매번 다시 만듭니다.
 - 영문판은 **한국어 원문이 이미 공개된 편만** 빌드합니다. `en_stories.py`에 미래 편을 넣어도 한국어 발행일 전에는 페이지가 만들어지지 않고, 이미 있던 파일은 지워집니다.
 - 새 영문 편을 추가하려면 ① 한국어편을 먼저 발행하고 ② `tools/en/en_stories.py`에 같은 `id`로 항목을 넣고 ③ `build_site.py`를 실행합니다. 특허번호와 한국어 주소는 한국어 원고에서 자동으로 가져옵니다.
