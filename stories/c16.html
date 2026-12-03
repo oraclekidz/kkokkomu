@@ -456,6 +456,35 @@
               </li>
             </ol>
           </div>
+
+          <aside class="guess" aria-labelledby="guessQ">
+            <div class="guess__inner">
+              <p class="guess__label"><span>잠깐, 추측해 보세요</span><span>Spoiler</span></p>
+              <h3 class="guess__q" id="guessQ">에어백을 하나가 아니라 여러 개로 나누고 모양을 맞물리게 한 이유는?</h3>
+              <div class="guess__options" data-guess>
+                <button class="guess__opt" type="button" data-correct="true">
+                  <span class="guess__opt-key" aria-hidden="true">A</span>
+                  <span>사람이 에어백에 닿은 뒤 미끄러져 두 개 사이의 틈으로 빠져나가는 것을 막으려고</span>
+                </button>
+                <button class="guess__opt" type="button" data-correct="false">
+                  <span class="guess__opt-key" aria-hidden="true">B</span>
+                  <span>여러 개로 나누면 에어백 하나를 만들 때보다 재료가 적게 들기 때문에</span>
+                </button>
+                <button class="guess__opt" type="button" data-correct="false">
+                  <span class="guess__opt-key" aria-hidden="true">C</span>
+                  <span>차의 색에 맞춰 에어백 개수를 바꿔 달 수 있게 하려고</span>
+                </button>
+              </div>
+              <div class="guess__result" id="guessResult" aria-live="polite">
+                <div>
+                  <div class="guess__answer">
+                    <p class="guess__status" data-guess-state="right"><svg aria-hidden="true"><use href="#i-check"/></svg><span data-guess-status>정답입니다</span></p>
+                    <p data-guess-text>정답은 <b>A</b>. 청구항 1은 에어백들이 서로 맞물리고 겹치고 접촉하도록 배치된다고 적는다. 사람은 벨트로 고정돼 있지 않으니, 빠져나갈 경로를 형상으로 막는 것이 목적이다.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
         </section>
 
 

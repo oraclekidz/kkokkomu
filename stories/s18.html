@@ -456,6 +456,35 @@
               </li>
             </ol>
           </div>
+
+          <aside class="guess" aria-labelledby="guessQ">
+            <div class="guess__inner">
+              <p class="guess__label"><span>잠깐, 추측해 보세요</span><span>Spoiler</span></p>
+              <h3 class="guess__q" id="guessQ">이 힌지가 회전축을 하나가 아니라 두 개 두는 까닭은?</h3>
+              <div class="guess__options" data-guess>
+                <button class="guess__opt" type="button" data-correct="true">
+                  <span class="guess__opt-key" aria-hidden="true">A</span>
+                  <span>두 축이 나란히 떨어져 있어야 화면이 한 점이 아니라 반원으로 감아 돈다</span>
+                </button>
+                <button class="guess__opt" type="button" data-correct="false">
+                  <span class="guess__opt-key" aria-hidden="true">B</span>
+                  <span>축을 둘로 나누면 접을 때 드는 힘이 절반으로 줄어든다</span>
+                </button>
+                <button class="guess__opt" type="button" data-correct="false">
+                  <span class="guess__opt-key" aria-hidden="true">C</span>
+                  <span>두 축이 서로 반대로 돌아 화면이 바깥으로 펼쳐진다</span>
+                </button>
+              </div>
+              <div class="guess__result" id="guessResult" aria-live="polite">
+                <div>
+                  <div class="guess__answer">
+                    <p class="guess__status" data-guess-state="right"><svg aria-hidden="true"><use href="#i-check"/></svg><span data-guess-status>정답입니다</span></p>
+                    <p data-guess-text>정답은 <b>A</b>. 청구항 1은 두 하우징이 각각 제1축과, 그와 나란한 제2축을 중심으로 돈다고 적는다. 두 축 사이에 곡률 반경만 한 공간이 남고, 화면은 그 틈을 감아 돈다. 종이처럼 한 점에서 접으면 그 선에서 픽셀이 죽는다.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
         </section>
 
 
