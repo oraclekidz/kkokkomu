@@ -387,8 +387,9 @@
         <section class="act">
           <div class="act__label"><span class="act__no">Act 02</span><span class="act__rule" aria-hidden="true"></span></div>
           <h2 class="act__title">도면 다섯 장짜리 특허</h2>
-          <p>1998년 1월 9일, 페이지는 이 방법을 특허로 출원한다. 출원서에는 ‘링크된 데이터베이스’라는 일반적인 표현이 쓰였다. 웹만이 아니라, 인용으로 연결된 논문, 링크로 연결된 어떤 데이터베이스에도 적용되는 방법이라는 뜻이었다. 특허는 2001년 9월 4일 등록됐고, 권리자는 스탠퍼드대학교였다. 대학원생이 학교 연구실에서 만든 발명이었기 때문이다.</p>
-          <p>청구항은 ‘노드의 순위를 계산하는 단계’를 규정한다. 다른 노드에서 이 노드로 향하는 링크의 수와, 그 링크를 보낸 노드의 순위를 함께 반영해 순위를 갱신하는 절차다. 특허 도면의 FIG. 1이 정확히 그 구조를 보여준다. B와 C가 A를 가리키고, A의 순위는 B와 C의 순위로 정해진다. 검색 알고리즘의 핵심이 이 한 장에 담겨 있다.</p>
+          <p>1998년 1월 9일, 페이지는 이 방법을 특허로 출원한다. 출원서에는 ‘링크된 데이터베이스’라는 일반적인 표현이 쓰였다. 웹만이 아니라, 인용으로 연결된 논문, 링크로 연결된 어떤 데이터베이스에도 적용되는 방법이라는 뜻이었다. 우선권은 1997년 1월 10일의 가출원까지 거슬러 올라가고, 명세서에는 미국과학재단의 지원(IRI-9411306-4)을 받았다는 문장과 ‘정부는 이 발명에 권리를 가진다’는 단서가 붙어 있다. 특허는 2001년 9월 4일 등록됐고, 권리자는 스탠퍼드대학교였다.</p>
+          <p>청구항은 스물아홉 개다. 첫 항은 ‘링크된 문서들에 점수를 매기는 컴퓨터 구현 방법’으로, 문서를 받아 링크를 보낸 문서의 점수에 따라 점수를 매기고 그 점수대로 문서를 처리하는 세 단계를 적는다. 넷째 항은 그 점수를 URL·호스트·도메인·저자·기관·마지막 갱신 시각으로 가중할 수 있다고 덧붙인다. 도면의 FIG. 1은 B와 C가 A를 가리키는 세 문서를 보여주고, FIG. 3은 순위를 계산하는 순서도를 담고 있다. 검색 알고리즘의 핵심이 다섯 장에 담겨 있다.</p>
+          <p>명세서는 계산의 감각도 남겼다. 임의의 페이지로 건너뛸 확률은 0.1 정도로 잡고, 문서가 수백만 개일 때는 방정식을 풀지 않고 초기값을 모두 같게 둔 뒤 반복 계산한다. 수렴에는 보통 100번 남짓의 반복이 걸린다. 순위가 자릿수 단위로 벌어지기 때문에, 가장 낮은 문서를 0으로 두고 자릿수마다 1씩 올리는 로그 순위도 함께 적어 두었다.</p>
 
           <div class="timeline">
             <div class="timeline__head">
@@ -405,10 +406,18 @@
                 </div>
               </li>
               <li class="timeline__item">
+                <div class="timeline__year">1997<small>PROVISIONAL</small></div>
+                <div class="timeline__dot" aria-hidden="true"><i></i></div>
+                <div class="timeline__body">
+                  <h4>1월 10일, 가출원</h4>
+                  <p>특허의 우선권이 되는 첫 문서.</p>
+                </div>
+              </li>
+              <li class="timeline__item">
                 <div class="timeline__year">1998<small>FILED</small></div>
                 <div class="timeline__dot" aria-hidden="true"><i></i></div>
                 <div class="timeline__body">
-                  <h4>1월 9일, 특허 출원</h4>
+                  <h4>1월 9일, 정식 출원</h4>
                   <p>‘링크된 데이터베이스에서 노드 순위 매기기’. 권리자는 스탠퍼드.</p>
                 </div>
               </li>
@@ -425,7 +434,7 @@
                 <div class="timeline__dot" aria-hidden="true"><i></i></div>
                 <div class="timeline__body">
                   <h4>9월 4일, US 6,285,999 등록</h4>
-                  <p>페이지랭크가 법으로 보호받는 방법이 된다.</p>
+                  <p>청구항 29개. 페이지랭크가 법으로 보호받는 방법이 된다.</p>
                 </div>
               </li>
               <li class="timeline__item">
@@ -444,7 +453,15 @@
           <div class="act__label"><span class="act__no">Act 03</span><span class="act__rule" aria-hidden="true"></span></div>
           <h2 class="act__title">특허는 검색의 전부가 아니었다</h2>
           <p>페이지랭크는 구글을 만들었지만, 구글을 지킨 것은 페이지랭크만이 아니었다. 검색 결과의 품질은 크롤링의 범위, 색인의 크기, 응답 속도, 스팸을 걸러내는 규칙이 함께 만들었다. 경쟁사들도 링크 기반 순위를 곧 따라 했다. 특허는 ‘좋은 순위’를 독점했지만, ‘좋은 검색’을 독점하지는 못했다.</p>
-          <p>그래도 이 특허가 남긴 것은 크다. 대학 연구실의 아이디어가 회사의 기초가 되는 경로를 보여줬고, 대학이 특허를 어떻게 활용할 수 있는지의 사례가 됐다. 스탠퍼드는 이 특허를 구글에 독점 라이선스했고, 그 대가로 받은 지분을 2005년에 팔았다. 특허 한 장이 대학의 연구 기금이 된 것이다.</p>
+          <p>대학이 특허를 다루는 방식도 이 문서에서 드러난다. 권리자는 연구실이 아니라 스탠퍼드였고, 회사는 그 권리를 독점 라이선스로 받았다. 대학은 연구비와 특허 비용을 대신 부담한 셈이고, 회사는 그 대가로 지분을 주었다. 특허 발명자 칸에는 페이지 한 사람의 이름만 있다. 같은 방법을 설명한 논문은 두 사람의 이름으로 나왔지만, 특허의 권리는 그렇게 정리됐다.</p>
+          <p>이 특허는 2018년 1월 9일 만료됐다. 20년이 지난 지금, 링크를 추천서로 읽는 방법은 누구나 쓸 수 있다. 남은 것은 방법이 아니라 그 방법을 먼저 제품으로 옮긴 회사의 속도였다. 특허는 문장이 끝나면 사라지고, 그 문장을 시장으로 옮긴 시간은 남는다.</p>
+
+          <aside class="tipbox">
+            <p class="tipbox__label"><svg aria-hidden="true"><use href="#i-book"/></svg>용어 팁</p>
+            <h3>랜덤 서퍼와 감쇠 계수</h3>
+            <p>페이지랭크를 설명할 때 자주 나오는 것이 ‘무작위로 링크를 따라가는 사람’이다. 이 사람은 링크를 따라가다가, 가끔은 아무 링크나 눌러 전혀 다른 페이지로 건너뛴다. 그 건너뛸 확률이 0.1 남짓이라는 뜻에서 ‘감쇠 계수’라는 말이 나왔다.</p>
+            <p>이 확률이 없으면 링크가 없는 페이지는 순위를 받지 못하고, 서로를 가리키는 몇 개의 페이지가 순위를 독차지한다. 건너뛸 확률은 계산이 막히지 않게 만드는 장치이자, 새로 생긴 페이지에 기회를 주는 장치다.</p>
+          </aside>
 
           <aside class="guess" aria-labelledby="guessQ">
             <div class="guess__inner">
@@ -487,7 +504,7 @@
         <section class="sources" aria-labelledby="sourcesTitle">
           <h2 id="sourcesTitle">사료</h2>
           <ul>
-            <li><a href="https://patents.google.com/patent/US6285999B1/en" target="_blank" rel="noopener">US 6,285,999 「Method for node ranking in a linked database」</a> — 출원 1998. 1. 9 / 등록 2001. 9. 4, Lawrence Page, 스탠퍼드대학교</li>
+            <li><a href="https://patents.google.com/patent/US6285999B1/en" target="_blank" rel="noopener">US 6,285,999 「Method for node ranking in a linked database」</a> — 출원 1998. 1. 9 / 등록 2001. 9. 4, Lawrence Page, 스탠퍼드대학교, 청구항 29개</li>
             <li><a href="http://ilpubs.stanford.edu:8090/422/" target="_blank" rel="noopener">Lawrence Page et al., “The PageRank Citation Ranking” (1998)</a> — 페이지랭크의 원 논문</li>
             <li><a href="https://news.stanford.edu/2012/02/09/google-patent-020912/" target="_blank" rel="noopener">Stanford News, 페이지랭크 라이선스와 지분 매각</a> — 스탠퍼드의 구글 지분과 2005년 매각</li>
           </ul>
