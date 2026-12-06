@@ -182,7 +182,7 @@ STORIES = [
  "fig": {"img": "us6469-fig1.png", "tag": "FIG. 1", "left": "BUOYING VESSELS",
          "alt": "US 6,469 「Buoying vessels over shoals」 제1도 — 배의 양 옆에 공기 주머니를 펼친 상태의 측면과, 수직 축·로프로 그것을 조작하는 구조를 그린 특허 원문 도면.",
          "cap": "US 6,469 「Buoying vessels over shoals」 — FIG. 1 (1849). 배 양옆의 주머니(A)를 수직 축(D)으로 물속에 밀어 넣어 펼치면 배가 떠오른다.",
-         "w": 817, "h": 1540, "cardcap": "US 6,469 · Buoying vessels"},
+         "w": 817, "h": 1400, "cardcap": "US 6,469 · Buoying vessels"},
  "lede": "1849년 5월 22일 등록된 6,469번 특허의 제목은 「Buoying vessels over shoals」— ‘모래톱 위로 배를 띄우는 방법’이다. 발명자는 에이브러햄 링컨, 당시 일리노이주 스프링필드의 변호사. 도면에는 배 한 척과, 배 양옆에 펼쳐진 커다란 공기 주머니, 그리고 그것을 조작하는 수직 축과 로프가 그려져 있다.",
  "acts": [
   {"no": "01", "title": "강에서 배운 것",

@@ -17,7 +17,7 @@ STORIES = [
  "fig": {"img": "us5425497-fig4.png", "tag": "FIG. 04", "left": "CUP HOLDER",
          "alt": "US 5,425,497 「Cup holder」 제4도 — 요철이 배열된 슬리브 표면을 펼쳐 놓고, 흘린 액체가 요철 사이로 흐르는 모습을 그린 특허 원문 도면.",
          "cap": "US 5,425,497 「Cup holder」 — FIG. 4 (1995). 요철 사이로 흘러내리는 액체의 경로를 그린 원문 도면.",
-         "w": 1147, "h": 835, "cardcap": "US 5,425,497 · Cup holder"},
+         "w": 1147, "h": 821, "cardcap": "US 5,425,497 · Cup holder"},
  "acts": [], "sources": [], "tail": ["", ""],
 },
 {
@@ -210,7 +210,7 @@ STORIES = [
  "fig": {"img": "us8046721-fig4.png", "tag": "FIG. 4A · 4B", "left": "UNLOCK IMAGE",
          "alt": "US 8,046,721 「Unlocking a device by performing gestures on an unlock image」 제4A·4B도 — 잠금 화면에서 손가락을 옮겨 잠금을 해제하는 두 상태를 그린 특허 원문 도면.",
          "cap": "US 8,046,721 — FIG. 4A·4B (2011). 잠금 이미지(402)를 따라 손가락을 옮기면(404) 잠금이 풀린다. 4A와 4B는 미는 방향의 두 가지 예를 보여준다.",
-         "w": 988, "h": 1400, "cardcap": "US 8,046,721 · Slide to unlock"},
+         "w": 988, "h": 1500, "cardcap": "US 8,046,721 · Slide to unlock"},
  "lede": "2011년 10월 25일, 애플은 8,046,721번 특허를 받았다. 제목은 「Unlocking a device by performing gestures on an unlock image」— ‘잠금 이미지 위에서 제스처를 하여 기기의 잠금을 해제하는 방법’. 발명자는 임란 차우드리, 바스 오딩, 프레디 안주레스, 마르셀 반 오스. 2007년 1월 샌프란시스코 무대에서 보여준 그 동작이, 4년 뒤 문서가 됐다.",
  "acts": [
   {"no": "01", "title": "주머니 속 오작동을 막는 방법",

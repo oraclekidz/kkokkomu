@@ -284,6 +284,7 @@ STORIES = [
  "quote": ("회사가 지키려 한 것은 그릇이 아니라 유리의 배합비였다.", "— 라라시스터"),
  "sources": [
    ("US 1,304,623 A 「Glass」 전문", "https://patents.google.com/patent/US1304623A/en", "원출원 1915. 6. 24 / 분할출원 1916. 9. 18 / 등록 1919. 5. 27, Eugene C. Sullivan·William C. Taylor, Corning Glass Works, No Drawing"),
+   ("US 1,304,622 A 「Heating vessel」 전문", "https://patents.google.com/patent/US1304622A/en", "1919. 5. 27 등록, Eugene C. Sullivan·William C. Taylor, Corning Glass Works, 도면 없음(No Drawing). 파이렉스 첫 제품인 파이 접시 쪽 특허"),
    ("Corning Museum of Glass, 「The Beginning of Pyrex」", "https://pyrex.cmog.org/content/beginning-pyrex", "노넥스와 신호등, 베시 리틀턴의 배터리 항아리, 설리번·테일러의 특허, 이름의 유래, 가정학 교사의 시험"),
    ("Smithsonian Magazine, 「How Pyrex Reinvented Glass For a New Age」 (2015. 6. 5)", "https://www.smithsonianmag.com/innovation/how-pyrex-reinvented-glass-new-age-180955513/", "1913년 코닝 합류, 1914년의 캐서롤, 1915년 출시, 1936년 특허 만료와 배합 전환"),
    ("Smithsonian Magazine·USPTO, 「The Patents Behind Pumpkin Pie」 (2018. 11. 21)", "https://www.smithsonianmag.com/sponsored/patents-behind-pumpkin-pie-180970857/", "1915. 6. 24 출원, 1919. 5. 27 두 특허(1,304,622·1,304,623), 상표 115,846, 첫 4년 400만 개")]
