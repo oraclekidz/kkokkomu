@@ -140,5 +140,145 @@
   "story_fig": "FIG. 1",
   "max_long": 1400,
   "rotate": -90
+ },
+ {
+  "story": "c100",
+  "patent": "US1975128A",
+  "page": 1,
+  "box": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "file": "us1975128-fig13.png",
+  "story_fig": "FIG. 1~3",
+  "max_long": 1400
+ },
+ {
+  "story": "c101",
+  "patent": "US195603A",
+  "page": 1,
+  "box": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "file": "us195603-fig15.png",
+  "story_fig": "FIG. 1~5",
+  "max_long": 1400
+ },
+ {
+  "story": "c102",
+  "patent": "US161112A",
+  "page": 1,
+  "box": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "file": "us161112-fig16.png",
+  "story_fig": "FIG. 1~6",
+  "max_long": 1400
+ },
+ {
+  "story": "c103",
+  "patent": "US259054A",
+  "page": 1,
+  "box": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "file": "us259054-fig14.png",
+  "story_fig": "FIG. 1~4",
+  "max_long": 1400
+ },
+ {
+  "story": "c104",
+  "patent": "US220925A",
+  "page": 1,
+  "box": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "file": "us220925-fig1.png",
+  "story_fig": "FIG. 1",
+  "max_long": 1400
+ },
+ {
+  "story": "s100",
+  "patent": "USX9430I1",
+  "page": 1,
+  "box": [
+   0.035,
+   0.1,
+   0.8,
+   0.89
+  ],
+  "file": "us9430x-fig1.png",
+  "story_fig": "FIG. 1~4",
+  "max_long": 1400
+ },
+ {
+  "story": "s101",
+  "patent": "US2741146A",
+  "page": 1,
+  "box": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "file": "us2741146-fig15.png",
+  "story_fig": "FIG. 1~5",
+  "max_long": 1400
+ },
+ {
+  "story": "s102",
+  "patent": "US2620061A",
+  "page": 1,
+  "box": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "file": "us2620061-fig13.png",
+  "story_fig": "FIG. 1~3",
+  "max_long": 1400
+ },
+ {
+  "story": "s103",
+  "patent": "US774250A",
+  "page": 1,
+  "box": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "file": "us774250-fig16.png",
+  "story_fig": "FIG. 1~6",
+  "max_long": 1400
+ },
+ {
+  "story": "s104",
+  "patent": "US1113371A",
+  "page": 1,
+  "box": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "file": "us1113371-fig14.png",
+  "story_fig": "FIG. 1~4",
+  "max_long": 1400
  }
 ]
