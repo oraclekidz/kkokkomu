@@ -86,7 +86,7 @@ STORIES = [
  "deck": "1871년 12월 19일 등록된 미국 특허 122,023의 이름은 「Improvement in paper for packing」—‘포장용 종이의 개량’이다. 발명자는 뉴욕의 앨버트 L. 존스. 청구항은 한 줄이다.",
  "excerpt": "종이에 골을 넣으면 종이 한 겹이 여러 겹의 완충재가 된다. 유리병과 유리 등잔을 싸는 값싼 재료로 시작해, 오늘날 모든 택배 상자의 몸이 되었다.",
  "patent": "US 122,023", "ptitle": "Improvement in paper for packing",
- "inventor": "Albert L. Jones", "filed": "1871. 11. 1", "granted": "1871. 12. 19", "minutes": 7,
+ "inventor": "Albert L. Jones", "filed": "—", "granted": "1871. 12. 19", "minutes": 7,
  "date": "2027-06-04",
  "desc": "골판지의 원문, US 122,023. 종이에 골을 넣어 만든 완충 포장재와, 그것으로 만든 포장 상자와 병 포장 원통의 구조.",
  "ogdesc": "골이 진 종이로 유리병을 감싼 단면과, 골판지로 만든 상자와 병 포장 원통을 그린 도면.",
@@ -133,7 +133,7 @@ STORIES = [
  "sources": [
   ["US 122,023 「Improvement in paper for packing」 전문",
    "https://patents.google.com/patent/US122023A/en",
-   "등록 1871. 12. 19, Albert L. Jones(New York, N.Y.), 청구항 1개, 도면 1장 3도, 출원 1871. 11. 1"],
+   "등록 1871. 12. 19, Albert L. Jones(New York, N.Y.), 청구항 1개, 도면 1장 3도(명세서 서명 1871. 11. 1)"],
   ["Wikipedia, 「Corrugated fiberboard」",
    "https://en.wikipedia.org/wiki/Corrugated_fiberboard",
    "1856년 영국 모자 안감 특허, 1871년 존스의 단면 골판지, 1874년 스미스의 기계와 롱의 양면 골판지, 1890년 가이어의 접이식 종이 상자, 1950년대 농산물 유통"]
