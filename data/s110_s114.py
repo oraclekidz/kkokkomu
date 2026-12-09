@@ -86,7 +86,7 @@ STORIES = [
  "crumb": "레더맨",
  "title": "주머니에 접어 넣은 공구함",
  "short": "레더맨",
- "deck": "1978년 7월 13일 접수되어 1980년 12월 16일 등록된 미국 특허 4,238,862의 이름은 「Pocket multiple tool」—‘주머니용 복합 공구’다. 발명자는 오리건 포틀랜드의 티머시 S. 레더맨. 청구항은 23개, 도면은 17장이다.",
+ "deck": "1978년 7월 13일 접수되어 1980년 12월 16일 등록된 미국 특허 4,238,862의 이름은 「Pocket multiple tool」—‘주머니용 복합 공구’다. 발명자는 오리건 포틀랜드의 티머시 S. 레더맨. 청구항은 23개, 도면은 17도다.",
  "excerpt": "펜치의 손잡이 두 개가 접히면 공구 전체를 감싸는 상자가 된다. 손잡이를 열면 펜치가 되고, 손잡이 안에서 칼과 드라이버가 나온다. 공구함을 주머니 크기로 접은 셈이다.",
  "patent": "US 4,238,862", "ptitle": "Pocket multiple tool",
  "inventor": "Timothy S. Leatherman", "filed": "1978. 7. 13", "granted": "1980. 12. 16", "minutes": 9,
@@ -135,7 +135,7 @@ STORIES = [
  "sources": [
   ["US 4,238,862 「Pocket multiple tool」 전문",
    "https://patents.google.com/patent/US4238862A/en",
-   "접수 1978. 7. 13(일련번호 924,180), 등록 1980. 12. 16, Timothy S. Leatherman(Portland, Oreg.), 청구항 23개, 도면 17장"],
+   "접수 1978. 7. 13(일련번호 924,180), 등록 1980. 12. 16, Timothy S. Leatherman(Portland, Oreg.), 청구항 23개, 도면 3장 17도"],
   ["Wikipedia, 「Leatherman」",
    "https://en.wikipedia.org/wiki/Leatherman",
    "1975년 유럽·중동 여행과 300달러짜리 피아트 600, 1978년 출원, 1980년 특허, 1983년 회사 설립과 PST, 1984년 3만 개 판매, 2001년 매출 1억 달러"]
