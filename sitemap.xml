@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://rarasister.com/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://rarasister.com/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://rarasister.com/story</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://rarasister.com/stories/s2</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://rarasister.com/stories/s3</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
@@ -27,6 +27,7 @@
   <url><loc>https://rarasister.com/stories/s24</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://rarasister.com/stories/s25</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://rarasister.com/stories/s26</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://rarasister.com/stories/s27</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://rarasister.com/stories/c1</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://rarasister.com/stories/c2</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://rarasister.com/stories/c3</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
@@ -49,8 +50,8 @@
   <url><loc>https://rarasister.com/stories/c20</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://rarasister.com/stories/c21</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://rarasister.com/stories/c22</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://rarasister.com/about</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://rarasister.com/contact</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://rarasister.com/privacy</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://rarasister.com/terms</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://rarasister.com/about</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://rarasister.com/contact</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://rarasister.com/privacy</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://rarasister.com/terms</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
 </urlset>
