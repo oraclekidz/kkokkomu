@@ -1,0 +1,139 @@
+[
+ {
+  "story": "s135",
+  "patent": "US381968",
+  "page": 3,
+  "box": [
+   0.1,
+   0.195,
+   0.83,
+   0.55
+  ],
+  "file": "us381968-motor-fig13.png",
+  "max_long": 1500
+ },
+ {
+  "story": "s136",
+  "patent": "US395781",
+  "page": 1,
+  "box": [
+   0.09,
+   0.195,
+   0.8,
+   0.865
+  ],
+  "file": "us395781-card-fig12.png",
+  "max_long": 1500,
+  "inset": [
+   0,
+   0,
+   0,
+   0.02
+  ]
+ },
+ {
+  "story": "s137",
+  "patent": "US3530615",
+  "page": 1,
+  "box": [
+   0.12,
+   0.215,
+   0.865,
+   0.5
+  ],
+  "file": "us3530615-lite-fig12.png",
+  "max_long": 1500
+ },
+ {
+  "story": "s138",
+  "patent": "US1066809",
+  "page": 1,
+  "box": [
+   0.095,
+   0.195,
+   0.785,
+   0.8
+  ],
+  "file": "us1066809-girder-fig135.png",
+  "max_long": 1500
+ },
+ {
+  "story": "s139",
+  "patent": "US408681",
+  "page": 1,
+  "box": [
+   0.205,
+   0.163,
+   0.695,
+   0.617
+  ],
+  "file": "us408681-sled-fig123.png",
+  "max_long": 1500
+ },
+ {
+  "story": "c135",
+  "patent": "US489238",
+  "page": 1,
+  "box": [
+   0.115,
+   0.19,
+   0.762,
+   0.786
+  ],
+  "file": "us489238-wheel-fig1.png",
+  "max_long": 1500
+ },
+ {
+  "story": "c136",
+  "patent": "US3585356",
+  "page": 2,
+  "box": [
+   0.113,
+   0.148,
+   0.9,
+   0.862
+  ],
+  "file": "us3585356-bed-fig13.png",
+  "max_long": 1500
+ },
+ {
+  "story": "c137",
+  "patent": "US3487800",
+  "page": 1,
+  "box": [
+   0.11,
+   0.33,
+   0.63,
+   0.875
+  ],
+  "file": "us3487800-board-fig1.png",
+  "max_long": 1500
+ },
+ {
+  "story": "c138",
+  "patent": "US3363716",
+  "page": 1,
+  "box": [
+   0.14,
+   0.245,
+   0.8,
+   0.56
+  ],
+  "file": "us3363716-cushion-fig1.png",
+  "max_long": 1500
+ },
+ {
+  "story": "c139",
+  "patent": "US3023022",
+  "page": 1,
+  "box": [
+   0.085,
+   0.178,
+   0.472,
+   0.482
+  ],
+  "rotate": -90,
+  "file": "us3023022-coaster-fig1.png",
+  "max_long": 1500
+ }
+]
