@@ -389,9 +389,9 @@ STORIES = [
   ["USPTO 공개특허 원문 PDF(US 4,750)",
    "https://patentimages.storage.googleapis.com/pdfs/US4750.pdf",
    "Sheet 1~3. FIG. 1 정면, FIG. 2 측면, FIG. 3 평면, FIG. 5 이송판, FIG. 6~9 실 잡기 부품, 명세서의 시침질 불필요 서술"],
-  ["미국 특허청 원문 서지(US 4,750)",
-   "https://patents.google.com/patent/US4750A/en",
-   "발명자·등록일·청구항 수. 1846년 문서로 도면과 명세서가 함께 스캔되어 있음"]
+  ["재봉틀 역사 자료, 「Elias Howe and the Sewing Machine」",
+   "https://en.wikipedia.org/wiki/Elias_Howe",
+   "1846. 9. 10 미국 특허 4,750, 굽은 바늘과 북을 쓰는 잠금땀, 이후 특허 소송과 로열티"]
  ],
  "tail": [
   "두 실이 만나 매듭이 되는 순서였다. 이 열 편으로 2027년 여름의 연재가 한 번 끊긴다.",
