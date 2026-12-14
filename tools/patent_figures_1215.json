@@ -1,0 +1,148 @@
+[
+ {
+  "story": "s145",
+  "patent": "USD180443",
+  "page": 1,
+  "box": [
+   0.3,
+   0.2175,
+   0.735,
+   0.396
+  ],
+  "file": "usd180443-fig1.png",
+  "story_fig": "FIG. 1",
+  "max_long": 1300
+ },
+ {
+  "story": "s146",
+  "patent": "US1652553",
+  "page": 1,
+  "box": [
+   0.19,
+   0.195,
+   0.94,
+   0.58
+  ],
+  "file": "us1652553-fig1.png",
+  "story_fig": "FIG. 1",
+  "max_long": 1500
+ },
+ {
+  "story": "s147",
+  "patent": "US637197",
+  "page": 1,
+  "box": [
+   0.15,
+   0.212,
+   0.945,
+   0.797
+  ],
+  "file": "us637197-fig12.png",
+  "story_fig": "FIG. 1·2",
+  "max_long": 1400,
+  "inset": [
+   0.012,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "story": "s148",
+  "patent": "US1266766",
+  "page": 1,
+  "box": [
+   0.24,
+   0.46,
+   0.81,
+   0.76
+  ],
+  "file": "us1266766-fig1.png",
+  "story_fig": "FIG. 1",
+  "max_long": 1400
+ },
+ {
+  "story": "s149",
+  "patent": "US2450436",
+  "page": 1,
+  "box": [
+   0.18,
+   0.27,
+   0.71,
+   0.75
+  ],
+  "file": "us2450436-fig1.png",
+  "story_fig": "FIG",
+  "max_long": 1400
+ },
+ {
+  "story": "c145",
+  "patent": "US1675599",
+  "page": 2,
+  "box": [
+   0.085,
+   0.243,
+   0.805,
+   0.818
+  ],
+  "file": "us1675599-fig3.png",
+  "story_fig": "FIG. 3~6",
+  "max_long": 1450
+ },
+ {
+  "story": "c146",
+  "patent": "US65804",
+  "page": 1,
+  "box": [
+   0.095,
+   0.214,
+   0.76,
+   0.737
+  ],
+  "file": "us65804-fig1.png",
+  "story_fig": "FIG",
+  "max_long": 1400
+ },
+ {
+  "story": "c147",
+  "patent": "US79965",
+  "page": 1,
+  "box": [
+   0.275,
+   0.176,
+   0.735,
+   0.802
+  ],
+  "file": "us79965-fig12.png",
+  "story_fig": "FIG. 1·2",
+  "max_long": 1400
+ },
+ {
+  "story": "c148",
+  "patent": "US138405",
+  "page": 1,
+  "box": [
+   0.3,
+   0.282,
+   0.72,
+   0.3915
+  ],
+  "file": "us138405-fig1.png",
+  "story_fig": "FIG. 1",
+  "max_long": 1300
+ },
+ {
+  "story": "c149",
+  "patent": "US207559",
+  "page": 2,
+  "box": [
+   0.12,
+   0.585,
+   0.88,
+   0.74
+  ],
+  "file": "us207559-fig3.png",
+  "story_fig": "FIG. 3",
+  "max_long": 1500
+ }
+]
