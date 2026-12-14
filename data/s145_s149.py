@@ -361,7 +361,7 @@ STORIES = [
   ["DuPont, 「Styrofoam is not a cup」", "https://www.dupont.com/building/styrofoam-is-not-a-cup.html",
    "스티로폼 브랜드는 압출 폴리스타렌 단열판이며 컵·완충재와 다른 재료라는 설명, 1941년 발명, 2023년 말 배합 변경 전까지의 푸른색, 세계 150건 이상 상표 등록"],
   ["Encyclopedia of Consumption and Waste, 「Styrofoam」(2012)", "https://sk.sagepub.com/ency/edvol/embed/consumption-waste/chpt/styrofoam",
-   "1944년 미국 특허, 제2차 세계대전 중 해군·해안경비대의 사용, 스티로폼이 다우의 등록상표라는 서술"]
+   "제2차 세계대전 중 해군·해안경비대의 사용, 스티로폼이 다우의 등록상표라는 서술"]
  ],
  "tail": [
   "이름이 물건보다 오래 가는 회사 이야기는 여기서 멈춘다. 다음 편부터는 물건 쪽으로 돌아간다. 여름에 얼음을 빼내던 사람들의 손목 이야기다.",
@@ -369,3 +369,9 @@ STORIES = [
  ]
 },
 ]
+
+
+# 빌더는 막(act) 단위의 tip만 그리므로, 이야기 수준에 적어 둔 팁은 마지막 막으로 옮긴다.
+for _s in STORIES:
+    if _s.get("tip"):
+        _s["acts"][-1]["tip"] = _s.pop("tip")

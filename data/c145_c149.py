@@ -378,3 +378,9 @@ STORIES = [
  ]
 },
 ]
+
+
+# 빌더는 막(act) 단위의 tip만 그리므로, 이야기 수준에 적어 둔 팁은 마지막 막으로 옮긴다.
+for _s in STORIES:
+    if _s.get("tip"):
+        _s["acts"][-1]["tip"] = _s.pop("tip")
