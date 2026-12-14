@@ -319,7 +319,7 @@ STORIES = [
  "date": "2027-08-16",
  "desc": "1878년 타자기 특허, US 207,559. 글자를 찍는 기계를 만들던 숄스, 도면 FIG. 3에 그려진 QWERTY 배열, 캐리지와 리본을 다룬 청구항 열네 개, 그리고 아무도 소유하지 못한 순서가 표준이 된 사정.",
  "ogdesc": "타자기 도면. 책상 위에 놓인 기계의 앞면에 동그란 글쇠들이 네 줄로 늘어서 있고, 맨 윗줄에 Q W E R T Y 순서가 보인다.",
- "byline_src": "USPTO 공개특허 · Google Patents · 타자기 역사 자료(Smithsonian 계열) · QWERTY 관련 사료 검토",
+ "byline_src": "USPTO 공개특허 · Google Patents · Smithsonian Magazine(2023 · 2013/2025 갱신)",
  "fig": {
   "img": "us207559-fig3.png", "tag": "FIG. 3", "left": "1878",
   "alt": "미국 특허 207,559의 도면 일부. 타자기의 앞면을 정면에서 본 그림으로, 동그란 글쇠들이 네 줄로 배열되어 있고 맨 윗줄에서 Q W E R T Y U I O P 순서를 읽을 수 있다.",
