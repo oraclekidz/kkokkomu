@@ -16,7 +16,7 @@ STORIES = [
   "patent": "US 42,182",
   "ptitle": "Improvement in sleeping-cars",
   "inventor": "Ben Field · George M. Pullman",
-  "filed": "1864. 4. 5 등록(출원일 원문 미기재)",
+  "filed": "—",
   "granted": "1864. 4. 5",
   "minutes": 9,
   "date": "2027-08-17",
