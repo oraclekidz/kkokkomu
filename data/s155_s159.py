@@ -466,7 +466,7 @@ STORIES = [
   "date": "2027-08-31",
   "desc": "DVR의 2001년 특허, US 6,233,389. 1997년의 텔레월드, 화장실에 가려고 만든 기능, 1999년 3월 31일의 첫 출하, 2006년 7,390만 달러 배심 평결, 2011년 5억 달러 합의, 그리고 제품보다 오래 산 특허.",
   "ogdesc": "영상 처리 장치의 블록 도면. 입력 모듈과 미디어 스위치, 출력 모듈이 화살표로 이어지고, 미디어 스위치 아래로 중앙처리장치와 하드디스크, 메모리가 각각 연결되어 있다. 다른 도면에는 비디오·오디오·부가 데이터·이벤트 버퍼가 각각 포인터와 한계값을 가진 채 파서에서 갈라져 나가는 모습이 그려져 있다.",
-  "byline_src": "USPTO 공개특허 · Google Patents · Wikipedia(TiVo·TiVo Inc.) · IEEE Spectrum · LA Times(2006) · SEC 8-K(2011) · Ars Technica(2011)",
+  "byline_src": "USPTO 공개특허 · Google Patents · Wikipedia(TiVo·TiVo Inc.·TiVo v. EchoStar) · IEEE Spectrum · LA Times(2006) · SEC 8-K(2011)",
   "fig": {
    "img": "us6233389-fig4.png",
    "tag": "FIG. 4·5",
@@ -542,7 +542,7 @@ STORIES = [
    [
     "Wikipedia, 「TiVo」·「TiVo Inc.」",
     "https://en.wikipedia.org/wiki/TiVo",
-    "1997년 텔레월드 설립, 1999년 3월 31일 첫 출하와 블루문, 2016년 로비 인수, 2019년 엑스페리 합병, 2025년 소매 판매 종료"
+    "1997년 텔레월드 설립과 1999년 3월 31일 첫 출하(블루문), 2016년 로비 인수, 2019년 엑스페리 합병, 2025년 소매 판매 종료. 같은 백과의 「TiVo Inc.」 항목에서 1999년 7월 21일 사명 변경과 9월 30일 상장"
    ],
    [
     "IEEE Spectrum, 「The Consumer Electronics Hall of Fame: TiVo」(2019)",
@@ -560,14 +560,9 @@ STORIES = [
     "5억 달러 합의, 3억 달러 선지급과 2억 달러 분할, ‘389 특허 실시권, 2018년 만료"
    ],
    [
-    "Ars Technica, 「Long-running TiVo patent battle settled for $500 million」(2011)",
-    "https://arstechnica.com/gadgets/2011/05/long-running-dish-tivo-patent-battle-settled-for-500-million/",
-    "2004년 제소, 2006년 승소, 항소와 특허 유효성 판단"
-   ],
-   [
     "Wikipedia, 「TiVo Inc. v. EchoStar Corp.」",
     "https://en.wikipedia.org/wiki/TiVo_Inc._v._EchoStar_Corp.",
-    "하드웨어 청구항 침해 판단의 파기와 소프트웨어 청구항 유지, 집행 명령과 위반 판단"
+    "2004년 제소와 2006년 승소, 항소심의 하드웨어 청구항 침해 판단 파기와 소프트웨어 청구항 유지, 집행 명령 위반 판단"
    ]
   ],
   "tail": [
