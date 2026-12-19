@@ -334,7 +334,7 @@ STORIES = [
   "date": "2027-11-18",
   "desc": "제임스 루이스 크래프트가 1916년 미국 특허 1,186,524로 지킨 가공 치즈 제법. 출원 1916년 3월 25일, 도면 없음, 청구항 5개, 175도의 온도와 15분, ‘캐더 종’ 치즈의 정의, 제품 청구항, 1911년 스위스 가공 치즈와 1921년 유화염 특허.",
   "ogdesc": "미국 특허 1,186,524의 명세서 첫 면. 맨 위에 ‘UNITED STATES PATENT OFFICE’, ‘JAMES LEWIS KRAFT, OF CHICAGO, ILLINOIS’, ‘PROCESS OF STERILIZING CHEESE AND AN IMPROVED PRODUCT PRODUCED BY SUCH PROCESS’가 적혀 있고, 그 아래 ‘1,186,524’, ‘Patented June 6, 1916’, ‘No Drawing’, ‘Application filed March 25, 1916. Serial No. 86,764’가 보인다. 두 단으로 나뉜 명세서가 곧바로 시작된다.",
-  "byline_src": "USPTO 원문 특허 · Google Patents · Wikipedia 「Processed cheese」 · Northern Public Radio(WNIJ) · Australian Food Timeline · MIT Facts",
+  "byline_src": "USPTO 원문 특허 · Google Patents · Wikipedia 「Processed cheese」 · Northern Public Radio(WNIJ) · Australian Food Timeline",
   "fig": {
    "img": "us1186524-spec1.png",
    "tag": "NO DRAWING",
