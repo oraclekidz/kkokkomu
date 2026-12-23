@@ -49,6 +49,8 @@ TODAY = today_kst()
 PUBLISH_IDS = {
     "s1", "s2", "s5", "s9", "s13", "s16", "s20", "s22", "s24", "s29", "s30",
     "c4", "c6", "c7", "c8", "c10", "c15", "c23", "c25", "c29",
+    # 예약: 원고의 date가 되는 날 자동 발행 작업이 공개한다.
+    "c27", "c22", "s23",
 }
 
 SITE = "https://rarasister.com"
@@ -57,6 +59,8 @@ AUTHOR_ROLE = "특허 관련 업무 10년 경력"
 AUTHOR_BIO = ("USPTO·KIPRIS·EPO·Google Patents에 공개된 특허 원문과 도면을 직접 읽고, "
               "기업과 발명의 결정적 순간을 기록합니다.")
 MASTHEAD = "ARCHIVE · SINCE 2026. 11"          # 사이트 전체에 같은 마스트헤드 표기
+# 안내 페이지를 마지막으로 고친 날 — 내용을 고치면 함께 바꾼다(사이트맵 lastmod).
+PAGES_UPDATED = {"about": "2026-12-23", "contact": "2026-12-02", "privacy": "2026-12-02", "terms": "2026-12-02"}
 FALLBACK_OG = SITE + "/assets/og-story.png"
 
 
@@ -112,7 +116,7 @@ def plain_text(markup):
 def story_text(st):
     """Everything a reader can read in one story, as plain text."""
     parts = [st.get(k, "") for k in ("title", "short", "deck", "excerpt", "desc",
-                                      "ptitle", "inventor", "catname", "crumb", "label", "patent")]
+                                      "ptitle", "inventor", "catname", "crumb", "patent")]
     parts.append(st.get("lede", ""))
     for act in st.get("acts") or []:
         parts.append(act.get("title", ""))
@@ -165,7 +169,7 @@ def build_search_index(stories, today=TODAY):
         items.append({
             "id": st["id"],
             "no": st["no"],
-            "label": st["label"],
+            "label": st["crumb"],
             "slug": st["id"],
             "url": st["url"],
             "title": st["title"],
@@ -227,7 +231,7 @@ def head(st, url, img):
     }
     ogimg, ow, oh = og_image(st)
     en_alt = SITE + en_url(st["id"]) if st["id"] in EN_BY_ID else None
-    return f"""<title>{e(st['label'])}. {e(st['title'])} — 꼬꼬무</title>""" + f"""
+    return f"""<title>{e(st['title'])} — 꼬꼬무</title>""" + f"""
 <meta name="description" content="{e(st['desc'])}">
 <meta name="theme-color" content="#faf9f6">
 <meta name="robots" content="index, follow">
@@ -474,6 +478,8 @@ def sources(st):
 
 
 def tail(st, nxt, next_published=True):
+    # 'tails'에는 특정 글이 다음에 올 때만 쓰는 꼬리 질문을 적어 둔다(예약 발행 글이 끼어드는 날 자동으로 바뀐다).
+    tail_q, tail_text = (st.get("tails") or {}).get(nxt["id"], st["tail"])
     if next_published:
         nf = nxt["fig"]
         if nf.get("img"):
@@ -482,7 +488,7 @@ def tail(st, nxt, next_published=True):
             thumb = f'<svg viewBox="0 0 120 120" aria-hidden="true"><use href="#{nf["svg"]}"/></svg>'
         card = f"""          <a class="next-card" href="{nxt['url']}">
             <div>
-              <p class="next-card__eyebrow">다음 이야기 · {nxt['label']}</p>
+              <p class="next-card__eyebrow">다음 이야기 · {nxt['crumb']}</p>
               <p class="next-card__title">{nxt['short']}</p>
               <p class="next-card__meta"><span class="badge">{nxt['patent']}</span><span>{nxt['minutes']}분</span></p>
             </div>
@@ -498,8 +504,8 @@ def tail(st, nxt, next_published=True):
           </a>"""
     return f"""        <div class="tail">
           <p class="tail__label">꼬리 질문</p>
-          <h2 class="tail__q">{st['tail'][0]}</h2>
-          <p class="tail__text">{st['tail'][1]}</p>
+          <h2 class="tail__q">{tail_q}</h2>
+          <p class="tail__text">{tail_text}</p>
 
 {card}
 
@@ -519,7 +525,7 @@ def related(st, others):
     items = []
     for o in others:
         items.append(f"""          <a class="related__item" href="{o['url']}">
-            <p class="related__cat">{o['catname']} · {o['label']}</p>
+            <p class="related__cat">{o['crumb']}</p>
             <h3 class="related__title">{o['short']}</h3>
             <p class="related__meta">{o['patent']} · {o['minutes']}분</p>
           </a>""")
@@ -548,8 +554,7 @@ def card(st):
           <a class="story-card__link" href="{href}">
             <div class="story-card__body">
               <div class="story-card__eyebrow">
-                <span class="story-card__index">{st['label']}</span>
-                <span class="kicker">{st['catname']}</span>
+                <span class="kicker">{st['crumb']}</span>
               </div>
               <h3 class="story-card__title"><span class="u">{st['short']}</span></h3>
               <p class="story-card__excerpt">{st['excerpt']}</p>
@@ -591,7 +596,7 @@ def hero_markup(st):
     """표지 카드의 서버 쪽 기본값 — 자바스크립트가 없어도 완성된 한 편이 보인다."""
     f = st["fig"]
     d = st.get("date", TODAY)
-    no = f'No. {st["label"]} — ' + HERO_CAT_EN.get(st["cat"], st["catname"])
+    no = HERO_CAT_EN.get(st["cat"], st["catname"])
     return f"""      <div class="hero__label">
         <span class="hero__label-text"><i aria-hidden="true"></i>표지 이야기</span>
         <span class="hero__label-no num" data-hero-part="no">{e(no)}</span>
@@ -599,7 +604,7 @@ def hero_markup(st):
 
       <div class="hero__grid">
         <div class="hero__text">
-          <p class="kicker" data-hero-part="kicker">{e(st['catname'])} · {e(st['label'])}</p>
+          <p class="kicker" data-hero-part="kicker">{e(st['crumb'])}</p>
           <h1 class="hero__title" id="heroTitle" data-hero-part="title">{e(st['title'])}</h1>
           <p class="hero__deck" data-hero-part="deck">{e(st['deck'])}</p>
           <div class="hero__meta">
@@ -642,9 +647,9 @@ def hero_item(st):
     d = st.get("date", TODAY)
     return {
         "id": st["id"],
-        "no": f'No. {st["label"]} — ' + HERO_CAT_EN.get(st["cat"], st["catname"]),
+        "no": HERO_CAT_EN.get(st["cat"], st["catname"]),
         "cat": st["cat"],
-        "kicker": f'{st["catname"]} · {st["label"]}',
+        "kicker": st["crumb"],
         "title": st["title"],
         "short": st["short"],
         "deck": st["deck"],
@@ -754,7 +759,7 @@ def en_head(st, ko_url):
         "translationOfWork": {"@type": "Article", "url": ko_canon, "inLanguage": "ko"},
     }
     ogimg, ow, oh = en_og_image(st)
-    return f"""<title>{e(st['label'])}. {e(st['title'])} — 꼬꼬무 · Patent stories</title>
+    return f"""<title>{e(st['title'])} — 꼬꼬무 · Patent stories</title>
 <meta name="description" content="{e(st['desc'])}">
 <meta name="theme-color" content="#faf9f6">
 <meta name="robots" content="index, follow">
@@ -1027,7 +1032,7 @@ def en_tail(st, nxt):
 
           <a class="next-card" href="{en_url(nxt['id'])}">
             <div>
-              <p class="next-card__eyebrow">Next story · {nxt['label']}</p>
+              <p class="next-card__eyebrow">Next story · {nxt['crumb']}</p>
               <p class="next-card__title">{nxt['short']}</p>
               <p class="next-card__meta"><span class="badge">{e(nxt.get('patent', ''))}</span><span>{nxt['minutes']} min</span></p>
             </div>
@@ -1050,7 +1055,7 @@ def en_related(st, others):
     items = []
     for o in others:
         items.append(f"""          <a class="related__item" href="{en_url(o['id'])}">
-            <p class="related__cat">{o['cat']} · {o['label']}</p>
+            <p class="related__cat">{o['crumb']}</p>
             <h3 class="related__title">{o['short']}</h3>
             <p class="related__meta">{e(o.get('patent', ''))} · {o['minutes']} min</p>
           </a>""")
@@ -1072,7 +1077,7 @@ def en_card(st):
     return f"""        <a class="en-card" href="{en_url(st['id'])}">
           <span class="en-card__thumb">{thumb}</span>
           <div class="en-card__body">
-            <p class="en-card__eyebrow"><span>{st['label']}</span><span class="badge">{e(st.get('patent', ''))}</span><span>{st['minutes']} min</span></p>
+            <p class="en-card__eyebrow"><span>{st['crumb']}</span><span class="badge">{e(st.get('patent', ''))}</span><span>{st['minutes']} min</span></p>
             <h3 class="en-card__title">{st['title']}</h3>
             <p class="en-card__deck">{st['deck']}</p>
             <p class="en-card__meta">{st['ptitle']} · {e(st.get('inventor', ''))}</p>
@@ -1118,7 +1123,7 @@ def build_english(korean_stories):
         page = tpl
         page = page.replace("{{head}}", en_head(s, s["ko_url"]))
         page = page.replace("{{kr_url}}", s["ko_url"])
-        page = page.replace("{{crumb}}", f'<span aria-current="page">{s["label"]} · {s["crumb"]}</span>')
+        page = page.replace("{{crumb}}", f'<span aria-current="page">{s["crumb"]}</span>')
         page = page.replace("{{article_head}}", en_article_head(s))
         page = page.replace("{{figure}}", en_figure(s))
         page = page.replace("{{prose}}", en_prose(s))
@@ -1126,7 +1131,7 @@ def build_english(korean_stories):
         page = page.replace("{{sources}}", en_sources(s))
         page = page.replace("{{tail}}", en_tail(s, nxt))
         page = page.replace("{{related}}", en_related(s, others))
-        page = page.replace("{{footer_current}}", f'<li><a href="{en_url(s["id"])}">{s["label"]} · {s["crumb"]}</a></li>')
+        page = page.replace("{{footer_current}}", f'<li><a href="{en_url(s["id"])}">{s["crumb"]}</a></li>')
         open(os.path.join(story_dir, s["id"] + ".html"), "w", encoding="utf-8").write(page)
 
     home = open(EN_HOME_PATH, encoding="utf-8").read()
@@ -1190,7 +1195,7 @@ def main():
         d = s.get("date", TODAY)
         page = page.replace("{{issue}}", MASTHEAD)
         page = page.replace("{{head}}", head(s, s["url"], None))
-        page = page.replace("{{crumb}}", f'<span aria-current="page">{s["label"]} · {s["crumb"]}</span>')
+        page = page.replace("{{crumb}}", f'<span aria-current="page">{s["crumb"]}</span>')
         page = page.replace('<a href="/#stories">브랜드 비화</a>', f'<a href="/#stories">{s["catname"]}</a>')
         page = page.replace("{{article_head}}", article_head(s))
         page = page.replace("{{figure}}", figure(s))
@@ -1199,7 +1204,7 @@ def main():
         page = page.replace("{{sources}}", sources(s))
         page = page.replace("{{tail}}", tail(s, nxt, nxt_published))
         page = page.replace("{{related}}", related(s, others))
-        page = page.replace("{{footer_current}}", f'<li><a href="{s["url"]}">{s["label"]} · {s["crumb"]}</a></li>')
+        page = page.replace("{{footer_current}}", f'<li><a href="{s["url"]}">{s["crumb"]}</a></li>')
         out = os.path.join(ROOT, "stories", s["id"] + ".html")
         open(out, "w", encoding="utf-8").write(page)
         built += 1
@@ -1256,7 +1261,10 @@ def main():
                 f'<xhtml:link rel="alternate" hreflang="en" href="{en_loc}"/>'
                 f'<xhtml:link rel="alternate" hreflang="x-default" href="{ko_loc}"/>')
 
-    urls = [f'<url><loc>{SITE}/</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>']
+    # 첫 화면은 가장 최근에 글이 나오거나 고쳐진 날, 안내 페이지는 실제로 고친 날을 적는다.
+    # 오늘 날짜를 쓰면 새 글이 없는 날에도 사이트맵이 바뀌어 매일 커밋이 생긴다.
+    latest = max(max(s.get("date", ""), s.get("updated") or "") for s in stories)
+    urls = [f'<url><loc>{SITE}/</loc><lastmod>{latest}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>']
     for s in stories:
         loc = SITE + s["url"]
         link = alts(loc, SITE + en_url(s["id"])) if s["id"] in en_ids else ""
@@ -1264,7 +1272,7 @@ def main():
                     f'<changefreq>monthly</changefreq><priority>0.9</priority>{link}</url>')
     for p in ("about", "contact", "privacy", "terms"):
         link = alts(SITE + "/about", SITE + "/en/about") if (p == "about" and en_live) else ""
-        urls.append(f'<url><loc>{SITE}/{p}</loc><lastmod>{TODAY}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority>{link}</url>')
+        urls.append(f'<url><loc>{SITE}/{p}</loc><lastmod>{PAGES_UPDATED[p]}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority>{link}</url>')
     # English edition (승인 전에는 en_live가 비어 있어 한 줄도 들어가지 않는다)
     if en_live:
         urls.append(f'<url><loc>{SITE}/en/</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>'

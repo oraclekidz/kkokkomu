@@ -254,7 +254,7 @@
           var item = hit.item;
           return (
             '<a class="search-drop__item" role="option" aria-selected="false" href="' + item.url + '">' +
-            '<span class="search-drop__eyebrow">' + escapeHtml(item.label + " · " + item.catLabel) + "</span>" +
+            '<span class="search-drop__eyebrow">' + escapeHtml(item.label) + "</span>" +
             '<span class="search-drop__title">' + mark(item.title, tokens) + "</span>" +
             '<span class="search-drop__meta">' + mark(item.patent, tokens) + " · " + escapeHtml(item.minutes + "분") + "</span>" +
             "</a>"
