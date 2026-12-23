@@ -1433,7 +1433,8 @@ hr {
   overflow-wrap: break-word;
 }
 
-.prose > p + p {
+.prose > p + p,
+.prose .act > p + p {
   margin-top: 1.35em;
 }
 
@@ -2870,3 +2871,14 @@ hr {
 .patent-table table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 14px; line-height: 1.6; word-break: keep-all; }
 .patent-table th, .patent-table td { padding: 12px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--hair); }
 .patent-table thead th { border-bottom: 1px solid var(--ink); white-space: nowrap; }
+.patent-compare--steps { grid-template-columns: repeat(4, 1fr); gap: 20px 14px; }
+.patent-compare--steps img { aspect-ratio: 2 / 5; padding: 8px; }
+.patent-compare--one { grid-template-columns: minmax(0, 420px); justify-content: center; }
+.own-figure { margin: 36px 0; }
+.own-figure img { display: block; width: 100%; height: auto; }
+.own-figure figcaption { margin-top: 10px; font-size: 13px; line-height: 1.6; color: var(--ink-3); }
+@media (max-width: 640px) { .patent-compare--steps { grid-template-columns: 1fr 1fr; } }
+
+/* 제목 아래 공유 버튼 */
+.share-row--top { margin-top: 18px; padding-top: 0; border-top: 0; gap: 8px; }
+.share-row--top .share-btn { height: 34px; padding: 0 13px; font-size: 12px; }

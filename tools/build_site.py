@@ -280,6 +280,14 @@ def article_head(st):
           <span aria-hidden="true">·</span>
           <span>사료 대조 — {e(st['byline_src'])}</span>
         </div>
+        <div class="share-row share-row--top">
+          <button class="share-btn share-btn--kakao" type="button" data-share="kakao">
+            <svg aria-hidden="true"><use href="#i-kakao"/></svg>카카오톡
+          </button>
+          <button class="share-btn" type="button" data-share="copy">
+            <svg aria-hidden="true"><use href="#i-link"/></svg>링크 복사
+          </button>
+        </div>
       </header>"""
 
 
@@ -391,7 +399,7 @@ def prose(st):
         <section class="act">
           <h2 class="act__title">{act['title']}</h2>""")
         for p in act["paras"]:
-            out.append(f"          <p>{p}</p>")
+            out.append(f"          {p}" if p.startswith(("<figure", "<div")) else f"          <p>{p}</p>")
         if act.get("timeline"):
             out.append(timeline(act["timeline"]))
         if act.get("tip"):

@@ -597,9 +597,10 @@
     copyLink();
   }
 
-  var shareButton = doc.querySelector('[data-share="kakao"]');
-  if (shareButton) shareButton.addEventListener("click", shareKakao);
-
-  var copyButton = doc.querySelector('[data-share="copy"]');
-  if (copyButton) copyButton.addEventListener("click", copyLink);
+  doc.querySelectorAll('[data-share="kakao"]').forEach(function (button) {
+    button.addEventListener("click", shareKakao);
+  });
+  doc.querySelectorAll('[data-share="copy"]').forEach(function (button) {
+    button.addEventListener("click", copyLink);
+  });
 })();
