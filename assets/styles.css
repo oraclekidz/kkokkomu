@@ -2859,3 +2859,14 @@ hr {
     display: none !important;
   }
 }
+
+/* 선행특허 도면 비교 */
+.patent-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 20px; margin: 32px 0; }
+.patent-compare figure { margin: 0; }
+.patent-compare img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; padding: 12px; background: #fff; border: 1px solid var(--hair); }
+.patent-compare figcaption { margin-top: 10px; font-size: 13px; line-height: 1.6; color: var(--ink-3); word-break: keep-all; }
+.patent-compare figcaption b { display: block; color: var(--ink); }
+.patent-table { margin: 32px 0; overflow-x: auto; }
+.patent-table table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 14px; line-height: 1.6; word-break: keep-all; }
+.patent-table th, .patent-table td { padding: 12px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--hair); }
+.patent-table thead th { border-bottom: 1px solid var(--ink); white-space: nowrap; }
