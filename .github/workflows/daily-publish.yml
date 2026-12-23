@@ -1,12 +1,8 @@
 name: daily-publish
 
-# One story a day, published in the evening KST 19:00–22:00.
-# The job starts at 19:00 KST (10:00 UTC) and waits a random 0–3 hours, so the new
-# story goes live at an unpredictable minute inside that window.
-# workflow_dispatch runs right away (no wait) for manual re-publishing or tests.
+# 자동 발행은 멈춰 두었다(2026-12-23). 이 작업은 손으로 실행할 때만 돈다.
+# 새 글 공개는 tools/build_site.py의 PUBLISH_UNTIL 날짜를 옮겨서 결정한다.
 on:
-  schedule:
-    - cron: '0 10 * * *'
   workflow_dispatch:
 
 permissions:

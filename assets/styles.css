@@ -1691,11 +1691,13 @@ hr {
 .guess__result {
   display: grid;
   grid-template-rows: 0fr;
+  visibility: hidden; /* 답을 고르기 전에는 화면 낭독기도 읽지 않는다 */
   transition: grid-template-rows 0.45s var(--ease);
 }
 
 .guess__result.is-open {
   grid-template-rows: 1fr;
+  visibility: visible;
 }
 
 .guess__result > div {

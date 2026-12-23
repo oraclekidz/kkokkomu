@@ -44,6 +44,10 @@ def today_kst():
 
 TODAY = today_kst()
 
+# 발행 보류선 — 이 날짜보다 뒤로 잡힌 원고는 날짜가 지나도 공개하지 않는다.
+# 검토를 마친 글을 내보낼 때만 날짜를 옮긴다.
+PUBLISH_UNTIL = "2026-12-21"
+
 SITE = "https://rarasister.com"
 AUTHOR = "라라시스터"
 AUTHOR_ROLE = "특허 관련 업무 10년 경력"
@@ -210,7 +214,7 @@ def head(st, url, img):
     ld = {
         "@context": "https://schema.org", "@type": "Article",
         "headline": st["title"], "description": st["desc"], "inLanguage": "ko-KR",
-        "datePublished": d,
+        "datePublished": d, "dateModified": st.get("updated", d),
         "author": {"@type": "Person", "name": AUTHOR, "description": AUTHOR_ROLE,
                    "url": f"{SITE}/about#author"},
         "publisher": {"@type": "Organization", "name": "꼬꼬무 · 특허 이야기",
@@ -351,7 +355,7 @@ def quiz(q):
               <div class="guess__result" id="guessResult" aria-live="polite">
                 <div>
                   <div class="guess__answer">
-                    <p class="guess__status" data-guess-state="right"><svg aria-hidden="true"><use href="#i-check"/></svg><span data-guess-status>정답입니다</span></p>
+                    <p class="guess__status" data-guess-state="right"><svg aria-hidden="true"><use href="#i-check"/></svg><span data-guess-status></span></p>
                     <p data-guess-text>{q['answer']}</p>
                   </div>
                 </div>
@@ -369,12 +373,22 @@ def tipbox(t):
           </aside>"""
 
 
+
+def desk_note(n):
+    """특허 원문 읽기 — 청구항을 직접 읽고 쓴 해설. 원고에 desk_note가 있는 편에만 나온다."""
+    paras = "".join(f"\n            <p>{p}</p>" for p in n["paras"])
+    return f"""
+        <aside class="tipbox">
+          <p class="tipbox__label"><svg aria-hidden="true"><use href="#i-book"/></svg>특허 원문 읽기</p>
+          <h3>{n['h']}</h3>{paras}
+        </aside>"""
+
+
 def prose(st):
     out = [f'        <p class="lede">{st["lede"]}</p>']
     for act in st["acts"]:
         out.append(f"""
         <section class="act">
-          <div class="act__label"><span class="act__no">Act {act['no']}</span><span class="act__rule" aria-hidden="true"></span></div>
           <h2 class="act__title">{act['title']}</h2>""")
         for p in act["paras"]:
             out.append(f"          <p>{p}</p>")
@@ -391,6 +405,8 @@ def prose(st):
           <p>{act['quote'][0]}</p>
           <cite>— {byline(act['quote'][1])}</cite>
         </blockquote>""")
+    if st.get("desk_note"):
+        out.append(desk_note(st["desk_note"]))
     return "      <div class=\"prose\" id=\"articleBody\">\n" + "\n".join(out) + "\n\n"
 
 
@@ -459,9 +475,8 @@ def tail(st, nxt, next_published=True):
     else:
         card = f"""          <a class="next-card next-card--upcoming" href="/#stories">
             <div>
-              <p class="next-card__eyebrow">다음 이야기 · {kdate(nxt['date'])} 공개</p>
-              <p class="next-card__title">매일 저녁 7~10시에 한 편씩 이어집니다</p>
-              <p class="next-card__meta"><span>지난 이야기 전체 보기</span></p>
+              <p class="next-card__eyebrow">이야기 목록</p>
+              <p class="next-card__title">지난 이야기 전체 보기</p>
             </div>
             <div class="next-card__thumb" aria-hidden="true"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#i-book"/></svg></div>
           </a>"""
@@ -1140,7 +1155,7 @@ def main():
         return (0 if s["cat"] == "brand" else 1, s["no"])
 
     story_list.sort(key=key)
-    stories = [s for s in story_list if include_future or s["date"] <= TODAY]
+    stories = [s for s in story_list if include_future or s["date"] <= min(TODAY, PUBLISH_UNTIL)]
     pub_ids = {s["id"] for s in stories}
     hidden = [s for s in story_list if s["id"] not in pub_ids]
     print(f"today(KST) {TODAY} · publish {len(stories)} of {len(story_list)} stories"
@@ -1230,7 +1245,7 @@ def main():
     for s in stories:
         loc = SITE + s["url"]
         link = alts(loc, SITE + en_url(s["id"])) if s["id"] in en_ids else ""
-        urls.append(f'<url><loc>{loc}</loc><lastmod>{s.get("date", TODAY)}</lastmod>'
+        urls.append(f'<url><loc>{loc}</loc><lastmod>{s.get("updated") or s.get("date", TODAY)}</lastmod>'
                     f'<changefreq>monthly</changefreq><priority>0.9</priority>{link}</url>')
     for p in ("about", "contact", "privacy", "terms"):
         link = alts(SITE + "/about", SITE + "/en/about") if (p == "about" and en_live) else ""

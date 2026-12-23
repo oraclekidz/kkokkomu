@@ -12,6 +12,11 @@ except ImportError:
     TODAY = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date().isoformat()
 
 
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+from build_site import PUBLISH_UNTIL  # noqa: E402
+TODAY = min(TODAY, PUBLISH_UNTIL)
+
+
 def stories():
     out = {}
     for path in sorted(glob.glob(os.path.join(DATA, "*.py"))):
@@ -101,7 +106,8 @@ def main():
     short.sort()
     print("shortest published:", short[:3])
 
-    ok = not (missing_img or no_page or no_quiz or no_tl or img_tags_missing or broken)
+    # 퀴즈·연표는 필요한 글에만 넣는다 — 없어도 문제로 세지 않는다.
+    ok = not (missing_img or no_page or img_tags_missing or broken)
     print("RESULT:", "OK" if ok else "ISSUES")
 
 
