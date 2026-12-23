@@ -44,9 +44,12 @@ def today_kst():
 
 TODAY = today_kst()
 
-# 발행 보류선 — 이 날짜보다 뒤로 잡힌 원고는 날짜가 지나도 공개하지 않는다.
-# 검토를 마친 글을 내보낼 때만 날짜를 옮긴다.
-PUBLISH_UNTIL = "2026-12-21"
+# 공개 목록 — 여기 적힌 글만 사이트에 올라간다. 나머지는 data/에 원고로만 남는다.
+# 원문 대조를 마친 글을 새로 낼 때 id를 더하고, 원고의 date를 실제 공개일로 고친다.
+PUBLISH_IDS = {
+    "s1", "s2", "s5", "s9", "s13", "s16", "s20", "s22", "s24", "s29", "s30",
+    "c4", "c6", "c7", "c8", "c10", "c15", "c23", "c25", "c29",
+}
 
 SITE = "https://rarasister.com"
 AUTHOR = "라라시스터"
@@ -1168,7 +1171,7 @@ def main():
         return (0 if s["cat"] == "brand" else 1, s["no"])
 
     story_list.sort(key=key)
-    stories = [s for s in story_list if include_future or s["date"] <= min(TODAY, PUBLISH_UNTIL)]
+    stories = [s for s in story_list if include_future or (s["id"] in PUBLISH_IDS and s["date"] <= TODAY)]
     pub_ids = {s["id"] for s in stories}
     hidden = [s for s in story_list if s["id"] not in pub_ids]
     print(f"today(KST) {TODAY} · publish {len(stories)} of {len(story_list)} stories"
@@ -1181,8 +1184,7 @@ def main():
             continue  # hand-built page stays
         others = [stories[(i + k) % len(stories)] for k in (1, 2, 3)]
         others = [o for o in others if o["id"] != s["id"]][:3]
-        pos = story_list.index(s)
-        nxt = story_list[(pos + 1) % len(story_list)]
+        nxt = stories[(i + 1) % len(stories)]
         nxt_published = nxt["id"] in pub_ids
         page = TPL
         d = s.get("date", TODAY)
@@ -1254,7 +1256,7 @@ def main():
                 f'<xhtml:link rel="alternate" hreflang="en" href="{en_loc}"/>'
                 f'<xhtml:link rel="alternate" hreflang="x-default" href="{ko_loc}"/>')
 
-    urls = [f'<url><loc>{SITE}/</loc><lastmod>{TODAY}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>']
+    urls = [f'<url><loc>{SITE}/</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>']
     for s in stories:
         loc = SITE + s["url"]
         link = alts(loc, SITE + en_url(s["id"])) if s["id"] in en_ids else ""

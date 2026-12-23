@@ -1,7 +1,7 @@
 name: daily-publish
 
 # 자동 발행은 멈춰 두었다(2026-12-23). 이 작업은 손으로 실행할 때만 돈다.
-# 새 글 공개는 tools/build_site.py의 PUBLISH_UNTIL 날짜를 옮겨서 결정한다.
+# 새 글 공개는 tools/build_site.py의 PUBLISH_IDS 목록에 id를 더해서 결정한다.
 on:
   workflow_dispatch:
 

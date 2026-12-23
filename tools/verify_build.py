@@ -13,8 +13,7 @@ except ImportError:
 
 
 sys.path.insert(0, os.path.join(ROOT, "tools"))
-from build_site import PUBLISH_UNTIL  # noqa: E402
-TODAY = min(TODAY, PUBLISH_UNTIL)
+from build_site import PUBLISH_IDS  # noqa: E402
 
 
 def stories():
@@ -33,9 +32,9 @@ def stories():
 def main():
     st = stories()
     print("stories in data:", len(st))
-    pub = [s for s in st.values() if s.get("date", TODAY) <= TODAY]
-    fut = [s for s in st.values() if s.get("date", TODAY) > TODAY]
-    print("published:", len(pub), "| future:", len(fut))
+    pub = [s for s in st.values() if s["id"] in PUBLISH_IDS and s.get("date", TODAY) <= TODAY]
+    fut = [s for s in st.values() if s not in pub]
+    print("published:", len(pub), "| held:", len(fut))
 
     # 1. figure files
     missing_img = []
@@ -83,7 +82,7 @@ def main():
             if path.startswith("/stories/"):
                 sid = path[len("/stories/"):].strip("/")
                 if sid not in known: broken.append((s["id"], href))
-            elif path == "/story":
+            elif path == "/story" or path == "/":
                 continue
             elif path.endswith(".html") or "/" not in path.strip("/"):
                 fp = os.path.join(ROOT, path.lstrip("/"))
