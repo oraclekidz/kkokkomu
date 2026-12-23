@@ -262,6 +262,11 @@ def byline(text):
 
 def article_head(st):
     d = st.get("date", TODAY)
+    u = st.get("updated")
+    when = f'<time datetime="{d}">{kdate(d)}</time>'
+    if u and u > d:                                # 고친 글은 공개일과 수정일을 함께 보인다
+        when = (f'<time datetime="{d}">{kdate(d)} 공개</time> · '
+                f'<time datetime="{u}">{kdate(u)} 수정</time>')
     return f"""      <header class="article-head">
         <div class="article-head__meta">
           <span class="kicker kicker--plain">{e(st['catname'])}</span>
@@ -269,7 +274,7 @@ def article_head(st):
           <span class="badge">{e(st['patent'])}</span>
           <span class="dot" aria-hidden="true"></span>
           <span>읽기 {st['minutes']}분</span>
-          <span class="meta-date"><span class="dot" aria-hidden="true"></span><time datetime="{d}">{kdate(d)}</time></span>
+          <span class="meta-date"><span class="dot" aria-hidden="true"></span>{when}</span>
         </div>
         <h1 class="article-title">{st['title']}</h1>
         <p class="article-deck">{st['deck']}</p>
